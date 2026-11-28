@@ -335,14 +335,14 @@
       "displayName": "Nitrex",
       "role": "member",
       "joinStamp": 1785689036,
-      "allTimeRaces": 5265,
-      "wpm": 89,
+      "allTimeRaces": 5269,
+      "wpm": 97,
       "highestWPM": 117,
-      "teamRaces": 105,
+      "teamRaces": 109,
       "acc": 91.29,
       "season": null,
       "status": "active",
-      "lastLogin": 1795204571
+      "lastLogin": 1795890023
     },
     {
       "username": "5b7204df5a2e2c2bd6d6088673206b01",
@@ -587,14 +587,14 @@
       "displayName": "RemarkableJadeCheetah",
       "role": "member",
       "joinStamp": 1794130377,
-      "allTimeRaces": 5260,
-      "wpm": 95,
+      "allTimeRaces": 5266,
+      "wpm": 90,
       "highestWPM": 112,
-      "teamRaces": 1624,
-      "acc": 91.86,
+      "teamRaces": 1630,
+      "acc": 91.87,
       "season": null,
       "status": "active",
-      "lastLogin": 1795862105
+      "lastLogin": 1795895282
     },
     {
       "username": "nataliefinger",
@@ -627,19 +627,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 80830,
+      "races": 80840,
       "avgWPM": 79,
       "avgAcc": 94.96,
       "members": 44
     },
     "daily": {
-      "races": 25,
-      "avgWPM": 87,
-      "avgAcc": 94.1,
+      "races": 17,
+      "avgWPM": 83,
+      "avgAcc": 92.78,
       "members": 44
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1795887674337
+  "_syncedAt": 1795906584638
 }

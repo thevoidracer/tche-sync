@@ -113,10 +113,10 @@
         "displayName": "RemarkableJadeCheetah",
         "nickname": "Titan",
         "squad": "Investor 1k",
-        "races": 456,
+        "races": 462,
         "wpm": 89.9,
-        "accuracy": 91.51,
-        "points": 60482,
+        "accuracy": 91.54,
+        "points": 61289,
         "tier": "A"
       },
       {
@@ -438,11 +438,11 @@
         "displayName": "Nitrex",
         "nickname": "404 Not Found",
         "squad": "Side Hustler 100",
-        "races": 15,
-        "wpm": 91.5,
-        "accuracy": 91.05,
-        "points": 1990,
-        "tier": "B"
+        "races": 19,
+        "wpm": 94.2,
+        "accuracy": 90.91,
+        "points": 2541,
+        "tier": "A"
       },
       {
         "rank": 35,
@@ -549,7 +549,7 @@
         "tier": "C"
       }
     ],
-    "_syncedAt": 1795887757180
+    "_syncedAt": 1795906681494
   },
   "1633": {
     "eventId": "1633",
@@ -587,11 +587,11 @@
         "displayName": "RemarkableJadeCheetah",
         "nickname": "Titan",
         "squad": "Investor 1k",
-        "races": 99,
-        "wpm": 95.5,
-        "accuracy": 92.43,
-        "points": 13519,
-        "tier": null
+        "races": 105,
+        "wpm": 95,
+        "accuracy": 92.48,
+        "points": 14325,
+        "tier": "$2,000,000"
       },
       {
         "rank": 4,
@@ -713,6 +713,19 @@
       {
         "rank": 13,
         "tag": "IMT",
+        "username": "Nitrex",
+        "displayName": "Nitrex",
+        "nickname": "404 Not Found",
+        "squad": "Side Hustler 100",
+        "races": 4,
+        "wpm": 106.4,
+        "accuracy": 90.38,
+        "points": 554,
+        "tier": null
+      },
+      {
+        "rank": 14,
+        "tag": "IMT",
         "username": "N4RUTO",
         "displayName": "N4RUTO",
         "nickname": "Redline Ronin",
@@ -724,7 +737,7 @@
         "tier": null
       },
       {
-        "rank": 14,
+        "rank": 15,
         "tag": "IMT",
         "username": "BlazingFlowerz",
         "displayName": "BlazingFlowerz",
@@ -737,6 +750,6 @@
         "tier": null
       }
     ],
-    "_syncedAt": 1795887753041
+    "_syncedAt": 1795906677447
   }
 }

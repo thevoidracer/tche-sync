@@ -66,11 +66,11 @@
       "nickname": "404 Not Found",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "B",
-      "avgWPM": 89,
+      "tier": "A",
+      "avgWPM": 97,
       "topWPM": 117,
-      "lifetimeRaces": 5265,
-      "teamRaces": 105,
+      "lifetimeRaces": 5269,
+      "teamRaces": 109,
       "joined": "08/02/26"
     },
     {
@@ -535,10 +535,10 @@
       "role": "member",
       "squad": "Investor 1k",
       "tier": "A",
-      "avgWPM": 95,
+      "avgWPM": 90,
       "topWPM": 112,
-      "lifetimeRaces": 5260,
-      "teamRaces": 1624,
+      "lifetimeRaces": 5266,
+      "teamRaces": 1630,
       "joined": "11/08/26"
     },
     {
@@ -582,5 +582,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1795887728973
+  "_syncedAt": 1795906653550
 }
