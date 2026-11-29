@@ -2,10 +2,10 @@
   "tag": "IMT",
   "name": "Immortal Legends",
   "members": 44,
-  "activePercent": 82,
+  "activePercent": 84,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Req: 15/join • 100/wk✨Active = CASH✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2825,
+  "profileViews": 2826,
   "leagueTier": 10,
   "racers": [
     {
@@ -125,14 +125,14 @@
       "displayName": "Eclipse",
       "role": "member",
       "joinStamp": 1793174744,
-      "allTimeRaces": 9570,
-      "wpm": 68,
+      "allTimeRaces": 9576,
+      "wpm": 71,
       "highestWPM": 110,
-      "teamRaces": 2464,
+      "teamRaces": 2470,
       "acc": 97.28,
       "season": null,
       "status": "active",
-      "lastLogin": 1795752431
+      "lastLogin": 1795924037
     },
     {
       "username": "6240c5f6dad57c347bcff59a0e6afbcc",
@@ -627,19 +627,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 80840,
+      "races": 80846,
       "avgWPM": 79,
       "avgAcc": 94.96,
       "members": 44
     },
     "daily": {
-      "races": 17,
-      "avgWPM": 83,
-      "avgAcc": 92.78,
+      "races": 14,
+      "avgWPM": 75,
+      "avgAcc": 93.53,
       "members": 44
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1795922639556
+  "_syncedAt": 1795954580533
 }

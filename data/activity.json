@@ -1,11 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-11-28 10:00:00",
-      "racer": "RemarkableJadeCheetah",
-      "races": 9
-    },
-    {
       "hour": "2026-11-28 18:00:00",
       "racer": "Nitrex",
       "races": 4
@@ -14,8 +9,18 @@
       "hour": "2026-11-28 19:00:00",
       "racer": "RemarkableJadeCheetah",
       "races": 6
+    },
+    {
+      "hour": "2026-11-29 03:00:00",
+      "racer": "Eclipse",
+      "races": 1
+    },
+    {
+      "hour": "2026-11-29 04:00:00",
+      "racer": "Eclipse",
+      "races": 5
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1795922743662
+  "_syncedAt": 1795954694417
 }
