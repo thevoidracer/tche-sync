@@ -2,7 +2,7 @@
   "thresholds": {
     "minRaces": 500,
     "minWPM": 50,
-    "tierA": 90,
+    "tierA": 91,
     "tierB": 80,
     "weeklyReq": 100
   },
@@ -40,11 +40,11 @@
       "nickname": "Original Gangster",
       "role": "officer",
       "squad": "Phantom 10k",
-      "tier": "B",
-      "avgWPM": 83,
+      "tier": "A",
+      "avgWPM": 91,
       "topWPM": 118,
-      "lifetimeRaces": 12775,
-      "teamRaces": 11965,
+      "lifetimeRaces": 12896,
+      "teamRaces": 12080,
       "joined": "07/04/26"
     },
     {
@@ -196,7 +196,7 @@
       "nickname": "Rodeo Scholar",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "A",
+      "tier": "B",
       "avgWPM": 90,
       "topWPM": 127,
       "lifetimeRaces": 20736,
@@ -365,7 +365,7 @@
       "nickname": "A E S T H E T I C",
       "role": "member",
       "squad": "Entrepreneur 500",
-      "tier": "A",
+      "tier": "B",
       "avgWPM": 90,
       "topWPM": 120,
       "lifetimeRaces": 3929,
@@ -535,10 +535,10 @@
       "role": "member",
       "squad": "Investor 1k",
       "tier": "A",
-      "avgWPM": 90,
+      "avgWPM": 92,
       "topWPM": 112,
-      "lifetimeRaces": 5266,
-      "teamRaces": 1630,
+      "lifetimeRaces": 5283,
+      "teamRaces": 1647,
       "joined": "11/08/26"
     },
     {
@@ -561,10 +561,10 @@
       "role": "member",
       "squad": "Starter Fund",
       "tier": "C",
-      "avgWPM": 75,
+      "avgWPM": 77,
       "topWPM": 100,
-      "lifetimeRaces": 2387,
-      "teamRaces": 247,
+      "lifetimeRaces": 2421,
+      "teamRaces": 281,
       "joined": "11/21/26"
     },
     {
@@ -582,5 +582,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1795954694415
+  "_syncedAt": 1795985124363
 }

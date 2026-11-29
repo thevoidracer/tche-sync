@@ -603,14 +603,33 @@
           "ppr": 135
         }
       ],
-      "isCurrent": true,
+      "isCurrent": false,
       "_syncedAt": 1795954652061
+    },
+    "ForeverNitro": {
+      "value": "ForeverNitro",
+      "label": "Forever Nitro (11/29/2026 – 12/6/2026)",
+      "racers": [
+        {
+          "rank": 33,
+          "username": "75ece50e19f0ca3d92787e4a86138578",
+          "displayName": "rorok09",
+          "races": 39,
+          "accuracy": 97.21,
+          "wpm": 90.1,
+          "points": 5498,
+          "ppr": 141
+        }
+      ],
+      "isCurrent": true,
+      "_syncedAt": 1795985103149
     }
   },
   "order": [
+    "ForeverNitro",
     "SpiritRacers",
     "NitroCity"
   ],
-  "currentValue": "SpiritRacers",
-  "_syncedAt": 1795954652061
+  "currentValue": "ForeverNitro",
+  "_syncedAt": 1795985103149
 }

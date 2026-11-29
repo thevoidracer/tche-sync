@@ -1,4 +1,35 @@
 {
-  "racers": [],
-  "_syncedAt": 1795954681650
+  "racers": [
+    {
+      "rank": 65,
+      "username": "75ece50e19f0ca3d92787e4a86138578",
+      "displayName": "rorok09",
+      "races": 101,
+      "accuracy": 97.26,
+      "wpm": 89.7,
+      "points": 14229,
+      "ppr": 141
+    },
+    {
+      "rank": 200,
+      "username": "d4_b3st",
+      "displayName": "D4_B3St",
+      "races": 34,
+      "accuracy": 95.43,
+      "wpm": 76.8,
+      "points": 4490,
+      "ppr": 132
+    },
+    {
+      "rank": 298,
+      "username": "fe21cb49ffd12a2f5d3de7b8373bf7a6",
+      "displayName": "RemarkableJadeCheetah",
+      "races": 17,
+      "accuracy": 92.56,
+      "wpm": 90.3,
+      "points": 2284,
+      "ppr": 134
+    }
+  ],
+  "_syncedAt": 1795985112079
 }
