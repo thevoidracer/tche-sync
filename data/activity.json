@@ -1,16 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-11-29 03:00:00",
-      "racer": "Eclipse",
-      "races": 1
-    },
-    {
-      "hour": "2026-11-29 04:00:00",
-      "racer": "Eclipse",
-      "races": 5
-    },
-    {
       "hour": "2026-11-29 15:00:00",
       "racer": "D4_B3St",
       "races": 34
@@ -49,8 +39,38 @@
       "hour": "2026-11-30 01:00:00",
       "racer": "Daws is bas",
       "races": 4
+    },
+    {
+      "hour": "2026-11-30 02:00:00",
+      "racer": "D4_B3St",
+      "races": 26
+    },
+    {
+      "hour": "2026-11-30 03:00:00",
+      "racer": "Eclipse",
+      "races": 50
+    },
+    {
+      "hour": "2026-11-30 04:00:00",
+      "racer": "Eclipse",
+      "races": 83
+    },
+    {
+      "hour": "2026-11-30 06:00:00",
+      "racer": "Eclipse",
+      "races": 122
+    },
+    {
+      "hour": "2026-11-30 07:00:00",
+      "racer": "Eclipse",
+      "races": 63
+    },
+    {
+      "hour": "2026-11-30 07:00:00",
+      "racer": "asteroids",
+      "races": 1
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796004840598
+  "_syncedAt": 1796038364949
 }

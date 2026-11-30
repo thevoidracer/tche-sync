@@ -611,7 +611,7 @@
       "label": "Forever Nitro (11/29/2026 – 12/6/2026)",
       "racers": [
         {
-          "rank": 162,
+          "rank": 232,
           "username": "75ece50e19f0ca3d92787e4a86138578",
           "displayName": "rorok09",
           "races": 66,
@@ -621,17 +621,17 @@
           "ppr": 141
         },
         {
-          "rank": 309,
+          "rank": 296,
           "username": "d4_b3st",
           "displayName": "D4_B3St",
-          "races": 24,
-          "accuracy": 94.62,
-          "wpm": 75,
-          "points": 3122,
-          "ppr": 130
+          "races": 50,
+          "accuracy": 93.96,
+          "wpm": 73.4,
+          "points": 6423,
+          "ppr": 128
         },
         {
-          "rank": 462,
+          "rank": 632,
           "username": "5c82f577cc0818d2b898679cfa5d9ad8",
           "displayName": "Daws is bas",
           "races": 4,
@@ -641,7 +641,7 @@
           "ppr": 116
         },
         {
-          "rank": 482,
+          "rank": 660,
           "username": "me_likey_typey",
           "displayName": "me_likey_typey",
           "races": 3,
@@ -651,7 +651,7 @@
           "ppr": 99
         },
         {
-          "rank": 488,
+          "rank": 667,
           "username": "e15c66b54114e594bdd4281610664507",
           "displayName": "Nitrex",
           "races": 2,
@@ -659,10 +659,20 @@
           "wpm": 97.4,
           "points": 265,
           "ppr": 133
+        },
+        {
+          "rank": 713,
+          "username": "ace1inee",
+          "displayName": "asteroids",
+          "races": 1,
+          "accuracy": 93.68,
+          "wpm": 76,
+          "points": 129,
+          "ppr": 129
         }
       ],
       "isCurrent": true,
-      "_syncedAt": 1796004818561
+      "_syncedAt": 1796038343373
     }
   },
   "order": [
@@ -671,5 +681,5 @@
     "NitroCity"
   ],
   "currentValue": "ForeverNitro",
-  "_syncedAt": 1796004818561
+  "_syncedAt": 1796038343373
 }
