@@ -58,7 +58,7 @@
     },
     {
       "id": "1398",
-      "status": "Pending",
+      "status": "Active",
       "title": "Nitro Christmas ❄️ - Seeding",
       "desc": "This event is part of a tournament. Seeding round for Nitro Christmas ❄️\n\nWelcome to the Nitro Christmas tournament, hosted to celebrate the holiday season and the arrival of winter. Created to highlight outstanding Nitro Type teams and bring racers together, this competition features a total prize pool of 10M to 20M NT Cash distributed among the top finishers. Prepare your team, sharpen your typing skills, and join us for an exciting winter celebration.",
       "start": "12/01/2026, 04:00 PM",
@@ -66,7 +66,7 @@
     },
     {
       "id": "1551",
-      "status": "Pending",
+      "status": "Active",
       "title": "Monthly Tracker - November - Dec 5Recurring comp",
       "desc": "Tracking monthly races for the team.",
       "start": "12/01/2026, 05:00 AM",
@@ -170,7 +170,7 @@
     },
     {
       "id": "1550",
-      "status": "Active",
+      "status": "Concluded",
       "title": "Monthly Tracker - NovemberRecurring comp",
       "desc": "Tracking monthly races for the team.",
       "start": "11/01/2026, 04:00 AM",
@@ -218,5 +218,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796084460856
+  "_syncedAt": 1796142015785
 }

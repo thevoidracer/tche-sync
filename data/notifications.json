@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "key": "milestone:d4_b3st:2500",
+      "type": "milestone",
+      "text": "D4_B3St crossed 2,500 lifetime races!",
+      "meta": {
+        "username": "d4_b3st",
+        "milestone": 2500
+      },
+      "createdAt": 1796142066947
+    },
+    {
+      "key": "comp-live:1398",
+      "type": "comp-live",
+      "text": "Cash comp \"Nitro Christmas ❄️ - Seeding\" is now live!",
+      "meta": {
+        "eventId": "1398"
+      },
+      "createdAt": 1796142066947
+    },
+    {
+      "key": "comp-live:1551",
+      "type": "comp-live",
+      "text": "Cash comp \"Monthly Tracker - November - Dec 5Recurring comp\" is now live!",
+      "meta": {
+        "eventId": "1551"
+      },
+      "createdAt": 1796142066947
+    },
+    {
       "key": "comp-live:1650",
       "type": "comp-live",
       "text": "Cash comp \"Weekly Cash Comp - Nov 30Recurring comp\" is now live!",
@@ -978,5 +1006,5 @@
       "createdAt": 1792534171406
     }
   ],
-  "_syncedAt": 1796084510695
+  "_syncedAt": 1796142066947
 }
