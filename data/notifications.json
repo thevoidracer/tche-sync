@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "key": "comp-live:1650",
+      "type": "comp-live",
+      "text": "Cash comp \"Weekly Cash Comp - Nov 30Recurring comp\" is now live!",
+      "meta": {
+        "eventId": "1650"
+      },
+      "createdAt": 1796084510695
+    },
+    {
       "key": "comp-live:1386",
       "type": "comp-live",
       "text": "Cash comp \"New Season Cash Comp\" is now live!",
@@ -969,5 +978,5 @@
       "createdAt": 1792534171406
     }
   ],
-  "_syncedAt": 1796038385443
+  "_syncedAt": 1796084510695
 }
