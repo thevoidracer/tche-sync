@@ -2,8 +2,8 @@
   "thresholds": {
     "minRaces": 500,
     "minWPM": 50,
-    "tierA": 90,
-    "tierB": 81,
+    "tierA": 89,
+    "tierB": 80,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -40,7 +40,7 @@
       "nickname": "Original Gangster",
       "role": "officer",
       "squad": "Phantom 10k",
-      "tier": "B",
+      "tier": "A",
       "avgWPM": 89,
       "topWPM": 118,
       "lifetimeRaces": 12903,
@@ -102,14 +102,14 @@
     {
       "username": "me_likey_typey",
       "displayName": "me_likey_typey",
-      "nickname": "I Hate Words",
+      "nickname": "Spur of the Moment",
       "role": "officer",
       "squad": "Investor 1k",
       "tier": "C",
-      "avgWPM": 60,
+      "avgWPM": 53,
       "topWPM": 82,
-      "lifetimeRaces": 9603,
-      "teamRaces": 1557,
+      "lifetimeRaces": 9621,
+      "teamRaces": 1575,
       "joined": "09/09/26"
     },
     {
@@ -118,7 +118,7 @@
       "nickname": "TOUGE「峠」VIPER",
       "role": "member",
       "squad": "Entrepreneur 500",
-      "tier": "B",
+      "tier": "A",
       "avgWPM": 89,
       "topWPM": 109,
       "lifetimeRaces": 2032,
@@ -132,10 +132,10 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "A",
-      "avgWPM": 101,
+      "avgWPM": 97,
       "topWPM": 138,
-      "lifetimeRaces": 1727,
-      "teamRaces": 499,
+      "lifetimeRaces": 1738,
+      "teamRaces": 510,
       "joined": "09/29/26"
     },
     {
@@ -183,7 +183,7 @@
       "nickname": "Epic Engager",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "C",
+      "tier": "B",
       "avgWPM": 80,
       "topWPM": 94,
       "lifetimeRaces": 1034,
@@ -236,10 +236,10 @@
       "role": "member",
       "squad": "Investor 1k",
       "tier": "B",
-      "avgWPM": 83,
+      "avgWPM": 86,
       "topWPM": 119,
-      "lifetimeRaces": 6037,
-      "teamRaces": 1008,
+      "lifetimeRaces": 6093,
+      "teamRaces": 1064,
       "joined": "10/15/26"
     },
     {
@@ -277,21 +277,21 @@
       "tier": "B",
       "avgWPM": 87,
       "topWPM": 100,
-      "lifetimeRaces": 1747,
-      "teamRaces": 397,
+      "lifetimeRaces": 1754,
+      "teamRaces": 404,
       "joined": "10/19/26"
     },
     {
       "username": "7e2ebd57815c8b20f963c1e4b569628c",
       "displayName": "fqominsed",
-      "nickname": "Un-be-leaf-able!",
+      "nickname": "Impawsive",
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "B",
-      "avgWPM": 87,
+      "avgWPM": 88,
       "topWPM": 120,
-      "lifetimeRaces": 1660,
-      "teamRaces": 475,
+      "lifetimeRaces": 1675,
+      "teamRaces": 490,
       "joined": "10/21/26"
     },
     {
@@ -444,10 +444,10 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "A",
-      "avgWPM": 102,
+      "avgWPM": 101,
       "topWPM": 128,
-      "lifetimeRaces": 1606,
-      "teamRaces": 405,
+      "lifetimeRaces": 1607,
+      "teamRaces": 407,
       "joined": "11/04/26"
     },
     {
@@ -469,7 +469,7 @@
       "nickname": "Raking in Wins",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "C",
+      "tier": "B",
       "avgWPM": 80,
       "topWPM": 115,
       "lifetimeRaces": 2640,
@@ -507,12 +507,12 @@
       "displayName": "D4_B3St",
       "nickname": "Any% Speedrunner",
       "role": "member",
-      "squad": "Starter Fund",
+      "squad": "Side Hustler 100",
       "tier": "C",
-      "avgWPM": 74,
+      "avgWPM": 75,
       "topWPM": 100,
-      "lifetimeRaces": 2506,
-      "teamRaces": 366,
+      "lifetimeRaces": 2533,
+      "teamRaces": 393,
       "joined": "11/21/26"
     },
     {
@@ -530,5 +530,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796142046506
+  "_syncedAt": 1796220001386
 }
