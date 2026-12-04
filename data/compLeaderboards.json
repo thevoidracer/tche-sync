@@ -9,11 +9,11 @@
         "displayName": "t_unknown",
         "nickname": "Ghost Lap",
         "squad": "Investor 1k",
-        "races": 230,
-        "wpm": 83.3,
-        "accuracy": 94.67,
-        "points": 30848,
-        "tier": "B"
+        "races": 349,
+        "wpm": 82.5,
+        "accuracy": 94.53,
+        "points": 46593,
+        "tier": "C"
       },
       {
         "rank": 2,
@@ -22,10 +22,10 @@
         "displayName": "rorok09",
         "nickname": "Original Gangster",
         "squad": "Phantom 10k",
-        "races": 151,
-        "wpm": 88.7,
-        "accuracy": 97,
-        "points": 21145,
+        "races": 241,
+        "wpm": 87.5,
+        "accuracy": 97.09,
+        "points": 33631,
         "tier": "B"
       },
       {
@@ -35,10 +35,10 @@
         "displayName": "KirbyDelta",
         "nickname": "Racer's Best Friend",
         "squad": "Dominator 2.5k",
-        "races": 150,
+        "races": 175,
         "wpm": 81.4,
-        "accuracy": 95.02,
-        "points": 20057,
+        "accuracy": 95.09,
+        "points": 23413,
         "tier": "B"
       },
       {
@@ -48,10 +48,10 @@
         "displayName": "PootsyWafflebiscuits",
         "nickname": "Nitro Libre",
         "squad": "Dominator 2.5k",
-        "races": 133,
-        "wpm": 90.6,
-        "accuracy": 97.79,
-        "points": 18896,
+        "races": 152,
+        "wpm": 90.5,
+        "accuracy": 97.76,
+        "points": 21582,
         "tier": "B"
       },
       {
@@ -70,6 +70,19 @@
       {
         "rank": 6,
         "tag": "IMT",
+        "username": "Safire",
+        "displayName": "Safire",
+        "nickname": "Epic Nitro User",
+        "squad": "Side Hustler 100",
+        "races": 78,
+        "wpm": 48.1,
+        "accuracy": 85.13,
+        "points": 8236,
+        "tier": "C"
+      },
+      {
+        "rank": 7,
+        "tag": "IMT",
         "username": "GregThe2ndFastTyper",
         "displayName": "GregThe2ndFastTyper",
         "nickname": "Ghost Lap",
@@ -79,19 +92,6 @@
         "accuracy": 95.19,
         "points": 10656,
         "tier": "A"
-      },
-      {
-        "rank": 7,
-        "tag": "IMT",
-        "username": "Safire",
-        "displayName": "Safire",
-        "nickname": "Epic Nitro User",
-        "squad": "Side Hustler 100",
-        "races": 70,
-        "wpm": 48,
-        "accuracy": 84.97,
-        "points": 7374,
-        "tier": "C"
       },
       {
         "rank": 8,
@@ -148,31 +148,44 @@
       {
         "rank": 12,
         "tag": "IMT",
-        "username": "Sile314",
-        "displayName": "Sile314",
-        "nickname": "Filthy Rich",
-        "squad": "Side Hustler 100",
-        "races": 14,
-        "wpm": 111.2,
-        "accuracy": 96.18,
-        "points": 2095,
-        "tier": "A"
-      },
-      {
-        "rank": 13,
-        "tag": "IMT",
         "username": "I KC Zadkiel I",
         "displayName": "I KC Zadkiel I",
         "nickname": "Ghost Lap",
         "squad": "Entrepreneur 500",
-        "races": 14,
-        "wpm": 74,
-        "accuracy": 93.02,
-        "points": 1784,
+        "races": 21,
+        "wpm": 75.9,
+        "accuracy": 92.49,
+        "points": 2679,
         "tier": "C"
       },
       {
+        "rank": 13,
+        "tag": "IMT",
+        "username": "Sile314",
+        "displayName": "Sile314",
+        "nickname": "Filthy Rich",
+        "squad": "Side Hustler 100",
+        "races": 17,
+        "wpm": 110.5,
+        "accuracy": 95.97,
+        "points": 2533,
+        "tier": "A"
+      },
+      {
         "rank": 14,
+        "tag": "IMT",
+        "username": "- 9te -",
+        "displayName": "- 9te -",
+        "nickname": "TOUGE「峠」VIPER",
+        "squad": "Entrepreneur 500",
+        "races": 4,
+        "wpm": 86.7,
+        "accuracy": 85.08,
+        "points": 488,
+        "tier": "B"
+      },
+      {
+        "rank": 15,
         "tag": "IMT",
         "username": "UJAADDAH",
         "displayName": "UJAADDAH",
@@ -185,6 +198,6 @@
         "tier": "A"
       }
     ],
-    "_syncedAt": 1796374733135
+    "_syncedAt": 1796406041884
   }
 }
