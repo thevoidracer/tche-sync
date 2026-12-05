@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "key": "new-member:6c4f8636a3e3235c8860b8047336150a",
+      "type": "new-member",
+      "text": "ThePeakestMintyRacer joined the team.",
+      "meta": {
+        "username": "6c4f8636a3e3235c8860b8047336150a"
+      },
+      "createdAt": 1796488582531
+    },
+    {
       "key": "milestone:d4_b3st:2500",
       "type": "milestone",
       "text": "D4_B3St crossed 2,500 lifetime races!",
@@ -1006,5 +1015,5 @@
       "createdAt": 1792534171406
     }
   ],
-  "_syncedAt": 1796429488672
+  "_syncedAt": 1796488582531
 }

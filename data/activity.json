@@ -1,54 +1,9 @@
 {
   "hours": [
     {
-      "hour": "2026-12-04 10:00:00",
-      "racer": "rorok09",
-      "races": 39
-    },
-    {
-      "hour": "2026-12-04 11:00:00",
-      "racer": "rorok09",
-      "races": 51
-    },
-    {
-      "hour": "2026-12-04 13:00:00",
-      "racer": "PootsyWafflebiscuits",
-      "races": 19
-    },
-    {
-      "hour": "2026-12-04 14:00:00",
-      "racer": "KirbyDelta",
-      "races": 25
-    },
-    {
-      "hour": "2026-12-04 14:00:00",
-      "racer": "Safire",
-      "races": 3
-    },
-    {
-      "hour": "2026-12-04 15:00:00",
-      "racer": "t_unknown",
-      "races": 24
-    },
-    {
-      "hour": "2026-12-04 15:00:00",
-      "racer": "I KC Zadkiel I",
-      "races": 7
-    },
-    {
-      "hour": "2026-12-04 15:00:00",
-      "racer": "- 9te -",
-      "races": 4
-    },
-    {
-      "hour": "2026-12-04 15:00:00",
-      "racer": "Safire",
-      "races": 3
-    },
-    {
       "hour": "2026-12-04 16:00:00",
       "racer": "t_unknown",
-      "races": 59
+      "races": 29
     },
     {
       "hour": "2026-12-04 16:00:00",
@@ -67,12 +22,12 @@
     },
     {
       "hour": "2026-12-04 17:00:00",
-      "racer": "Sile314",
+      "racer": "loganim12btw",
       "races": 3
     },
     {
       "hour": "2026-12-04 17:00:00",
-      "racer": "loganim12btw",
+      "racer": "Sile314",
       "races": 3
     },
     {
@@ -134,8 +89,13 @@
       "hour": "2026-12-04 23:00:00",
       "racer": "KirbyDelta",
       "races": 20
+    },
+    {
+      "hour": "2026-12-05 02:00:00",
+      "racer": "ThePeakestMintyRacer",
+      "races": 0
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796429473115
+  "_syncedAt": 1796488567126
 }

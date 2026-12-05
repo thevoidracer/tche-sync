@@ -2,8 +2,8 @@
   "thresholds": {
     "minRaces": 500,
     "minWPM": 50,
-    "tierA": 91,
-    "tierB": 81,
+    "tierA": 93,
+    "tierB": 80,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -183,7 +183,7 @@
       "nickname": "Epic Engager",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "C",
+      "tier": "B",
       "avgWPM": 80,
       "topWPM": 94,
       "lifetimeRaces": 1034,
@@ -222,7 +222,7 @@
       "nickname": "Olde School",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "A",
+      "tier": "B",
       "avgWPM": 91,
       "topWPM": 132,
       "lifetimeRaces": 7015,
@@ -235,7 +235,7 @@
       "nickname": "Ghost Lap",
       "role": "officer",
       "squad": "Investor 1k",
-      "tier": "C",
+      "tier": "B",
       "avgWPM": 80,
       "topWPM": 119,
       "lifetimeRaces": 6386,
@@ -417,7 +417,7 @@
       "nickname": "Raking in Wins",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "C",
+      "tier": "B",
       "avgWPM": 80,
       "topWPM": 115,
       "lifetimeRaces": 2640,
@@ -449,8 +449,21 @@
       "lifetimeRaces": 712,
       "teamRaces": 25,
       "joined": "11/26/26"
+    },
+    {
+      "username": "6c4f8636a3e3235c8860b8047336150a",
+      "displayName": "ThePeakestMintyRacer",
+      "nickname": "Shadow in the Snow",
+      "role": "member",
+      "squad": null,
+      "tier": "C",
+      "avgWPM": 73,
+      "topWPM": 105,
+      "lifetimeRaces": 6965,
+      "teamRaces": 0,
+      "joined": "12/05/26"
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796429473115
+  "_syncedAt": 1796488567125
 }

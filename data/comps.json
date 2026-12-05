@@ -1,6 +1,14 @@
 {
   "events": [
     {
+      "id": "1716",
+      "status": "Pending",
+      "title": "Monthly Tracker - November - Jan 5Recurring comp",
+      "desc": "Tracking monthly races for the team.",
+      "start": "01/05/2027, 03:45 PM",
+      "end": "01/31/2027, 05:00 AM"
+    },
+    {
       "id": "1405",
       "status": "Pending",
       "title": "New Years Eve Legends",
@@ -154,5 +162,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796429443080
+  "_syncedAt": 1796488537216
 }

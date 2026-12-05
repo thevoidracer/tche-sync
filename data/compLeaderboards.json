@@ -13,7 +13,7 @@
         "wpm": 82.5,
         "accuracy": 94.53,
         "points": 46593,
-        "tier": "C"
+        "tier": "B"
       },
       {
         "rank": 2,
@@ -196,8 +196,21 @@
         "accuracy": 85.08,
         "points": 488,
         "tier": "B"
+      },
+      {
+        "rank": 16,
+        "tag": "IMT",
+        "username": "ThePeakestMintyRacer",
+        "displayName": "ThePeakestMintyRacer",
+        "nickname": "Shadow in the Snow",
+        "squad": null,
+        "races": 0,
+        "wpm": 0,
+        "accuracy": 0,
+        "points": 0,
+        "tier": "C"
       }
     ],
-    "_syncedAt": 1796429492463
+    "_syncedAt": 1796488586246
   }
 }
