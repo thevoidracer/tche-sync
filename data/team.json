@@ -1,11 +1,11 @@
 {
   "tag": "IMT",
   "name": "Immortal Legends",
-  "members": 35,
+  "members": 34,
   "activePercent": 66,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2905,
+  "profileViews": 2911,
   "leagueTier": 11,
   "racers": [
     {
@@ -13,14 +13,14 @@
       "displayName": "PootsyWafflebiscuits",
       "role": "officer",
       "joinStamp": 1782328567,
-      "allTimeRaces": 21270,
-      "wpm": 88,
+      "allTimeRaces": 21286,
+      "wpm": 93,
       "highestWPM": 110,
-      "teamRaces": 3631,
+      "teamRaces": 3647,
       "acc": 97.58,
       "season": null,
       "status": "active",
-      "lastLogin": 1796390474
+      "lastLogin": 1796416512
     },
     {
       "username": "jonathan711111",
@@ -69,14 +69,14 @@
       "displayName": "Nish_OUT",
       "role": "member",
       "joinStamp": 1790717942,
-      "allTimeRaces": 1782,
-      "wpm": 98,
+      "allTimeRaces": 1792,
+      "wpm": 97,
       "highestWPM": 138,
-      "teamRaces": 554,
-      "acc": 96.83,
+      "teamRaces": 564,
+      "acc": 96.85,
       "season": null,
       "status": "active",
-      "lastLogin": 1796336042
+      "lastLogin": 1796413483
     },
     {
       "username": "crxy99",
@@ -121,20 +121,6 @@
       "lastLogin": 1796398753
     },
     {
-      "username": "d4_b3st",
-      "displayName": "D4_B3St",
-      "role": "member",
-      "joinStamp": 1795293003,
-      "allTimeRaces": 2600,
-      "wpm": 74,
-      "highestWPM": 103,
-      "teamRaces": 460,
-      "acc": 94.64,
-      "season": null,
-      "status": "active",
-      "lastLogin": 1796337234
-    },
-    {
       "username": "75ece50e19f0ca3d92787e4a86138578",
       "displayName": "rorok09",
       "role": "officer",
@@ -153,14 +139,14 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 9425,
-      "wpm": 81,
+      "allTimeRaces": 9500,
+      "wpm": 74,
       "highestWPM": 102,
-      "teamRaces": 3400,
-      "acc": 93.13,
+      "teamRaces": 3475,
+      "acc": 93.11,
       "season": null,
       "status": "active",
-      "lastLogin": 1796405965
+      "lastLogin": 1796424868
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
@@ -251,14 +237,14 @@
       "displayName": "sterling757",
       "role": "member",
       "joinStamp": 1788901014,
-      "allTimeRaces": 2750,
-      "wpm": 83,
+      "allTimeRaces": 2756,
+      "wpm": 81,
       "highestWPM": 102,
-      "teamRaces": 131,
-      "acc": 94.98,
+      "teamRaces": 137,
+      "acc": 94.97,
       "season": null,
       "status": "active",
-      "lastLogin": 1795210585
+      "lastLogin": 1796416785
     },
     {
       "username": "7f0032fd385260dbd67780a4c053a0f3",
@@ -335,14 +321,14 @@
       "displayName": "UJAADDAH",
       "role": "member",
       "joinStamp": 1792806291,
-      "allTimeRaces": 1949,
+      "allTimeRaces": 1970,
       "wpm": 104,
       "highestWPM": 127,
-      "teamRaces": 416,
-      "acc": 90.72,
+      "teamRaces": 437,
+      "acc": 90.76,
       "season": null,
       "status": "active",
-      "lastLogin": 1796249833
+      "lastLogin": 1796415537
     },
     {
       "username": "taylorja32",
@@ -468,21 +454,21 @@
       "acc": 86.55,
       "season": null,
       "status": "active",
-      "lastLogin": 1796404509
+      "lastLogin": 1796411497
     },
     {
       "username": "me_likey_typey",
       "displayName": "me_likey_typey",
       "role": "officer",
       "joinStamp": 1788972945,
-      "allTimeRaces": 9667,
-      "wpm": 56,
+      "allTimeRaces": 9684,
+      "wpm": 52,
       "highestWPM": 82,
-      "teamRaces": 1621,
-      "acc": 80.41,
+      "teamRaces": 1638,
+      "acc": 80.46,
       "season": null,
       "status": "active",
-      "lastLogin": 1796333627
+      "lastLogin": 1796413564
     },
     {
       "username": "nataliefinger",
@@ -501,19 +487,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 83157,
+      "races": 83305,
       "avgWPM": 79,
       "avgAcc": 94.97,
-      "members": 35
+      "members": 34
     },
     "daily": {
-      "races": 367,
-      "avgWPM": 84,
-      "avgAcc": 95.49,
-      "members": 35
+      "races": 424,
+      "avgWPM": 82,
+      "avgAcc": 94.57,
+      "members": 34
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1796405965921
+  "_syncedAt": 1796429419953
 }
