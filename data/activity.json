@@ -1,86 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-12-04 16:00:00",
-      "racer": "t_unknown",
-      "races": 29
-    },
-    {
-      "hour": "2026-12-04 16:00:00",
-      "racer": "Safire",
-      "races": 1
-    },
-    {
-      "hour": "2026-12-04 17:00:00",
-      "racer": "t_unknown",
-      "races": 36
-    },
-    {
-      "hour": "2026-12-04 17:00:00",
-      "racer": "KirbyDelta",
-      "races": 25
-    },
-    {
-      "hour": "2026-12-04 17:00:00",
-      "racer": "loganim12btw",
-      "races": 3
-    },
-    {
-      "hour": "2026-12-04 17:00:00",
-      "racer": "Sile314",
-      "races": 3
-    },
-    {
-      "hour": "2026-12-04 17:00:00",
-      "racer": "Safire",
-      "races": 1
-    },
-    {
-      "hour": "2026-12-04 18:00:00",
-      "racer": "KirbyDelta",
-      "races": 25
-    },
-    {
-      "hour": "2026-12-04 19:00:00",
-      "racer": "me_likey_typey",
-      "races": 10
-    },
-    {
-      "hour": "2026-12-04 19:00:00",
-      "racer": "Nish_OUT",
-      "races": 10
-    },
-    {
-      "hour": "2026-12-04 19:00:00",
-      "racer": "PootsyWafflebiscuits",
-      "races": 4
-    },
-    {
-      "hour": "2026-12-04 20:00:00",
-      "racer": "UJAADDAH",
-      "races": 21
-    },
-    {
-      "hour": "2026-12-04 20:00:00",
-      "racer": "PootsyWafflebiscuits",
-      "races": 9
-    },
-    {
-      "hour": "2026-12-04 20:00:00",
-      "racer": "me_likey_typey",
-      "races": 7
-    },
-    {
-      "hour": "2026-12-04 20:00:00",
-      "racer": "sterling757",
-      "races": 6
-    },
-    {
-      "hour": "2026-12-04 21:00:00",
-      "racer": "PootsyWafflebiscuits",
-      "races": 3
-    },
-    {
       "hour": "2026-12-04 22:00:00",
       "racer": "KirbyDelta",
       "races": 5
@@ -94,8 +14,33 @@
       "hour": "2026-12-05 02:00:00",
       "racer": "ThePeakestMintyRacer",
       "races": 0
+    },
+    {
+      "hour": "2026-12-05 19:00:00",
+      "racer": "KirbyDelta",
+      "races": 25
+    },
+    {
+      "hour": "2026-12-05 20:00:00",
+      "racer": "rorok09",
+      "races": 69
+    },
+    {
+      "hour": "2026-12-05 20:00:00",
+      "racer": "KirbyDelta",
+      "races": 25
+    },
+    {
+      "hour": "2026-12-05 21:00:00",
+      "racer": "KirbyDelta",
+      "races": 50
+    },
+    {
+      "hour": "2026-12-05 21:00:00",
+      "racer": "rorok09",
+      "races": 30
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796488567126
+  "_syncedAt": 1796511043778
 }
