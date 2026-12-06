@@ -1,27 +1,27 @@
 {
   "racers": [
     {
-      "rank": 159,
+      "rank": 273,
+      "username": "kirbydelta",
+      "displayName": "KirbyDelta",
+      "races": 50,
+      "accuracy": 93.47,
+      "wpm": 75.3,
+      "points": 6433,
+      "ppr": 129
+    },
+    {
+      "rank": 290,
       "username": "75ece50e19f0ca3d92787e4a86138578",
       "displayName": "rorok09",
-      "races": 99,
-      "accuracy": 97.01,
-      "wpm": 89.1,
-      "points": 13882,
+      "races": 43,
+      "accuracy": 96.96,
+      "wpm": 89.2,
+      "points": 6028,
       "ppr": 140
     },
     {
-      "rank": 171,
-      "username": "kirbydelta",
-      "displayName": "KirbyDelta",
-      "races": 100,
-      "accuracy": 93.82,
-      "wpm": 77.2,
-      "points": 13002,
-      "ppr": 130
-    },
-    {
-      "rank": 725,
+      "rank": 714,
       "username": "ace1inee",
       "displayName": "asteroids",
       "races": 1,
@@ -29,7 +29,17 @@
       "wpm": 98.1,
       "points": 143,
       "ppr": 143
+    },
+    {
+      "rank": 745,
+      "username": "me_likey_typey",
+      "displayName": "me_likey_typey",
+      "races": 1,
+      "accuracy": 90.38,
+      "wpm": 48,
+      "points": 112,
+      "ppr": 112
     }
   ],
-  "_syncedAt": 1796560668760
+  "_syncedAt": 1796590594288
 }

@@ -1,11 +1,11 @@
 {
   "tag": "IMT",
   "name": "Immortal Legends",
-  "members": 35,
+  "members": 33,
   "activePercent": 60,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2921,
+  "profileViews": 2923,
   "leagueTier": 11,
   "racers": [
     {
@@ -189,20 +189,6 @@
       "season": null,
       "status": "active",
       "lastLogin": 1796397829
-    },
-    {
-      "username": "5c82f577cc0818d2b898679cfa5d9ad8",
-      "displayName": "Daws is bas",
-      "role": "member",
-      "joinStamp": 1795732671,
-      "allTimeRaces": 712,
-      "wpm": 52,
-      "highestWPM": 77,
-      "teamRaces": 25,
-      "acc": 92.92,
-      "season": null,
-      "status": "active",
-      "lastLogin": 1796080911
     },
     {
       "username": "ace1inee",
@@ -461,28 +447,14 @@
       "displayName": "me_likey_typey",
       "role": "officer",
       "joinStamp": 1788972945,
-      "allTimeRaces": 9684,
-      "wpm": 52,
+      "allTimeRaces": 9685,
+      "wpm": 51,
       "highestWPM": 82,
-      "teamRaces": 1638,
+      "teamRaces": 1639,
       "acc": 80.46,
       "season": null,
       "status": "active",
-      "lastLogin": 1796413564
-    },
-    {
-      "username": "6c4f8636a3e3235c8860b8047336150a",
-      "displayName": "ThePeakestMintyRacer",
-      "role": "member",
-      "joinStamp": 1796437002,
-      "allTimeRaces": 6965,
-      "wpm": 73,
-      "highestWPM": 105,
-      "teamRaces": 0,
-      "acc": 0,
-      "season": null,
-      "status": "active",
-      "lastLogin": 1796533725
+      "lastLogin": 1796579909
     },
     {
       "username": "nataliefinger",
@@ -501,19 +473,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 83505,
+      "races": 83510,
       "avgWPM": 79,
       "avgAcc": 94.97,
-      "members": 35
+      "members": 33
     },
     "daily": {
-      "races": 198,
-      "avgWPM": 82,
-      "avgAcc": 95.71,
-      "members": 35
+      "races": 97,
+      "avgWPM": 78,
+      "avgAcc": 95.3,
+      "members": 33
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1796560569173
+  "_syncedAt": 1796590493366
 }
