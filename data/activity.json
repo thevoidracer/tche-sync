@@ -1,31 +1,21 @@
 {
   "hours": [
     {
-      "hour": "2026-12-05 20:00:00",
-      "racer": "rorok09",
-      "races": 13
-    },
-    {
-      "hour": "2026-12-05 21:00:00",
-      "racer": "KirbyDelta",
-      "races": 50
-    },
-    {
-      "hour": "2026-12-05 21:00:00",
-      "racer": "rorok09",
-      "races": 30
-    },
-    {
-      "hour": "2026-12-06 00:00:00",
-      "racer": "asteroids",
-      "races": 1
-    },
-    {
       "hour": "2026-12-06 18:00:00",
       "racer": "me_likey_typey",
       "races": 1
+    },
+    {
+      "hour": "2026-12-06 22:00:00",
+      "racer": "rorok09",
+      "races": 34
+    },
+    {
+      "hour": "2026-12-07 01:00:00",
+      "racer": "PootsyWafflebiscuits",
+      "races": 11
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796590597514
+  "_syncedAt": 1796609416994
 }

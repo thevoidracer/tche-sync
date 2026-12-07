@@ -5,6 +5,19 @@
       {
         "rank": 1,
         "tag": "IMT",
+        "username": "rorok09",
+        "displayName": "rorok09",
+        "nickname": "Original Gangster",
+        "squad": "Phantom 10k",
+        "races": 374,
+        "wpm": 88.2,
+        "accuracy": 97.14,
+        "points": 52351,
+        "tier": "A"
+      },
+      {
+        "rank": 2,
+        "tag": "IMT",
         "username": "KirbyDelta",
         "displayName": "KirbyDelta",
         "nickname": "Racer's Best Friend",
@@ -16,7 +29,7 @@
         "tier": "C"
       },
       {
-        "rank": 2,
+        "rank": 3,
         "tag": "IMT",
         "username": "t_unknown",
         "displayName": "t_unknown",
@@ -29,29 +42,16 @@
         "tier": "B"
       },
       {
-        "rank": 3,
-        "tag": "IMT",
-        "username": "rorok09",
-        "displayName": "rorok09",
-        "nickname": "Original Gangster",
-        "squad": "Phantom 10k",
-        "races": 340,
-        "wpm": 87.9,
-        "accuracy": 97.07,
-        "points": 47512,
-        "tier": "B"
-      },
-      {
         "rank": 4,
         "tag": "IMT",
         "username": "PootsyWafflebiscuits",
         "displayName": "PootsyWafflebiscuits",
         "nickname": "Nitro Libre",
         "squad": "Dominator 2.5k",
-        "races": 168,
-        "wpm": 90.6,
-        "accuracy": 97.79,
-        "points": 23873,
+        "races": 179,
+        "wpm": 90.8,
+        "accuracy": 97.75,
+        "points": 25441,
         "tier": "A"
       },
       {
@@ -211,6 +211,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1796590616885
+    "_syncedAt": 1796609436828
   }
 }

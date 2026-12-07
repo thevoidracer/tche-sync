@@ -761,15 +761,44 @@
           "ppr": 149
         }
       ],
-      "isCurrent": true,
+      "isCurrent": false,
       "_syncedAt": 1796560630904
+    },
+    "Xmaxx2026": {
+      "value": "Xmaxx2026",
+      "label": "Xmaxx 2026 (12/6/2026 – 1/10/2027)",
+      "racers": [
+        {
+          "rank": 230,
+          "username": "75ece50e19f0ca3d92787e4a86138578",
+          "displayName": "rorok09",
+          "races": 34,
+          "accuracy": 97.82,
+          "wpm": 91,
+          "points": 4840,
+          "ppr": 142
+        },
+        {
+          "rank": 410,
+          "username": "sidoh",
+          "displayName": "PootsyWafflebiscuits",
+          "races": 11,
+          "accuracy": 97.15,
+          "wpm": 93.6,
+          "points": 1569,
+          "ppr": 143
+        }
+      ],
+      "isCurrent": true,
+      "_syncedAt": 1796609395480
     }
   },
   "order": [
+    "Xmaxx2026",
     "ForeverNitro",
     "SpiritRacers",
     "NitroCity"
   ],
-  "currentValue": "ForeverNitro",
-  "_syncedAt": 1796560630904
+  "currentValue": "Xmaxx2026",
+  "_syncedAt": 1796609395480
 }

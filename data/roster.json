@@ -28,10 +28,10 @@
       "role": "officer",
       "squad": "Dominator 2.5k",
       "tier": "A",
-      "avgWPM": 93,
+      "avgWPM": 94,
       "topWPM": 110,
-      "lifetimeRaces": 21286,
-      "teamRaces": 3647,
+      "lifetimeRaces": 21297,
+      "teamRaces": 3658,
       "joined": "06/24/26"
     },
     {
@@ -40,11 +40,11 @@
       "nickname": "Original Gangster",
       "role": "officer",
       "squad": "Phantom 10k",
-      "tier": "B",
-      "avgWPM": 88,
+      "tier": "A",
+      "avgWPM": 95,
       "topWPM": 118,
-      "lifetimeRaces": 13243,
-      "teamRaces": 12433,
+      "lifetimeRaces": 13277,
+      "teamRaces": 12467,
       "joined": "07/04/26"
     },
     {
@@ -439,5 +439,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796590597513
+  "_syncedAt": 1796609416993
 }
