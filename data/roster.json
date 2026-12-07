@@ -2,7 +2,7 @@
   "thresholds": {
     "minRaces": 500,
     "minWPM": 50,
-    "tierA": 93,
+    "tierA": 97,
     "tierB": 80,
     "weeklyReq": 100
   },
@@ -27,7 +27,7 @@
       "nickname": "Nitro Libre",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "A",
+      "tier": "B",
       "avgWPM": 94,
       "topWPM": 110,
       "lifetimeRaces": 21297,
@@ -40,7 +40,7 @@
       "nickname": "Original Gangster",
       "role": "officer",
       "squad": "Phantom 10k",
-      "tier": "A",
+      "tier": "B",
       "avgWPM": 95,
       "topWPM": 118,
       "lifetimeRaces": 13277,
@@ -439,5 +439,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796609416993
+  "_syncedAt": 1796642950032
 }
