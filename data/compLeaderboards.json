@@ -5,6 +5,32 @@
       {
         "rank": 1,
         "tag": "IMT",
+        "username": "t_unknown",
+        "displayName": "t_unknown",
+        "nickname": "Ghost Lap",
+        "squad": "Investor 1k",
+        "races": 474,
+        "wpm": 82.2,
+        "accuracy": 94.04,
+        "points": 62886,
+        "tier": "B"
+      },
+      {
+        "rank": 2,
+        "tag": "IMT",
+        "username": "KirbyDelta",
+        "displayName": "KirbyDelta",
+        "nickname": "wow. such gifting",
+        "squad": "Dominator 2.5k",
+        "races": 400,
+        "wpm": 79.8,
+        "accuracy": 93.92,
+        "points": 52562,
+        "tier": "C"
+      },
+      {
+        "rank": 3,
+        "tag": "IMT",
         "username": "rorok09",
         "displayName": "rorok09",
         "nickname": "Original Gangster",
@@ -13,33 +39,7 @@
         "wpm": 88.2,
         "accuracy": 97.14,
         "points": 52351,
-        "tier": "B"
-      },
-      {
-        "rank": 2,
-        "tag": "IMT",
-        "username": "KirbyDelta",
-        "displayName": "KirbyDelta",
-        "nickname": "Racer's Best Friend",
-        "squad": "Dominator 2.5k",
-        "races": 350,
-        "wpm": 80,
-        "accuracy": 94.01,
-        "points": 46062,
-        "tier": "C"
-      },
-      {
-        "rank": 3,
-        "tag": "IMT",
-        "username": "t_unknown",
-        "displayName": "t_unknown",
-        "nickname": "Ghost Lap",
-        "squad": "Investor 1k",
-        "races": 349,
-        "wpm": 82.5,
-        "accuracy": 94.53,
-        "points": 46593,
-        "tier": "B"
+        "tier": "A"
       },
       {
         "rank": 4,
@@ -48,10 +48,10 @@
         "displayName": "PootsyWafflebiscuits",
         "nickname": "Nitro Libre",
         "squad": "Dominator 2.5k",
-        "races": 179,
-        "wpm": 90.8,
-        "accuracy": 97.75,
-        "points": 25441,
+        "races": 195,
+        "wpm": 91,
+        "accuracy": 97.71,
+        "points": 27720,
         "tier": "B"
       },
       {
@@ -59,29 +59,42 @@
         "tag": "IMT",
         "username": "me_likey_typey",
         "displayName": "me_likey_typey",
-        "nickname": "Millionaire",
+        "nickname": "Rookie Racer",
         "squad": "Investor 1k",
-        "races": 88,
-        "wpm": 53.8,
-        "accuracy": 82.32,
-        "points": 9193,
+        "races": 144,
+        "wpm": 54.4,
+        "accuracy": 81.5,
+        "points": 14927,
         "tier": "C"
       },
       {
         "rank": 6,
         "tag": "IMT",
+        "username": "RationalGoldApe",
+        "displayName": "RationalGoldApe",
+        "nickname": "Box Collector",
+        "squad": "Side Hustler 100",
+        "races": 122,
+        "wpm": 88,
+        "accuracy": 97.34,
+        "points": 17101,
+        "tier": "B"
+      },
+      {
+        "rank": 7,
+        "tag": "IMT",
         "username": "Safire",
         "displayName": "Safire",
         "nickname": "Epic Nitro User",
         "squad": "Side Hustler 100",
-        "races": 78,
+        "races": 82,
         "wpm": 48.1,
-        "accuracy": 85.13,
-        "points": 8236,
+        "accuracy": 84.97,
+        "points": 8642,
         "tier": "C"
       },
       {
-        "rank": 7,
+        "rank": 8,
         "tag": "IMT",
         "username": "GregThe2ndFastTyper",
         "displayName": "GregThe2ndFastTyper",
@@ -94,30 +107,17 @@
         "tier": "A"
       },
       {
-        "rank": 8,
-        "tag": "IMT",
-        "username": "Nish_OUT",
-        "displayName": "Nish_OUT",
-        "nickname": "Used Car Salesman",
-        "squad": "Entrepreneur 500",
-        "races": 65,
-        "wpm": 98.7,
-        "accuracy": 96.75,
-        "points": 9391,
-        "tier": "A"
-      },
-      {
         "rank": 9,
         "tag": "IMT",
-        "username": "RationalGoldApe",
-        "displayName": "RationalGoldApe",
-        "nickname": "Box Collector",
-        "squad": "Side Hustler 100",
-        "races": 51,
-        "wpm": 88.4,
-        "accuracy": 97.57,
-        "points": 7176,
-        "tier": "B"
+        "username": "I KC Zadkiel I",
+        "displayName": "I KC Zadkiel I",
+        "nickname": "Ghost Lap",
+        "squad": "Entrepreneur 500",
+        "races": 28,
+        "wpm": 75,
+        "accuracy": 91.95,
+        "points": 3540,
+        "tier": "C"
       },
       {
         "rank": 10,
@@ -148,19 +148,6 @@
       {
         "rank": 12,
         "tag": "IMT",
-        "username": "I KC Zadkiel I",
-        "displayName": "I KC Zadkiel I",
-        "nickname": "Ghost Lap",
-        "squad": "Entrepreneur 500",
-        "races": 21,
-        "wpm": 75.9,
-        "accuracy": 92.49,
-        "points": 2679,
-        "tier": "C"
-      },
-      {
-        "rank": 13,
-        "tag": "IMT",
         "username": "Sile314",
         "displayName": "Sile314",
         "nickname": "Filthy Rich",
@@ -172,7 +159,7 @@
         "tier": "A"
       },
       {
-        "rank": 14,
+        "rank": 13,
         "tag": "IMT",
         "username": "sterling757",
         "displayName": "sterling757",
@@ -185,7 +172,7 @@
         "tier": "B"
       },
       {
-        "rank": 15,
+        "rank": 14,
         "tag": "IMT",
         "username": "- 9te -",
         "displayName": "- 9te -",
@@ -198,7 +185,7 @@
         "tier": "B"
       },
       {
-        "rank": 16,
+        "rank": 15,
         "tag": "IMT",
         "username": "asteroids",
         "displayName": "asteroids",
@@ -211,6 +198,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1796642969599
+    "_syncedAt": 1796690467927
   }
 }

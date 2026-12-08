@@ -2,7 +2,7 @@
   "thresholds": {
     "minRaces": 500,
     "minWPM": 50,
-    "tierA": 97,
+    "tierA": 95,
     "tierB": 80,
     "weeklyReq": 100
   },
@@ -28,10 +28,10 @@
       "role": "officer",
       "squad": "Dominator 2.5k",
       "tier": "B",
-      "avgWPM": 94,
+      "avgWPM": 92,
       "topWPM": 110,
-      "lifetimeRaces": 21297,
-      "teamRaces": 3658,
+      "lifetimeRaces": 21313,
+      "teamRaces": 3674,
       "joined": "06/24/26"
     },
     {
@@ -40,7 +40,7 @@
       "nickname": "Original Gangster",
       "role": "officer",
       "squad": "Phantom 10k",
-      "tier": "B",
+      "tier": "A",
       "avgWPM": 95,
       "topWPM": 118,
       "lifetimeRaces": 13277,
@@ -102,14 +102,14 @@
     {
       "username": "me_likey_typey",
       "displayName": "me_likey_typey",
-      "nickname": "Millionaire",
+      "nickname": "Rookie Racer",
       "role": "officer",
       "squad": "Investor 1k",
       "tier": "C",
-      "avgWPM": 51,
+      "avgWPM": 49,
       "topWPM": 82,
-      "lifetimeRaces": 9685,
-      "teamRaces": 1639,
+      "lifetimeRaces": 9742,
+      "teamRaces": 1695,
       "joined": "09/09/26"
     },
     {
@@ -126,29 +126,16 @@
       "joined": "09/26/26"
     },
     {
-      "username": "470256",
-      "displayName": "Nish_OUT",
-      "nickname": "Used Car Salesman",
-      "role": "member",
-      "squad": "Entrepreneur 500",
-      "tier": "A",
-      "avgWPM": 97,
-      "topWPM": 138,
-      "lifetimeRaces": 1792,
-      "teamRaces": 564,
-      "joined": "09/29/26"
-    },
-    {
       "username": "5b7204df5a2e2c2bd6d6088673206b01",
       "displayName": "I KC Zadkiel I",
       "nickname": "Ghost Lap",
       "role": "member",
       "squad": "Entrepreneur 500",
       "tier": "C",
-      "avgWPM": 77,
+      "avgWPM": 75,
       "topWPM": 94,
-      "lifetimeRaces": 2680,
-      "teamRaces": 785,
+      "lifetimeRaces": 2687,
+      "teamRaces": 792,
       "joined": "10/05/26"
     },
     {
@@ -236,23 +223,23 @@
       "role": "officer",
       "squad": "Investor 1k",
       "tier": "B",
-      "avgWPM": 80,
+      "avgWPM": 83,
       "topWPM": 119,
-      "lifetimeRaces": 6386,
-      "teamRaces": 1357,
+      "lifetimeRaces": 6511,
+      "teamRaces": 1482,
       "joined": "10/15/26"
     },
     {
       "username": "kirbydelta",
       "displayName": "KirbyDelta",
-      "nickname": "Racer's Best Friend",
+      "nickname": "wow. such gifting",
       "role": "officer",
       "squad": "Dominator 2.5k",
       "tier": "C",
-      "avgWPM": 73,
+      "avgWPM": 79,
       "topWPM": 102,
-      "lifetimeRaces": 9600,
-      "teamRaces": 3575,
+      "lifetimeRaces": 9650,
+      "teamRaces": 3625,
       "joined": "10/15/26"
     },
     {
@@ -275,24 +262,11 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "B",
-      "avgWPM": 87,
-      "topWPM": 100,
-      "lifetimeRaces": 1788,
-      "teamRaces": 438,
+      "avgWPM": 86,
+      "topWPM": 101,
+      "lifetimeRaces": 1859,
+      "teamRaces": 509,
       "joined": "10/19/26"
-    },
-    {
-      "username": "53f35d28a54dfa99bfab7ecbf663428e",
-      "displayName": "loganim12btw",
-      "nickname": "Expert Extraordinaire",
-      "role": "member",
-      "squad": "Entrepreneur 500",
-      "tier": "A",
-      "avgWPM": 99,
-      "topWPM": 215,
-      "lifetimeRaces": 1335,
-      "teamRaces": 555,
-      "joined": "10/22/26"
     },
     {
       "username": "vlambjr",
@@ -379,10 +353,10 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "C",
-      "avgWPM": 49,
+      "avgWPM": 48,
       "topWPM": 108,
-      "lifetimeRaces": 1598,
-      "teamRaces": 392,
+      "lifetimeRaces": 1602,
+      "teamRaces": 396,
       "joined": "11/03/26"
     },
     {
@@ -400,7 +374,7 @@
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
-      "displayName": "JaydaYounGan-Y2K-120",
+      "displayName": "JaydaYounGan-Y2K-210",
       "nickname": "RIP",
       "role": "member",
       "squad": "Starter Fund",
@@ -439,5 +413,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796642950032
+  "_syncedAt": 1796690448516
 }
