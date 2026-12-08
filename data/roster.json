@@ -2,7 +2,7 @@
   "thresholds": {
     "minRaces": 500,
     "minWPM": 50,
-    "tierA": 92,
+    "tierA": 91,
     "tierB": 80,
     "weeklyReq": 100
   },
@@ -61,19 +61,6 @@
       "joined": "08/02/26"
     },
     {
-      "username": "b12d93562133c1f47d58fd7c2118abd6",
-      "displayName": "Namedisplayed",
-      "nickname": "Legendary Lapper",
-      "role": "member",
-      "squad": "Investor 1k",
-      "tier": "A",
-      "avgWPM": 103,
-      "topWPM": 119,
-      "lifetimeRaces": 2324,
-      "teamRaces": 1977,
-      "joined": "08/31/26"
-    },
-    {
       "username": "sterling757",
       "displayName": "sterling757",
       "nickname": "The Caped Crusader",
@@ -89,14 +76,14 @@
     {
       "username": "me_likey_typey",
       "displayName": "me_likey_typey",
-      "nickname": "Rookie Racer",
+      "nickname": "Ghost Lap",
       "role": "officer",
       "squad": "Investor 1k",
       "tier": "C",
-      "avgWPM": 49,
+      "avgWPM": 54,
       "topWPM": 82,
-      "lifetimeRaces": 9742,
-      "teamRaces": 1695,
+      "lifetimeRaces": 9793,
+      "teamRaces": 1746,
       "joined": "09/09/26"
     },
     {
@@ -119,10 +106,10 @@
       "role": "member",
       "squad": "Entrepreneur 500",
       "tier": "C",
-      "avgWPM": 75,
+      "avgWPM": 71,
       "topWPM": 94,
-      "lifetimeRaces": 2687,
-      "teamRaces": 792,
+      "lifetimeRaces": 2691,
+      "teamRaces": 796,
       "joined": "10/05/26"
     },
     {
@@ -184,10 +171,10 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "A",
-      "avgWPM": 113,
+      "avgWPM": 108,
       "topWPM": 129,
-      "lifetimeRaces": 1307,
-      "teamRaces": 171,
+      "lifetimeRaces": 1313,
+      "teamRaces": 177,
       "joined": "10/13/26"
     },
     {
@@ -196,7 +183,7 @@
       "nickname": "Olde School",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "B",
+      "tier": "A",
       "avgWPM": 91,
       "topWPM": 132,
       "lifetimeRaces": 7015,
@@ -210,10 +197,10 @@
       "role": "officer",
       "squad": "Investor 1k",
       "tier": "B",
-      "avgWPM": 83,
+      "avgWPM": 89,
       "topWPM": 119,
-      "lifetimeRaces": 6511,
-      "teamRaces": 1482,
+      "lifetimeRaces": 6626,
+      "teamRaces": 1597,
       "joined": "10/15/26"
     },
     {
@@ -222,11 +209,11 @@
       "nickname": "wow. such gifting",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "C",
-      "avgWPM": 79,
+      "tier": "B",
+      "avgWPM": 81,
       "topWPM": 102,
-      "lifetimeRaces": 9650,
-      "teamRaces": 3625,
+      "lifetimeRaces": 9700,
+      "teamRaces": 3675,
       "joined": "10/15/26"
     },
     {
@@ -249,10 +236,10 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "B",
-      "avgWPM": 86,
+      "avgWPM": 89,
       "topWPM": 101,
-      "lifetimeRaces": 1859,
-      "teamRaces": 509,
+      "lifetimeRaces": 1909,
+      "teamRaces": 559,
       "joined": "10/19/26"
     },
     {
@@ -342,8 +329,8 @@
       "tier": "C",
       "avgWPM": 48,
       "topWPM": 108,
-      "lifetimeRaces": 1602,
-      "teamRaces": 396,
+      "lifetimeRaces": 1605,
+      "teamRaces": 399,
       "joined": "11/03/26"
     },
     {
@@ -379,10 +366,10 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "B",
-      "avgWPM": 80,
+      "avgWPM": 88,
       "topWPM": 115,
-      "lifetimeRaces": 2640,
-      "teamRaces": 129,
+      "lifetimeRaces": 2656,
+      "teamRaces": 145,
       "joined": "11/05/26"
     },
     {
@@ -400,5 +387,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796728607606
+  "_syncedAt": 1796769071130
 }
