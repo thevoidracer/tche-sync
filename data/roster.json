@@ -2,7 +2,7 @@
   "thresholds": {
     "minRaces": 500,
     "minWPM": 50,
-    "tierA": 95,
+    "tierA": 92,
     "tierB": 80,
     "weeklyReq": 100
   },
@@ -27,25 +27,12 @@
       "nickname": "Nitro Libre",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "B",
+      "tier": "A",
       "avgWPM": 92,
       "topWPM": 110,
       "lifetimeRaces": 21313,
       "teamRaces": 3674,
       "joined": "06/24/26"
-    },
-    {
-      "username": "75ece50e19f0ca3d92787e4a86138578",
-      "displayName": "rorok09",
-      "nickname": "Original Gangster",
-      "role": "officer",
-      "squad": "Phantom 10k",
-      "tier": "A",
-      "avgWPM": 95,
-      "topWPM": 118,
-      "lifetimeRaces": 13277,
-      "teamRaces": 12467,
-      "joined": "07/04/26"
     },
     {
       "username": "6240c5f6dad57c347bcff59a0e6afbcc",
@@ -413,5 +400,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796690448516
+  "_syncedAt": 1796728607606
 }
