@@ -2,10 +2,10 @@
   "tag": "IMT",
   "name": "Immortal Legends",
   "members": 29,
-  "activePercent": 54,
+  "activePercent": 55,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2939,
+  "profileViews": 2941,
   "leagueTier": 11,
   "racers": [
     {
@@ -167,14 +167,14 @@
       "displayName": "asteroids",
       "role": "member",
       "joinStamp": 1792891485,
-      "allTimeRaces": 3931,
-      "wpm": 88,
+      "allTimeRaces": 3952,
+      "wpm": 83,
       "highestWPM": 120,
-      "teamRaces": 721,
+      "teamRaces": 742,
       "acc": 95.73,
       "season": null,
       "status": "active",
-      "lastLogin": 1796517201
+      "lastLogin": 1796780775
     },
     {
       "username": "gregthefasttyper",
@@ -417,19 +417,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 84199,
+      "races": 84220,
       "avgWPM": 79,
       "avgAcc": 94.96,
       "members": 29
     },
     "daily": {
-      "races": 293,
-      "avgWPM": 78,
-      "avgAcc": 93.96,
+      "races": 314,
+      "avgWPM": 79,
+      "avgAcc": 94.09,
       "members": 29
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1796769015874
+  "_syncedAt": 1796799519162
 }

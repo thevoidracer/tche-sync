@@ -769,7 +769,7 @@
       "label": "Xmaxx 2026 (12/6/2026 – 1/10/2027)",
       "racers": [
         {
-          "rank": 181,
+          "rank": 220,
           "username": "teraceeben21",
           "displayName": "t_unknown",
           "races": 240,
@@ -779,7 +779,7 @@
           "ppr": 132
         },
         {
-          "rank": 362,
+          "rank": 413,
           "username": "10712a0152fd25105448b6ef1298504b",
           "displayName": "RationalGoldApe",
           "races": 121,
@@ -789,7 +789,7 @@
           "ppr": 140
         },
         {
-          "rank": 470,
+          "rank": 520,
           "username": "kirbydelta",
           "displayName": "KirbyDelta",
           "races": 100,
@@ -799,7 +799,7 @@
           "ppr": 129
         },
         {
-          "rank": 528,
+          "rank": 583,
           "username": "me_likey_typey",
           "displayName": "me_likey_typey",
           "races": 107,
@@ -809,7 +809,7 @@
           "ppr": 106
         },
         {
-          "rank": 928,
+          "rank": 1003,
           "username": "75ece50e19f0ca3d92787e4a86138578",
           "displayName": "rorok09",
           "races": 34,
@@ -819,7 +819,7 @@
           "ppr": 142
         },
         {
-          "rank": 1017,
+          "rank": 1095,
           "username": "sidoh",
           "displayName": "PootsyWafflebiscuits",
           "races": 27,
@@ -829,7 +829,17 @@
           "ppr": 142
         },
         {
-          "rank": 1138,
+          "rank": 1229,
+          "username": "ace1inee",
+          "displayName": "asteroids",
+          "races": 21,
+          "accuracy": 95.48,
+          "wpm": 85.7,
+          "points": 2864,
+          "ppr": 136
+        },
+        {
+          "rank": 1231,
           "username": "470256",
           "displayName": "Nish_OUT",
           "races": 20,
@@ -839,7 +849,7 @@
           "ppr": 142
         },
         {
-          "rank": 1270,
+          "rank": 1350,
           "username": "85ff6f2e24db1d59f1c3ff5f3030f046",
           "displayName": "One for One",
           "races": 16,
@@ -849,7 +859,7 @@
           "ppr": 136
         },
         {
-          "rank": 1442,
+          "rank": 1524,
           "username": "5b7204df5a2e2c2bd6d6088673206b01",
           "displayName": "I KC Zadkiel I",
           "races": 11,
@@ -859,7 +869,7 @@
           "ppr": 125
         },
         {
-          "rank": 1546,
+          "rank": 1635,
           "username": "7f0032fd385260dbd67780a4c053a0f3",
           "displayName": "Sile314",
           "races": 6,
@@ -869,7 +879,7 @@
           "ppr": 148
         },
         {
-          "rank": 1604,
+          "rank": 1690,
           "username": "b6456e4c4be6acdfede3e806a662ed4c",
           "displayName": "Safire",
           "races": 7,
@@ -880,7 +890,7 @@
         }
       ],
       "isCurrent": true,
-      "_syncedAt": 1796769049009
+      "_syncedAt": 1796799551206
     }
   },
   "order": [
@@ -890,5 +900,5 @@
     "NitroCity"
   ],
   "currentValue": "Xmaxx2026",
-  "_syncedAt": 1796769049009
+  "_syncedAt": 1796799551206
 }

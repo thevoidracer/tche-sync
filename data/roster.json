@@ -3,7 +3,7 @@
     "minRaces": 500,
     "minWPM": 50,
     "tierA": 91,
-    "tierB": 80,
+    "tierB": 81,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -144,7 +144,7 @@
       "nickname": "Epic Engager",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "B",
+      "tier": "C",
       "avgWPM": 80,
       "topWPM": 94,
       "lifetimeRaces": 1034,
@@ -275,10 +275,10 @@
       "role": "member",
       "squad": "Entrepreneur 500",
       "tier": "B",
-      "avgWPM": 88,
+      "avgWPM": 83,
       "topWPM": 120,
-      "lifetimeRaces": 3931,
-      "teamRaces": 721,
+      "lifetimeRaces": 3952,
+      "teamRaces": 742,
       "joined": "10/25/26"
     },
     {
@@ -387,5 +387,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796769071130
+  "_syncedAt": 1796799572125
 }
