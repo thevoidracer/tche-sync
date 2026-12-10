@@ -20,12 +20,12 @@
         "tag": "IMT",
         "username": "me_likey_typey",
         "displayName": "me_likey_typey",
-        "nickname": "Drives Sideways",
+        "nickname": "Stormbreaker",
         "squad": "Investor 1k",
-        "races": 248,
-        "wpm": 54.5,
-        "accuracy": 83.37,
-        "points": 26309,
+        "races": 262,
+        "wpm": 54.2,
+        "accuracy": 83.49,
+        "points": 27801,
         "tier": "C"
       },
       {
@@ -83,6 +83,19 @@
       {
         "rank": 7,
         "tag": "IMT",
+        "username": "asteroids",
+        "displayName": "asteroids",
+        "nickname": "A E S T H E T I C",
+        "squad": "Entrepreneur 500",
+        "races": 43,
+        "wpm": 87.8,
+        "accuracy": 95.75,
+        "points": 5925,
+        "tier": "B"
+      },
+      {
+        "rank": 8,
+        "tag": "IMT",
         "username": "One for One",
         "displayName": "One for One",
         "nickname": "Raking in Wins",
@@ -91,10 +104,10 @@
         "wpm": 92.3,
         "accuracy": 94.28,
         "points": 4409,
-        "tier": "A"
+        "tier": "B"
       },
       {
-        "rank": 8,
+        "rank": 9,
         "tag": "IMT",
         "username": "I KC Zadkiel I",
         "displayName": "I KC Zadkiel I",
@@ -105,19 +118,6 @@
         "accuracy": 92.37,
         "points": 4050,
         "tier": "C"
-      },
-      {
-        "rank": 9,
-        "tag": "IMT",
-        "username": "asteroids",
-        "displayName": "asteroids",
-        "nickname": "A E S T H E T I C",
-        "squad": "Entrepreneur 500",
-        "races": 25,
-        "wpm": 85.4,
-        "accuracy": 95.49,
-        "points": 3407,
-        "tier": "B"
       },
       {
         "rank": 10,
@@ -156,7 +156,7 @@
         "wpm": 81,
         "accuracy": 94.76,
         "points": 1731,
-        "tier": "B"
+        "tier": "C"
       },
       {
         "rank": 13,
@@ -172,6 +172,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1796853705999
+    "_syncedAt": 1796897653608
   }
 }

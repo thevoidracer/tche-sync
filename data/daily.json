@@ -1,7 +1,7 @@
 {
   "racers": [
     {
-      "rank": 197,
+      "rank": 217,
       "username": "kirbydelta",
       "displayName": "KirbyDelta",
       "races": 100,
@@ -11,7 +11,17 @@
       "ppr": 129
     },
     {
-      "rank": 464,
+      "rank": 394,
+      "username": "me_likey_typey",
+      "displayName": "me_likey_typey",
+      "races": 67,
+      "accuracy": 85.89,
+      "wpm": 51.8,
+      "points": 7244,
+      "ppr": 108
+    },
+    {
+      "rank": 482,
       "username": "teraceeben21",
       "displayName": "t_unknown",
       "races": 44,
@@ -21,17 +31,7 @@
       "ppr": 132
     },
     {
-      "rank": 471,
-      "username": "me_likey_typey",
-      "displayName": "me_likey_typey",
-      "races": 53,
-      "accuracy": 85.96,
-      "wpm": 52.5,
-      "points": 5751,
-      "ppr": 109
-    },
-    {
-      "rank": 672,
+      "rank": 682,
       "username": "7f0032fd385260dbd67780a4c053a0f3",
       "displayName": "Sile314",
       "races": 26,
@@ -41,17 +41,17 @@
       "ppr": 148
     },
     {
-      "rank": 726,
+      "rank": 790,
       "username": "ace1inee",
       "displayName": "asteroids",
-      "races": 24,
-      "accuracy": 95.46,
-      "wpm": 85,
-      "points": 3264,
-      "ppr": 136
+      "races": 21,
+      "accuracy": 95.97,
+      "wpm": 89.5,
+      "points": 2918,
+      "ppr": 139
     },
     {
-      "rank": 899,
+      "rank": 909,
       "username": "85ff6f2e24db1d59f1c3ff5f3030f046",
       "displayName": "One for One",
       "races": 16,
@@ -61,7 +61,7 @@
       "ppr": 140
     },
     {
-      "rank": 903,
+      "rank": 914,
       "username": "10712a0152fd25105448b6ef1298504b",
       "displayName": "RationalGoldApe",
       "races": 16,
@@ -71,7 +71,7 @@
       "ppr": 139
     },
     {
-      "rank": 998,
+      "rank": 1005,
       "username": "sidoh",
       "displayName": "PootsyWafflebiscuits",
       "races": 13,
@@ -81,7 +81,7 @@
       "ppr": 139
     },
     {
-      "rank": 1215,
+      "rank": 1243,
       "username": "sterling757",
       "displayName": "sterling757",
       "races": 7,
@@ -91,5 +91,5 @@
       "ppr": 133
     }
   ],
-  "_syncedAt": 1796853682544
+  "_syncedAt": 1796897631327
 }

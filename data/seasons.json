@@ -769,7 +769,7 @@
       "label": "Xmaxx 2026 (12/6/2026 – 1/10/2027)",
       "racers": [
         {
-          "rank": 222,
+          "rank": 259,
           "username": "teraceeben21",
           "displayName": "t_unknown",
           "races": 284,
@@ -779,7 +779,7 @@
           "ppr": 132
         },
         {
-          "rank": 347,
+          "rank": 381,
           "username": "kirbydelta",
           "displayName": "KirbyDelta",
           "races": 200,
@@ -789,7 +789,7 @@
           "ppr": 129
         },
         {
-          "rank": 448,
+          "rank": 509,
           "username": "10712a0152fd25105448b6ef1298504b",
           "displayName": "RationalGoldApe",
           "races": 137,
@@ -799,17 +799,27 @@
           "ppr": 140
         },
         {
-          "rank": 511,
+          "rank": 515,
           "username": "me_likey_typey",
           "displayName": "me_likey_typey",
-          "races": 160,
-          "accuracy": 83.95,
-          "wpm": 54.9,
-          "points": 17116,
+          "races": 174,
+          "accuracy": 84.08,
+          "wpm": 54.4,
+          "points": 18608,
           "ppr": 107
         },
         {
-          "rank": 1053,
+          "rank": 1120,
+          "username": "ace1inee",
+          "displayName": "asteroids",
+          "races": 42,
+          "accuracy": 95.74,
+          "wpm": 87.6,
+          "points": 5783,
+          "ppr": 138
+        },
+        {
+          "rank": 1130,
           "username": "sidoh",
           "displayName": "PootsyWafflebiscuits",
           "races": 40,
@@ -819,7 +829,7 @@
           "ppr": 141
         },
         {
-          "rank": 1136,
+          "rank": 1210,
           "username": "75ece50e19f0ca3d92787e4a86138578",
           "displayName": "rorok09",
           "races": 34,
@@ -829,7 +839,7 @@
           "ppr": 142
         },
         {
-          "rank": 1146,
+          "rank": 1218,
           "username": "7f0032fd385260dbd67780a4c053a0f3",
           "displayName": "Sile314",
           "races": 32,
@@ -839,7 +849,7 @@
           "ppr": 148
         },
         {
-          "rank": 1188,
+          "rank": 1250,
           "username": "85ff6f2e24db1d59f1c3ff5f3030f046",
           "displayName": "One for One",
           "races": 32,
@@ -849,17 +859,7 @@
           "ppr": 138
         },
         {
-          "rank": 1326,
-          "username": "ace1inee",
-          "displayName": "asteroids",
-          "races": 24,
-          "accuracy": 95.46,
-          "wpm": 85,
-          "points": 3264,
-          "ppr": 136
-        },
-        {
-          "rank": 1388,
+          "rank": 1444,
           "username": "470256",
           "displayName": "Nish_OUT",
           "races": 20,
@@ -869,7 +869,7 @@
           "ppr": 142
         },
         {
-          "rank": 1692,
+          "rank": 1758,
           "username": "5b7204df5a2e2c2bd6d6088673206b01",
           "displayName": "I KC Zadkiel I",
           "races": 11,
@@ -879,7 +879,7 @@
           "ppr": 125
         },
         {
-          "rank": 1787,
+          "rank": 1857,
           "username": "sterling757",
           "displayName": "sterling757",
           "races": 7,
@@ -889,7 +889,7 @@
           "ppr": 133
         },
         {
-          "rank": 1859,
+          "rank": 1935,
           "username": "b6456e4c4be6acdfede3e806a662ed4c",
           "displayName": "Safire",
           "races": 7,
@@ -900,7 +900,7 @@
         }
       ],
       "isCurrent": true,
-      "_syncedAt": 1796853663266
+      "_syncedAt": 1796897613324
     }
   },
   "order": [
@@ -910,5 +910,5 @@
     "NitroCity"
   ],
   "currentValue": "Xmaxx2026",
-  "_syncedAt": 1796853663266
+  "_syncedAt": 1796897613324
 }

@@ -2,11 +2,11 @@
   "tag": "IMT",
   "name": "Immortal Legends",
   "members": 27,
-  "activePercent": 55,
+  "activePercent": 51,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2946,
-  "leagueTier": 11,
+  "profileViews": 2947,
+  "leagueTier": 12,
   "racers": [
     {
       "username": "sidoh",
@@ -153,14 +153,14 @@
       "displayName": "asteroids",
       "role": "member",
       "joinStamp": 1792891485,
-      "allTimeRaces": 3955,
-      "wpm": 81,
+      "allTimeRaces": 3973,
+      "wpm": 90,
       "highestWPM": 120,
-      "teamRaces": 745,
-      "acc": 95.73,
+      "teamRaces": 763,
+      "acc": 95.74,
       "season": null,
       "status": "active",
-      "lastLogin": 1796815760
+      "lastLogin": 1796865017
     },
     {
       "username": "gregthefasttyper",
@@ -363,14 +363,14 @@
       "displayName": "me_likey_typey",
       "role": "officer",
       "joinStamp": 1788972945,
-      "allTimeRaces": 9846,
-      "wpm": 54,
+      "allTimeRaces": 9860,
+      "wpm": 49,
       "highestWPM": 82,
-      "teamRaces": 1799,
-      "acc": 80.93,
+      "teamRaces": 1813,
+      "acc": 80.97,
       "season": null,
       "status": "active",
-      "lastLogin": 1796844255
+      "lastLogin": 1796856278
     },
     {
       "username": "nataliefinger",
@@ -389,19 +389,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 84509,
+      "races": 84541,
       "avgWPM": 79,
-      "avgAcc": 94.96,
+      "avgAcc": 94.95,
       "members": 27
     },
     "daily": {
-      "races": 308,
-      "avgWPM": 79,
-      "avgAcc": 93.75,
+      "races": 319,
+      "avgWPM": 78,
+      "avgAcc": 93.58,
       "members": 27
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1796853630197
+  "_syncedAt": 1796897579683
 }

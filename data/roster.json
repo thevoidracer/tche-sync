@@ -2,8 +2,8 @@
   "thresholds": {
     "minRaces": 500,
     "minWPM": 50,
-    "tierA": 89,
-    "tierB": 79,
+    "tierA": 91,
+    "tierB": 80,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -66,7 +66,7 @@
       "nickname": "The Caped Crusader",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "B",
+      "tier": "C",
       "avgWPM": 79,
       "topWPM": 102,
       "lifetimeRaces": 2763,
@@ -76,14 +76,14 @@
     {
       "username": "me_likey_typey",
       "displayName": "me_likey_typey",
-      "nickname": "Drives Sideways",
+      "nickname": "Stormbreaker",
       "role": "officer",
       "squad": "Investor 1k",
       "tier": "C",
-      "avgWPM": 54,
+      "avgWPM": 49,
       "topWPM": 82,
-      "lifetimeRaces": 9846,
-      "teamRaces": 1799,
+      "lifetimeRaces": 9860,
+      "teamRaces": 1813,
       "joined": "09/09/26"
     },
     {
@@ -262,10 +262,10 @@
       "role": "member",
       "squad": "Entrepreneur 500",
       "tier": "B",
-      "avgWPM": 81,
+      "avgWPM": 90,
       "topWPM": 120,
-      "lifetimeRaces": 3955,
-      "teamRaces": 745,
+      "lifetimeRaces": 3973,
+      "teamRaces": 763,
       "joined": "10/25/26"
     },
     {
@@ -339,7 +339,7 @@
       "nickname": "Raking in Wins",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "A",
+      "tier": "B",
       "avgWPM": 90,
       "topWPM": 115,
       "lifetimeRaces": 2672,
@@ -361,5 +361,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796853685950
+  "_syncedAt": 1796897634308
 }
