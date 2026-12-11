@@ -3,7 +3,7 @@
     "minRaces": 500,
     "minWPM": 50,
     "tierA": 91,
-    "tierB": 80,
+    "tierB": 81,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -28,10 +28,10 @@
       "role": "officer",
       "squad": "Dominator 2.5k",
       "tier": "B",
-      "avgWPM": 86,
+      "avgWPM": 89,
       "topWPM": 110,
-      "lifetimeRaces": 21359,
-      "teamRaces": 3720,
+      "lifetimeRaces": 21372,
+      "teamRaces": 3733,
       "joined": "06/24/26"
     },
     {
@@ -106,10 +106,10 @@
       "role": "officer",
       "squad": "Entrepreneur 500",
       "tier": "C",
-      "avgWPM": 71,
+      "avgWPM": 79,
       "topWPM": 94,
-      "lifetimeRaces": 2691,
-      "teamRaces": 796,
+      "lifetimeRaces": 2706,
+      "teamRaces": 811,
       "joined": "10/05/26"
     },
     {
@@ -144,7 +144,7 @@
       "nickname": "Epic Engager",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "B",
+      "tier": "C",
       "avgWPM": 80,
       "topWPM": 94,
       "lifetimeRaces": 1034,
@@ -196,11 +196,11 @@
       "nickname": "Ugly Sweater Champion",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "C",
-      "avgWPM": 77,
+      "tier": "B",
+      "avgWPM": 82,
       "topWPM": 102,
-      "lifetimeRaces": 9900,
-      "teamRaces": 3875,
+      "lifetimeRaces": 9947,
+      "teamRaces": 3922,
       "joined": "10/15/26"
     },
     {
@@ -223,10 +223,10 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "B",
-      "avgWPM": 88,
+      "avgWPM": 89,
       "topWPM": 101,
-      "lifetimeRaces": 1960,
-      "teamRaces": 610,
+      "lifetimeRaces": 2002,
+      "teamRaces": 652,
       "joined": "10/19/26"
     },
     {
@@ -361,5 +361,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796959471180
+  "_syncedAt": 1797018924930
 }

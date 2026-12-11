@@ -9,14 +9,27 @@
         "displayName": "KirbyDelta",
         "nickname": "Ugly Sweater Champion",
         "squad": "Dominator 2.5k",
-        "races": 650,
+        "races": 697,
         "wpm": 79.6,
-        "accuracy": 93.13,
-        "points": 84639,
-        "tier": "C"
+        "accuracy": 93.18,
+        "points": 90799,
+        "tier": "B"
       },
       {
         "rank": 2,
+        "tag": "IMT",
+        "username": "RationalGoldApe",
+        "displayName": "RationalGoldApe",
+        "nickname": "Box Collector",
+        "squad": "Side Hustler 100",
+        "races": 265,
+        "wpm": 88,
+        "accuracy": 97.29,
+        "points": 37119,
+        "tier": "B"
+      },
+      {
+        "rank": 3,
         "tag": "IMT",
         "username": "me_likey_typey",
         "displayName": "me_likey_typey",
@@ -29,29 +42,16 @@
         "tier": "C"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "tag": "IMT",
         "username": "PootsyWafflebiscuits",
         "displayName": "PootsyWafflebiscuits",
         "nickname": "Nitro Libre",
         "squad": "Dominator 2.5k",
-        "races": 241,
-        "wpm": 90.5,
-        "accuracy": 97.58,
-        "points": 34162,
-        "tier": "B"
-      },
-      {
-        "rank": 4,
-        "tag": "IMT",
-        "username": "RationalGoldApe",
-        "displayName": "RationalGoldApe",
-        "nickname": "Box Collector",
-        "squad": "Side Hustler 100",
-        "races": 223,
-        "wpm": 88,
-        "accuracy": 97.28,
-        "points": 31244,
+        "races": 254,
+        "wpm": 90.4,
+        "accuracy": 97.62,
+        "points": 36001,
         "tier": "B"
       },
       {
@@ -83,6 +83,19 @@
       {
         "rank": 7,
         "tag": "IMT",
+        "username": "I KC Zadkiel I",
+        "displayName": "I KC Zadkiel I",
+        "nickname": "Ghost Lap",
+        "squad": "Entrepreneur 500",
+        "races": 47,
+        "wpm": 75.3,
+        "accuracy": 92.64,
+        "points": 5993,
+        "tier": "C"
+      },
+      {
+        "rank": 8,
+        "tag": "IMT",
         "username": "asteroids",
         "displayName": "asteroids",
         "nickname": "A E S T H E T I C",
@@ -94,7 +107,7 @@
         "tier": "B"
       },
       {
-        "rank": 8,
+        "rank": 9,
         "tag": "IMT",
         "username": "One for One",
         "displayName": "One for One",
@@ -105,19 +118,6 @@
         "accuracy": 94.28,
         "points": 4409,
         "tier": "B"
-      },
-      {
-        "rank": 9,
-        "tag": "IMT",
-        "username": "I KC Zadkiel I",
-        "displayName": "I KC Zadkiel I",
-        "nickname": "Ghost Lap",
-        "squad": "Entrepreneur 500",
-        "races": 32,
-        "wpm": 74.1,
-        "accuracy": 92.37,
-        "points": 4050,
-        "tier": "C"
       },
       {
         "rank": 10,
@@ -172,6 +172,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1796959491348
+    "_syncedAt": 1797018944541
   }
 }
