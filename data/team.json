@@ -5,7 +5,7 @@
   "activePercent": 51,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2947,
+  "profileViews": 2954,
   "leagueTier": 12,
   "racers": [
     {
@@ -13,14 +13,14 @@
       "displayName": "PootsyWafflebiscuits",
       "role": "officer",
       "joinStamp": 1782328567,
-      "allTimeRaces": 21326,
+      "allTimeRaces": 21359,
       "wpm": 86,
       "highestWPM": 110,
-      "teamRaces": 3687,
-      "acc": 97.58,
+      "teamRaces": 3720,
+      "acc": 97.57,
       "season": null,
       "status": "active",
-      "lastLogin": 1796821037
+      "lastLogin": 1796915081
     },
     {
       "username": "jonathan711111",
@@ -97,14 +97,14 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 9800,
-      "wpm": 75,
+      "allTimeRaces": 9900,
+      "wpm": 77,
       "highestWPM": 102,
-      "teamRaces": 3775,
-      "acc": 93.13,
+      "teamRaces": 3875,
+      "acc": 93.1,
       "season": null,
       "status": "active",
-      "lastLogin": 1796851181
+      "lastLogin": 1796924428
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
@@ -151,7 +151,7 @@
     {
       "username": "ace1inee",
       "displayName": "asteroids",
-      "role": "member",
+      "role": "officer",
       "joinStamp": 1792891485,
       "allTimeRaces": 3973,
       "wpm": 90,
@@ -181,14 +181,14 @@
       "displayName": "sterling757",
       "role": "member",
       "joinStamp": 1788901014,
-      "allTimeRaces": 2763,
+      "allTimeRaces": 2766,
       "wpm": 79,
       "highestWPM": 102,
-      "teamRaces": 144,
-      "acc": 94.99,
+      "teamRaces": 147,
+      "acc": 94.93,
       "season": null,
       "status": "active",
-      "lastLogin": 1796833311
+      "lastLogin": 1796914391
     },
     {
       "username": "7f0032fd385260dbd67780a4c053a0f3",
@@ -272,7 +272,7 @@
       "acc": 92.8,
       "season": null,
       "status": "active",
-      "lastLogin": 1796821823
+      "lastLogin": 1796915368
     },
     {
       "username": "bfa8839baa0642556b69448adee42dca",
@@ -300,7 +300,7 @@
       "acc": 92.01,
       "season": null,
       "status": "active",
-      "lastLogin": 1796220475
+      "lastLogin": 1796919508
     },
     {
       "username": "2a4c23d957bacad1e38074dc8f3ddc39",
@@ -335,14 +335,14 @@
       "displayName": "RationalGoldApe",
       "role": "member",
       "joinStamp": 1792430511,
-      "allTimeRaces": 1925,
-      "wpm": 86,
+      "allTimeRaces": 1960,
+      "wpm": 88,
       "highestWPM": 101,
-      "teamRaces": 575,
+      "teamRaces": 610,
       "acc": 97.35,
       "season": null,
       "status": "active",
-      "lastLogin": 1796838281
+      "lastLogin": 1796922696
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -363,14 +363,14 @@
       "displayName": "me_likey_typey",
       "role": "officer",
       "joinStamp": 1788972945,
-      "allTimeRaces": 9860,
-      "wpm": 49,
+      "allTimeRaces": 9861,
+      "wpm": 50,
       "highestWPM": 82,
-      "teamRaces": 1813,
-      "acc": 80.97,
+      "teamRaces": 1814,
+      "acc": 80.98,
       "season": null,
       "status": "active",
-      "lastLogin": 1796856278
+      "lastLogin": 1796947855
     },
     {
       "username": "nataliefinger",
@@ -389,19 +389,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 84541,
+      "races": 84713,
       "avgWPM": 79,
       "avgAcc": 94.95,
       "members": 27
     },
     "daily": {
-      "races": 319,
-      "avgWPM": 78,
-      "avgAcc": 93.58,
+      "races": 170,
+      "avgWPM": 82,
+      "avgAcc": 94.17,
       "members": 27
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1796897579683
+  "_syncedAt": 1796959416140
 }

@@ -1,86 +1,66 @@
 {
   "hours": [
     {
-      "hour": "2026-12-09 11:00:00",
-      "racer": "asteroids",
+      "hour": "2026-12-10 13:00:00",
+      "racer": "PootsyWafflebiscuits",
+      "races": 28
+    },
+    {
+      "hour": "2026-12-10 14:00:00",
+      "racer": "KirbyDelta",
+      "races": 25
+    },
+    {
+      "hour": "2026-12-10 14:00:00",
+      "racer": "PootsyWafflebiscuits",
       "races": 3
     },
     {
-      "hour": "2026-12-09 12:00:00",
+      "hour": "2026-12-10 14:00:00",
+      "racer": "sterling757",
+      "races": 3
+    },
+    {
+      "hour": "2026-12-10 15:00:00",
+      "racer": "RationalGoldApe",
+      "races": 5
+    },
+    {
+      "hour": "2026-12-10 15:00:00",
       "racer": "PootsyWafflebiscuits",
       "races": 2
     },
     {
-      "hour": "2026-12-09 13:00:00",
-      "racer": "PootsyWafflebiscuits",
+      "hour": "2026-12-10 16:00:00",
+      "racer": "KirbyDelta",
       "races": 11
     },
     {
-      "hour": "2026-12-09 14:00:00",
-      "racer": "t_unknown",
-      "races": 38
-    },
-    {
-      "hour": "2026-12-09 14:00:00",
+      "hour": "2026-12-10 17:00:00",
       "racer": "KirbyDelta",
-      "races": 25
+      "races": 27
     },
     {
-      "hour": "2026-12-09 15:00:00",
-      "racer": "t_unknown",
-      "races": 6
-    },
-    {
-      "hour": "2026-12-09 19:00:00",
-      "racer": "me_likey_typey",
-      "races": 53
-    },
-    {
-      "hour": "2026-12-09 19:00:00",
-      "racer": "KirbyDelta",
-      "races": 50
-    },
-    {
-      "hour": "2026-12-09 19:00:00",
-      "racer": "Sile314",
-      "races": 26
-    },
-    {
-      "hour": "2026-12-09 19:00:00",
-      "racer": "One for One",
-      "races": 16
-    },
-    {
-      "hour": "2026-12-09 19:00:00",
+      "hour": "2026-12-10 17:00:00",
       "racer": "RationalGoldApe",
-      "races": 16
-    },
-    {
-      "hour": "2026-12-09 19:00:00",
-      "racer": "sterling757",
-      "races": 7
-    },
-    {
-      "hour": "2026-12-09 21:00:00",
-      "racer": "KirbyDelta",
       "races": 25
     },
     {
-      "hour": "2026-12-09 22:00:00",
-      "racer": "me_likey_typey",
-      "races": 2
+      "hour": "2026-12-10 18:00:00",
+      "racer": "KirbyDelta",
+      "races": 37
     },
     {
-      "hour": "2026-12-09 23:00:00",
-      "racer": "me_likey_typey",
-      "races": 12
+      "hour": "2026-12-10 18:00:00",
+      "racer": "RationalGoldApe",
+      "races": 5
     },
     {
-      "hour": "2026-12-10 01:00:00",
-      "racer": "asteroids",
-      "races": 18
+      "hour": "2026-12-11 00:00:00",
+      "racer": "me_likey_typey",
+      "races": 1
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1796897634309
+  "_syncedAt": 1796959471185
 }
