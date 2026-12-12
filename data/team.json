@@ -5,7 +5,7 @@
   "activePercent": 51,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2955,
+  "profileViews": 2959,
   "leagueTier": 12,
   "racers": [
     {
@@ -97,14 +97,14 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 9947,
-      "wpm": 82,
+      "allTimeRaces": 10000,
+      "wpm": 73,
       "highestWPM": 102,
-      "teamRaces": 3922,
-      "acc": 93.12,
+      "teamRaces": 3975,
+      "acc": 93.1,
       "season": null,
       "status": "active",
-      "lastLogin": 1797007086
+      "lastLogin": 1797024747
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
@@ -251,14 +251,14 @@
       "displayName": "UJAADDAH",
       "role": "member",
       "joinStamp": 1792806291,
-      "allTimeRaces": 1970,
-      "wpm": 104,
+      "allTimeRaces": 1998,
+      "wpm": 98,
       "highestWPM": 127,
-      "teamRaces": 437,
-      "acc": 90.76,
+      "teamRaces": 465,
+      "acc": 90.69,
       "season": null,
       "status": "active",
-      "lastLogin": 1796768387
+      "lastLogin": 1797020876
     },
     {
       "username": "taylorja32",
@@ -335,14 +335,14 @@
       "displayName": "RationalGoldApe",
       "role": "member",
       "joinStamp": 1792430511,
-      "allTimeRaces": 2002,
+      "allTimeRaces": 2021,
       "wpm": 89,
       "highestWPM": 101,
-      "teamRaces": 652,
-      "acc": 97.36,
+      "teamRaces": 671,
+      "acc": 97.37,
       "season": null,
       "status": "active",
-      "lastLogin": 1797013027
+      "lastLogin": 1797022459
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -370,7 +370,7 @@
       "acc": 80.98,
       "season": null,
       "status": "active",
-      "lastLogin": 1796947855
+      "lastLogin": 1797022228
     },
     {
       "username": "nataliefinger",
@@ -389,19 +389,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 84830,
+      "races": 84930,
       "avgWPM": 79,
       "avgAcc": 94.95,
       "members": 27
     },
     "daily": {
-      "races": 116,
-      "avgWPM": 81,
-      "avgAcc": 95.72,
+      "races": 215,
+      "avgWPM": 84,
+      "avgAcc": 94.07,
       "members": 27
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797018871135
+  "_syncedAt": 1797070856156
 }

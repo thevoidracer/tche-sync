@@ -1,11 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-12-11 00:00:00",
-      "racer": "me_likey_typey",
-      "races": 1
-    },
-    {
       "hour": "2026-12-11 13:00:00",
       "racer": "PootsyWafflebiscuits",
       "races": 11
@@ -54,8 +49,33 @@
       "hour": "2026-12-11 19:00:00",
       "racer": "RationalGoldApe",
       "races": 19
+    },
+    {
+      "hour": "2026-12-11 20:00:00",
+      "racer": "UJAADDAH",
+      "races": 28
+    },
+    {
+      "hour": "2026-12-11 20:00:00",
+      "racer": "RationalGoldApe",
+      "races": 9
+    },
+    {
+      "hour": "2026-12-11 21:00:00",
+      "racer": "RationalGoldApe",
+      "races": 10
+    },
+    {
+      "hour": "2026-12-11 21:00:00",
+      "racer": "KirbyDelta",
+      "races": 3
+    },
+    {
+      "hour": "2026-12-11 22:00:00",
+      "racer": "KirbyDelta",
+      "races": 50
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1797018924933
+  "_syncedAt": 1797070911618
 }

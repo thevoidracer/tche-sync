@@ -1,27 +1,37 @@
 {
   "racers": [
     {
-      "rank": 471,
+      "rank": 217,
       "username": "kirbydelta",
       "displayName": "KirbyDelta",
-      "races": 47,
-      "accuracy": 93.79,
-      "wpm": 79.5,
-      "points": 6160,
-      "ppr": 131
+      "races": 100,
+      "accuracy": 92.58,
+      "wpm": 78.7,
+      "points": 12900,
+      "ppr": 129
     },
     {
-      "rank": 487,
+      "rank": 316,
       "username": "10712a0152fd25105448b6ef1298504b",
       "displayName": "RationalGoldApe",
-      "races": 42,
-      "accuracy": 97.3,
-      "wpm": 87.5,
-      "points": 5875,
+      "races": 61,
+      "accuracy": 97.49,
+      "wpm": 87.9,
+      "points": 8561,
       "ppr": 140
     },
     {
-      "rank": 963,
+      "rank": 658,
+      "username": "735493474a38feb614a4a76e3cde2c1a",
+      "displayName": "UJAADDAH",
+      "races": 28,
+      "accuracy": 88.53,
+      "wpm": 100.9,
+      "points": 3729,
+      "ppr": 133
+    },
+    {
+      "rank": 940,
       "username": "5b7204df5a2e2c2bd6d6088673206b01",
       "displayName": "I KC Zadkiel I",
       "races": 15,
@@ -31,7 +41,7 @@
       "ppr": 130
     },
     {
-      "rank": 986,
+      "rank": 964,
       "username": "sidoh",
       "displayName": "PootsyWafflebiscuits",
       "races": 13,
@@ -39,17 +49,7 @@
       "wpm": 87.9,
       "points": 1840,
       "ppr": 142
-    },
-    {
-      "rank": 1622,
-      "username": "me_likey_typey",
-      "displayName": "me_likey_typey",
-      "races": 1,
-      "accuracy": 91.67,
-      "wpm": 57.6,
-      "points": 118,
-      "ppr": 118
     }
   ],
-  "_syncedAt": 1797018921860
+  "_syncedAt": 1797070908353
 }

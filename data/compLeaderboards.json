@@ -9,11 +9,11 @@
         "displayName": "KirbyDelta",
         "nickname": "Ugly Sweater Champion",
         "squad": "Dominator 2.5k",
-        "races": 697,
-        "wpm": 79.6,
-        "accuracy": 93.18,
-        "points": 90799,
-        "tier": "B"
+        "races": 750,
+        "wpm": 79.5,
+        "accuracy": 93.06,
+        "points": 97540,
+        "tier": "C"
       },
       {
         "rank": 2,
@@ -22,10 +22,10 @@
         "displayName": "RationalGoldApe",
         "nickname": "Box Collector",
         "squad": "Side Hustler 100",
-        "races": 265,
+        "races": 284,
         "wpm": 88,
-        "accuracy": 97.29,
-        "points": 37119,
+        "accuracy": 97.33,
+        "points": 39804,
         "tier": "B"
       },
       {
@@ -70,6 +70,19 @@
       {
         "rank": 6,
         "tag": "IMT",
+        "username": "UJAADDAH",
+        "displayName": "UJAADDAH",
+        "nickname": "Impawsive",
+        "squad": "Side Hustler 100",
+        "races": 50,
+        "wpm": 102.1,
+        "accuracy": 89.49,
+        "points": 6759,
+        "tier": "A"
+      },
+      {
+        "rank": 7,
+        "tag": "IMT",
         "username": "Sile314",
         "displayName": "Sile314",
         "nickname": "Filthy Rich",
@@ -81,7 +94,7 @@
         "tier": "A"
       },
       {
-        "rank": 7,
+        "rank": 8,
         "tag": "IMT",
         "username": "I KC Zadkiel I",
         "displayName": "I KC Zadkiel I",
@@ -94,7 +107,7 @@
         "tier": "C"
       },
       {
-        "rank": 8,
+        "rank": 9,
         "tag": "IMT",
         "username": "asteroids",
         "displayName": "asteroids",
@@ -107,7 +120,7 @@
         "tier": "B"
       },
       {
-        "rank": 9,
+        "rank": 10,
         "tag": "IMT",
         "username": "One for One",
         "displayName": "One for One",
@@ -120,7 +133,7 @@
         "tier": "B"
       },
       {
-        "rank": 10,
+        "rank": 11,
         "tag": "IMT",
         "username": "Void Racer",
         "displayName": "Void Racer",
@@ -130,19 +143,6 @@
         "wpm": 96.4,
         "accuracy": 93.3,
         "points": 3319,
-        "tier": "A"
-      },
-      {
-        "rank": 11,
-        "tag": "IMT",
-        "username": "UJAADDAH",
-        "displayName": "UJAADDAH",
-        "nickname": "Impawsive",
-        "squad": "Side Hustler 100",
-        "races": 22,
-        "wpm": 103.8,
-        "accuracy": 90.73,
-        "points": 3032,
         "tier": "A"
       },
       {
@@ -172,6 +172,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1797018944541
+    "_syncedAt": 1797070931232
   }
 }
