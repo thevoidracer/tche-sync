@@ -5,7 +5,7 @@
   "activePercent": 51,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2959,
+  "profileViews": 2960,
   "leagueTier": 12,
   "racers": [
     {
@@ -41,14 +41,14 @@
       "displayName": "certified",
       "role": "member",
       "joinStamp": 1792679740,
-      "allTimeRaces": 13994,
-      "wpm": 83,
+      "allTimeRaces": 14001,
+      "wpm": 84,
       "highestWPM": 117,
-      "teamRaces": 97,
-      "acc": 92.06,
+      "teamRaces": 104,
+      "acc": 92.13,
       "season": null,
       "status": "active",
-      "lastLogin": 1794971163
+      "lastLogin": 1797105760
     },
     {
       "username": "tre1typer",
@@ -160,7 +160,7 @@
       "acc": 95.74,
       "season": null,
       "status": "active",
-      "lastLogin": 1796865017
+      "lastLogin": 1797120854
     },
     {
       "username": "gregthefasttyper",
@@ -251,14 +251,14 @@
       "displayName": "UJAADDAH",
       "role": "member",
       "joinStamp": 1792806291,
-      "allTimeRaces": 1998,
-      "wpm": 98,
+      "allTimeRaces": 2032,
+      "wpm": 101,
       "highestWPM": 127,
-      "teamRaces": 465,
-      "acc": 90.69,
+      "teamRaces": 499,
+      "acc": 90.85,
       "season": null,
       "status": "active",
-      "lastLogin": 1797020876
+      "lastLogin": 1797121314
     },
     {
       "username": "taylorja32",
@@ -389,19 +389,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 84930,
+      "races": 84971,
       "avgWPM": 79,
       "avgAcc": 94.95,
       "members": 27
     },
     "daily": {
-      "races": 215,
-      "avgWPM": 84,
-      "avgAcc": 94.07,
+      "races": 39,
+      "avgWPM": 93,
+      "avgAcc": 92.79,
       "members": 27
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797070856156
+  "_syncedAt": 1797127631336
 }
