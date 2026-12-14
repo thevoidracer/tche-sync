@@ -1,8 +1,8 @@
 {
   "tag": "IMT",
   "name": "Immortal Legends",
-  "members": 27,
-  "activePercent": 55,
+  "members": 25,
+  "activePercent": 52,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
   "profileViews": 2960,
@@ -118,7 +118,7 @@
       "acc": 0,
       "season": null,
       "status": "active",
-      "lastLogin": 1797011306
+      "lastLogin": 1797216830
     },
     {
       "username": "cash4087",
@@ -205,20 +205,6 @@
       "lastLogin": 1796835307
     },
     {
-      "username": "e15c66b54114e594bdd4281610664507",
-      "displayName": "Nitrex",
-      "role": "member",
-      "joinStamp": 1785689036,
-      "allTimeRaces": 5271,
-      "wpm": 97,
-      "highestWPM": 117,
-      "teamRaces": 111,
-      "acc": 91.27,
-      "season": null,
-      "status": "active",
-      "lastLogin": 1797133493
-    },
-    {
       "username": "5b7204df5a2e2c2bd6d6088673206b01",
       "displayName": "I KC Zadkiel I",
       "role": "officer",
@@ -245,20 +231,6 @@
       "season": null,
       "status": "active",
       "lastLogin": 1796840625
-    },
-    {
-      "username": "735493474a38feb614a4a76e3cde2c1a",
-      "displayName": "UJAADDAH",
-      "role": "member",
-      "joinStamp": 1792806291,
-      "allTimeRaces": 2032,
-      "wpm": 101,
-      "highestWPM": 127,
-      "teamRaces": 499,
-      "acc": 90.85,
-      "season": null,
-      "status": "active",
-      "lastLogin": 1797121314
     },
     {
       "username": "taylorja32",
@@ -389,19 +361,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 84971,
+      "races": 84973,
       "avgWPM": 79,
       "avgAcc": 94.95,
-      "members": 27
+      "members": 25
     },
     "daily": {
-      "races": 39,
-      "avgWPM": 93,
+      "races": 1,
+      "avgWPM": 103,
       "avgAcc": 92.79,
-      "members": 27
+      "members": 25
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797177288820
+  "_syncedAt": 1797227889215
 }

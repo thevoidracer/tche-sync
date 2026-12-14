@@ -2,8 +2,8 @@
   "thresholds": {
     "minRaces": 500,
     "minWPM": 50,
-    "tierA": 91,
-    "tierB": 80,
+    "tierA": 90,
+    "tierB": 79,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -48,25 +48,12 @@
       "joined": "07/08/26"
     },
     {
-      "username": "e15c66b54114e594bdd4281610664507",
-      "displayName": "Nitrex",
-      "nickname": "404 Not Found",
-      "role": "member",
-      "squad": "Side Hustler 100",
-      "tier": "A",
-      "avgWPM": 97,
-      "topWPM": 117,
-      "lifetimeRaces": 5271,
-      "teamRaces": 111,
-      "joined": "08/02/26"
-    },
-    {
       "username": "sterling757",
       "displayName": "sterling757",
       "nickname": "The Caped Crusader",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "C",
+      "tier": "B",
       "avgWPM": 79,
       "topWPM": 102,
       "lifetimeRaces": 2766,
@@ -105,7 +92,7 @@
       "nickname": "Ghost Lap",
       "role": "officer",
       "squad": "Entrepreneur 500",
-      "tier": "C",
+      "tier": "B",
       "avgWPM": 79,
       "topWPM": 94,
       "lifetimeRaces": 2706,
@@ -243,25 +230,12 @@
       "joined": "10/22/26"
     },
     {
-      "username": "735493474a38feb614a4a76e3cde2c1a",
-      "displayName": "UJAADDAH",
-      "nickname": "Impawsive",
-      "role": "member",
-      "squad": "Side Hustler 100",
-      "tier": "A",
-      "avgWPM": 101,
-      "topWPM": 127,
-      "lifetimeRaces": 2032,
-      "teamRaces": 499,
-      "joined": "10/24/26"
-    },
-    {
       "username": "ace1inee",
       "displayName": "asteroids",
       "nickname": "A E S T H E T I C",
       "role": "officer",
       "squad": "Entrepreneur 500",
-      "tier": "B",
+      "tier": "A",
       "avgWPM": 90,
       "topWPM": 120,
       "lifetimeRaces": 3973,
@@ -339,7 +313,7 @@
       "nickname": "Raking in Wins",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "B",
+      "tier": "A",
       "avgWPM": 90,
       "topWPM": 115,
       "lifetimeRaces": 2672,
@@ -361,5 +335,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1797177391187
+  "_syncedAt": 1797228046654
 }
