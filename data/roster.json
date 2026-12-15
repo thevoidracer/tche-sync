@@ -2,8 +2,8 @@
   "thresholds": {
     "minRaces": 500,
     "minWPM": 50,
-    "tierA": 90,
-    "tierB": 79,
+    "tierA": 91,
+    "tierB": 80,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -27,11 +27,11 @@
       "nickname": "Nitro Libre",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "B",
-      "avgWPM": 89,
+      "tier": "A",
+      "avgWPM": 91,
       "topWPM": 110,
-      "lifetimeRaces": 21372,
-      "teamRaces": 3733,
+      "lifetimeRaces": 21398,
+      "teamRaces": 3759,
       "joined": "06/24/26"
     },
     {
@@ -54,10 +54,10 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "B",
-      "avgWPM": 79,
+      "avgWPM": 80,
       "topWPM": 102,
-      "lifetimeRaces": 2766,
-      "teamRaces": 147,
+      "lifetimeRaces": 2781,
+      "teamRaces": 162,
       "joined": "09/08/26"
     },
     {
@@ -85,19 +85,6 @@
       "lifetimeRaces": 2036,
       "teamRaces": 581,
       "joined": "09/26/26"
-    },
-    {
-      "username": "5b7204df5a2e2c2bd6d6088673206b01",
-      "displayName": "I KC Zadkiel I",
-      "nickname": "Ghost Lap",
-      "role": "officer",
-      "squad": "Entrepreneur 500",
-      "tier": "B",
-      "avgWPM": 79,
-      "topWPM": 94,
-      "lifetimeRaces": 2706,
-      "teamRaces": 811,
-      "joined": "10/05/26"
     },
     {
       "username": "tre1typer",
@@ -158,10 +145,10 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "A",
-      "avgWPM": 109,
+      "avgWPM": 108,
       "topWPM": 129,
-      "lifetimeRaces": 1339,
-      "teamRaces": 203,
+      "lifetimeRaces": 1346,
+      "teamRaces": 210,
       "joined": "10/13/26"
     },
     {
@@ -184,10 +171,10 @@
       "role": "officer",
       "squad": "Dominator 2.5k",
       "tier": "C",
-      "avgWPM": 73,
-      "topWPM": 102,
-      "lifetimeRaces": 10000,
-      "teamRaces": 3975,
+      "avgWPM": 77,
+      "topWPM": 104,
+      "lifetimeRaces": 10100,
+      "teamRaces": 4075,
       "joined": "10/15/26"
     },
     {
@@ -209,11 +196,11 @@
       "nickname": "Box Collector",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "B",
-      "avgWPM": 89,
+      "tier": "A",
+      "avgWPM": 92,
       "topWPM": 101,
-      "lifetimeRaces": 2021,
-      "teamRaces": 671,
+      "lifetimeRaces": 2074,
+      "teamRaces": 724,
       "joined": "10/19/26"
     },
     {
@@ -235,7 +222,7 @@
       "nickname": "A E S T H E T I C",
       "role": "officer",
       "squad": "Entrepreneur 500",
-      "tier": "A",
+      "tier": "B",
       "avgWPM": 90,
       "topWPM": 120,
       "lifetimeRaces": 3973,
@@ -269,19 +256,6 @@
       "joined": "10/28/26"
     },
     {
-      "username": "bfa8839baa0642556b69448adee42dca",
-      "displayName": "NotoriousJuJu",
-      "nickname": "Grim Reaper",
-      "role": "member",
-      "squad": "Side Hustler 100",
-      "tier": "A",
-      "avgWPM": 99,
-      "topWPM": 127,
-      "lifetimeRaces": 811,
-      "teamRaces": 120,
-      "joined": "10/29/26"
-    },
-    {
       "username": "gregthefasttyper",
       "displayName": "GregThe2ndFastTyper",
       "nickname": "Ghost Lap",
@@ -313,7 +287,7 @@
       "nickname": "Raking in Wins",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "A",
+      "tier": "B",
       "avgWPM": 90,
       "topWPM": 115,
       "lifetimeRaces": 2672,
@@ -335,5 +309,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1797228046654
+  "_syncedAt": 1797293980994
 }

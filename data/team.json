@@ -1,11 +1,11 @@
 {
   "tag": "IMT",
   "name": "Immortal Legends",
-  "members": 25,
+  "members": 23,
   "activePercent": 52,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2960,
+  "profileViews": 2968,
   "leagueTier": 12,
   "racers": [
     {
@@ -13,14 +13,14 @@
       "displayName": "PootsyWafflebiscuits",
       "role": "officer",
       "joinStamp": 1782328567,
-      "allTimeRaces": 21372,
-      "wpm": 89,
+      "allTimeRaces": 21398,
+      "wpm": 91,
       "highestWPM": 110,
-      "teamRaces": 3733,
-      "acc": 97.58,
+      "teamRaces": 3759,
+      "acc": 97.57,
       "season": null,
       "status": "active",
-      "lastLogin": 1796995573
+      "lastLogin": 1797278274
     },
     {
       "username": "jonathan711111",
@@ -97,14 +97,14 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 10000,
-      "wpm": 73,
-      "highestWPM": 102,
-      "teamRaces": 3975,
-      "acc": 93.1,
+      "allTimeRaces": 10100,
+      "wpm": 77,
+      "highestWPM": 104,
+      "teamRaces": 4075,
+      "acc": 93.11,
       "season": null,
       "status": "active",
-      "lastLogin": 1797024747
+      "lastLogin": 1797289160
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
@@ -146,7 +146,7 @@
       "acc": 90.42,
       "season": null,
       "status": "active",
-      "lastLogin": 1796397829
+      "lastLogin": 1797276990
     },
     {
       "username": "ace1inee",
@@ -181,42 +181,28 @@
       "displayName": "sterling757",
       "role": "member",
       "joinStamp": 1788901014,
-      "allTimeRaces": 2766,
-      "wpm": 79,
+      "allTimeRaces": 2781,
+      "wpm": 80,
       "highestWPM": 102,
-      "teamRaces": 147,
-      "acc": 94.93,
+      "teamRaces": 162,
+      "acc": 95.07,
       "season": null,
       "status": "active",
-      "lastLogin": 1796914391
+      "lastLogin": 1797265120
     },
     {
       "username": "7f0032fd385260dbd67780a4c053a0f3",
       "displayName": "Sile314",
       "role": "member",
       "joinStamp": 1791903595,
-      "allTimeRaces": 1339,
-      "wpm": 109,
+      "allTimeRaces": 1346,
+      "wpm": 108,
       "highestWPM": 129,
-      "teamRaces": 203,
+      "teamRaces": 210,
       "acc": 96.24,
       "season": null,
       "status": "active",
-      "lastLogin": 1796835307
-    },
-    {
-      "username": "5b7204df5a2e2c2bd6d6088673206b01",
-      "displayName": "I KC Zadkiel I",
-      "role": "officer",
-      "joinStamp": 1791213274,
-      "allTimeRaces": 2706,
-      "wpm": 79,
-      "highestWPM": 94,
-      "teamRaces": 811,
-      "acc": 93.34,
-      "season": null,
-      "status": "active",
-      "lastLogin": 1797005532
+      "lastLogin": 1797259807
     },
     {
       "username": "85ff6f2e24db1d59f1c3ff5f3030f046",
@@ -244,21 +230,7 @@
       "acc": 92.8,
       "season": null,
       "status": "active",
-      "lastLogin": 1796915368
-    },
-    {
-      "username": "bfa8839baa0642556b69448adee42dca",
-      "displayName": "NotoriousJuJu",
-      "role": "member",
-      "joinStamp": 1793293886,
-      "allTimeRaces": 811,
-      "wpm": 99,
-      "highestWPM": 127,
-      "teamRaces": 120,
-      "acc": 93.4,
-      "season": null,
-      "status": "active",
-      "lastLogin": 1796673066
+      "lastLogin": 1797254809
     },
     {
       "username": "3a0b3a8cc922fae587432ade7a6160f7",
@@ -300,21 +272,21 @@
       "acc": 91.69,
       "season": null,
       "status": "active",
-      "lastLogin": 1796138604
+      "lastLogin": 1797254091
     },
     {
       "username": "10712a0152fd25105448b6ef1298504b",
       "displayName": "RationalGoldApe",
       "role": "member",
       "joinStamp": 1792430511,
-      "allTimeRaces": 2021,
-      "wpm": 89,
+      "allTimeRaces": 2074,
+      "wpm": 92,
       "highestWPM": 101,
-      "teamRaces": 671,
+      "teamRaces": 724,
       "acc": 97.37,
       "season": null,
       "status": "active",
-      "lastLogin": 1797022459
+      "lastLogin": 1797278666
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -361,19 +333,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 84973,
+      "races": 85174,
       "avgWPM": 79,
       "avgAcc": 94.95,
-      "members": 25
+      "members": 23
     },
     "daily": {
-      "races": 1,
-      "avgWPM": 103,
-      "avgAcc": 92.79,
-      "members": 25
+      "races": 201,
+      "avgWPM": 85,
+      "avgAcc": 95.26,
+      "members": 23
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797227889215
+  "_syncedAt": 1797293929309
 }
