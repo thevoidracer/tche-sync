@@ -7,13 +7,13 @@
         "tag": "IMT",
         "username": "KirbyDelta",
         "displayName": "KirbyDelta",
-        "nickname": "Ugly Sweater Champion",
+        "nickname": "Mammoth Lead",
         "squad": "Dominator 2.5k",
-        "races": 850,
-        "wpm": 79.5,
-        "accuracy": 93.02,
-        "points": 110496,
-        "tier": "C"
+        "races": 950,
+        "wpm": 79.2,
+        "accuracy": 93.06,
+        "points": 123413,
+        "tier": "B"
       },
       {
         "rank": 2,
@@ -21,11 +21,11 @@
         "username": "RationalGoldApe",
         "displayName": "RationalGoldApe",
         "nickname": "Box Collector",
-        "squad": "Side Hustler 100",
-        "races": 337,
-        "wpm": 88.3,
-        "accuracy": 97.31,
-        "points": 47278,
+        "squad": "Entrepreneur 500",
+        "races": 387,
+        "wpm": 88.6,
+        "accuracy": 97.32,
+        "points": 54345,
         "tier": "A"
       },
       {
@@ -35,10 +35,10 @@
         "displayName": "PootsyWafflebiscuits",
         "nickname": "Nitro Libre",
         "squad": "Dominator 2.5k",
-        "races": 280,
-        "wpm": 90.6,
+        "races": 294,
+        "wpm": 90.8,
         "accuracy": 97.57,
-        "points": 39701,
+        "points": 41701,
         "tier": "A"
       },
       {
@@ -57,14 +57,14 @@
       {
         "rank": 5,
         "tag": "IMT",
-        "username": "GregThe2ndFastTyper",
-        "displayName": "GregThe2ndFastTyper",
-        "nickname": "Ghost Lap",
-        "squad": "Side Hustler 100",
-        "races": 74,
-        "wpm": 102.6,
-        "accuracy": 95.19,
-        "points": 10656,
+        "username": "asteroids",
+        "displayName": "asteroids",
+        "nickname": "A E S T H E T I C",
+        "squad": "Entrepreneur 500",
+        "races": 65,
+        "wpm": 88.6,
+        "accuracy": 95.64,
+        "points": 8972,
         "tier": "A"
       },
       {
@@ -83,19 +83,6 @@
       {
         "rank": 7,
         "tag": "IMT",
-        "username": "asteroids",
-        "displayName": "asteroids",
-        "nickname": "A E S T H E T I C",
-        "squad": "Entrepreneur 500",
-        "races": 43,
-        "wpm": 87.8,
-        "accuracy": 95.75,
-        "points": 5925,
-        "tier": "B"
-      },
-      {
-        "rank": 8,
-        "tag": "IMT",
         "username": "One for One",
         "displayName": "One for One",
         "nickname": "Raking in Wins",
@@ -104,10 +91,10 @@
         "wpm": 92.3,
         "accuracy": 94.28,
         "points": 4409,
-        "tier": "B"
+        "tier": "A"
       },
       {
-        "rank": 9,
+        "rank": 8,
         "tag": "IMT",
         "username": "sterling757",
         "displayName": "sterling757",
@@ -120,7 +107,7 @@
         "tier": "B"
       },
       {
-        "rank": 10,
+        "rank": 9,
         "tag": "IMT",
         "username": "Void Racer",
         "displayName": "Void Racer",
@@ -133,12 +120,25 @@
         "tier": "A"
       },
       {
+        "rank": 10,
+        "tag": "IMT",
+        "username": "VOID_REIGN",
+        "displayName": "VOID_REIGN",
+        "nickname": "Quicker Than the Fox",
+        "squad": "Investor 1k",
+        "races": 8,
+        "wpm": 58,
+        "accuracy": 90.34,
+        "points": 932,
+        "tier": "C"
+      },
+      {
         "rank": 11,
         "tag": "IMT",
         "username": "certified",
         "displayName": "certified",
         "nickname": "Olde School",
-        "squad": "Starter Fund",
+        "squad": "Side Hustler 100",
         "races": 7,
         "wpm": 83.3,
         "accuracy": 92.53,
@@ -147,6 +147,19 @@
       },
       {
         "rank": 12,
+        "tag": "IMT",
+        "username": "Victoria Ram",
+        "displayName": "Victoria Ram",
+        "nickname": "Epic Engager",
+        "squad": "Side Hustler 100",
+        "races": 6,
+        "wpm": 81.4,
+        "accuracy": 97.05,
+        "points": 819,
+        "tier": "B"
+      },
+      {
+        "rank": 13,
         "tag": "IMT",
         "username": "- 9te -",
         "displayName": "- 9te -",
@@ -159,6 +172,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1797293999623
+    "_syncedAt": 1797363830571
   }
 }

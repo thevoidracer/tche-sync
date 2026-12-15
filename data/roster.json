@@ -1,9 +1,9 @@
 {
   "thresholds": {
-    "minRaces": 500,
-    "minWPM": 50,
-    "tierA": 91,
-    "tierB": 80,
+    "minRaces": 50,
+    "minWPM": 10,
+    "tierA": 90,
+    "tierB": 78,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -28,10 +28,10 @@
       "role": "officer",
       "squad": "Dominator 2.5k",
       "tier": "A",
-      "avgWPM": 91,
+      "avgWPM": 94,
       "topWPM": 110,
-      "lifetimeRaces": 21398,
-      "teamRaces": 3759,
+      "lifetimeRaces": 21412,
+      "teamRaces": 3773,
       "joined": "06/24/26"
     },
     {
@@ -106,10 +106,10 @@
       "role": "member",
       "squad": "Investor 1k",
       "tier": "C",
-      "avgWPM": 57,
+      "avgWPM": 58,
       "topWPM": 108,
-      "lifetimeRaces": 1293,
-      "teamRaces": 1045,
+      "lifetimeRaces": 1301,
+      "teamRaces": 1053,
       "joined": "10/07/26"
     },
     {
@@ -121,8 +121,8 @@
       "tier": "B",
       "avgWPM": 80,
       "topWPM": 94,
-      "lifetimeRaces": 1034,
-      "teamRaces": 155,
+      "lifetimeRaces": 1040,
+      "teamRaces": 161,
       "joined": "10/07/26"
     },
     {
@@ -167,14 +167,14 @@
     {
       "username": "kirbydelta",
       "displayName": "KirbyDelta",
-      "nickname": "Ugly Sweater Champion",
+      "nickname": "Mammoth Lead",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "C",
-      "avgWPM": 77,
+      "tier": "B",
+      "avgWPM": 78,
       "topWPM": 104,
-      "lifetimeRaces": 10100,
-      "teamRaces": 4075,
+      "lifetimeRaces": 10200,
+      "teamRaces": 4175,
       "joined": "10/15/26"
     },
     {
@@ -194,13 +194,13 @@
       "username": "10712a0152fd25105448b6ef1298504b",
       "displayName": "RationalGoldApe",
       "nickname": "Box Collector",
-      "role": "member",
-      "squad": "Side Hustler 100",
+      "role": "officer",
+      "squad": "Entrepreneur 500",
       "tier": "A",
-      "avgWPM": 92,
+      "avgWPM": 90,
       "topWPM": 101,
-      "lifetimeRaces": 2074,
-      "teamRaces": 724,
+      "lifetimeRaces": 2124,
+      "teamRaces": 774,
       "joined": "10/19/26"
     },
     {
@@ -208,7 +208,7 @@
       "displayName": "certified",
       "nickname": "Olde School",
       "role": "member",
-      "squad": "Starter Fund",
+      "squad": "Side Hustler 100",
       "tier": "B",
       "avgWPM": 84,
       "topWPM": 117,
@@ -222,11 +222,11 @@
       "nickname": "A E S T H E T I C",
       "role": "officer",
       "squad": "Entrepreneur 500",
-      "tier": "B",
-      "avgWPM": 90,
+      "tier": "A",
+      "avgWPM": 92,
       "topWPM": 120,
-      "lifetimeRaces": 3973,
-      "teamRaces": 763,
+      "lifetimeRaces": 3995,
+      "teamRaces": 785,
       "joined": "10/25/26"
     },
     {
@@ -256,19 +256,6 @@
       "joined": "10/28/26"
     },
     {
-      "username": "gregthefasttyper",
-      "displayName": "GregThe2ndFastTyper",
-      "nickname": "Ghost Lap",
-      "role": "member",
-      "squad": "Side Hustler 100",
-      "tier": "A",
-      "avgWPM": 106,
-      "topWPM": 128,
-      "lifetimeRaces": 1652,
-      "teamRaces": 452,
-      "joined": "11/04/26"
-    },
-    {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
       "displayName": "JaydaYounGan-Y2K-210",
       "nickname": "RIP",
@@ -287,7 +274,7 @@
       "nickname": "Raking in Wins",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "B",
+      "tier": "A",
       "avgWPM": 90,
       "topWPM": 115,
       "lifetimeRaces": 2672,
@@ -309,5 +296,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1797293980994
+  "_syncedAt": 1797363811879
 }

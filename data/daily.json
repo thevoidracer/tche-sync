@@ -1,55 +1,65 @@
 {
   "racers": [
     {
-      "rank": 190,
+      "rank": 137,
       "username": "kirbydelta",
       "displayName": "KirbyDelta",
-      "races": 100,
-      "accuracy": 92.71,
-      "wpm": 79.5,
-      "points": 12956,
+      "races": 125,
+      "accuracy": 93.72,
+      "wpm": 76.7,
+      "points": 16208,
       "ppr": 130
     },
     {
-      "rank": 334,
+      "rank": 263,
       "username": "10712a0152fd25105448b6ef1298504b",
       "displayName": "RationalGoldApe",
-      "races": 53,
-      "accuracy": 97.21,
-      "wpm": 90.1,
-      "points": 7473,
+      "races": 67,
+      "accuracy": 97.37,
+      "wpm": 90.3,
+      "points": 9469,
       "ppr": 141
     },
     {
-      "rank": 625,
+      "rank": 717,
+      "username": "ace1inee",
+      "displayName": "asteroids",
+      "races": 22,
+      "accuracy": 95.43,
+      "wpm": 90.2,
+      "points": 3046,
+      "ppr": 138
+    },
+    {
+      "rank": 902,
       "username": "sidoh",
       "displayName": "PootsyWafflebiscuits",
-      "races": 26,
-      "accuracy": 97.15,
-      "wpm": 93,
-      "points": 3700,
-      "ppr": 142
-    },
-    {
-      "rank": 896,
-      "username": "sterling757",
-      "displayName": "sterling757",
       "races": 15,
-      "accuracy": 96.44,
-      "wpm": 81.2,
-      "points": 2034,
-      "ppr": 136
+      "accuracy": 97.42,
+      "wpm": 93.2,
+      "points": 2142,
+      "ppr": 143
     },
     {
-      "rank": 1106,
-      "username": "7f0032fd385260dbd67780a4c053a0f3",
-      "displayName": "Sile314",
-      "races": 7,
-      "accuracy": 96.26,
-      "wpm": 107,
-      "points": 1034,
-      "ppr": 148
+      "rank": 1160,
+      "username": "a0604971cedb19bc8237c0b2bd3de21e",
+      "displayName": "VOID_REIGN",
+      "races": 8,
+      "accuracy": 90.34,
+      "wpm": 58,
+      "points": 932,
+      "ppr": 117
+    },
+    {
+      "rank": 1192,
+      "username": "9efd6f2eb56545ebe21b44eef9c2f081",
+      "displayName": "Victoria Ram",
+      "races": 6,
+      "accuracy": 97.05,
+      "wpm": 81.4,
+      "points": 819,
+      "ppr": 137
     }
   ],
-  "_syncedAt": 1797293978164
+  "_syncedAt": 1797363808969
 }
