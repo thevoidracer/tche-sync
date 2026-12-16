@@ -13,7 +13,7 @@
         "wpm": 79.2,
         "accuracy": 93.06,
         "points": 123413,
-        "tier": "B"
+        "tier": "C"
       },
       {
         "rank": 2,
@@ -22,10 +22,10 @@
         "displayName": "RationalGoldApe",
         "nickname": "Box Collector",
         "squad": "Entrepreneur 500",
-        "races": 387,
+        "races": 401,
         "wpm": 88.6,
-        "accuracy": 97.32,
-        "points": 54345,
+        "accuracy": 97.35,
+        "points": 56339,
         "tier": "A"
       },
       {
@@ -91,7 +91,7 @@
         "wpm": 92.3,
         "accuracy": 94.28,
         "points": 4409,
-        "tier": "A"
+        "tier": "B"
       },
       {
         "rank": 8,
@@ -172,6 +172,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1797363830571
+    "_syncedAt": 1797411648376
   }
 }

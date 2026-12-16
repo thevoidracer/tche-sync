@@ -2,10 +2,10 @@
   "tag": "IMT",
   "name": "Immortal Legends",
   "members": 22,
-  "activePercent": 52,
+  "activePercent": 59,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2973,
+  "profileViews": 2975,
   "leagueTier": 12,
   "racers": [
     {
@@ -265,14 +265,14 @@
       "displayName": "RationalGoldApe",
       "role": "officer",
       "joinStamp": 1792430511,
-      "allTimeRaces": 2124,
-      "wpm": 90,
+      "allTimeRaces": 2138,
+      "wpm": 91,
       "highestWPM": 101,
-      "teamRaces": 774,
-      "acc": 97.37,
+      "teamRaces": 788,
+      "acc": 97.39,
       "season": null,
       "status": "active",
-      "lastLogin": 1797357434
+      "lastLogin": 1797369913
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -319,19 +319,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 85376,
+      "races": 85390,
       "avgWPM": 79,
       "avgAcc": 94.95,
       "members": 22
     },
     "daily": {
-      "races": 244,
+      "races": 193,
       "avgWPM": 82,
-      "avgAcc": 95.48,
+      "avgAcc": 95.52,
       "members": 22
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797363759343
+  "_syncedAt": 1797411571016
 }

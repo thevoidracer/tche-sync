@@ -2,8 +2,8 @@
   "thresholds": {
     "minRaces": 50,
     "minWPM": 10,
-    "tierA": 90,
-    "tierB": 78,
+    "tierA": 91,
+    "tierB": 80,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -170,7 +170,7 @@
       "nickname": "Mammoth Lead",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "B",
+      "tier": "C",
       "avgWPM": 78,
       "topWPM": 104,
       "lifetimeRaces": 10200,
@@ -197,10 +197,10 @@
       "role": "officer",
       "squad": "Entrepreneur 500",
       "tier": "A",
-      "avgWPM": 90,
+      "avgWPM": 91,
       "topWPM": 101,
-      "lifetimeRaces": 2124,
-      "teamRaces": 774,
+      "lifetimeRaces": 2138,
+      "teamRaces": 788,
       "joined": "10/19/26"
     },
     {
@@ -274,7 +274,7 @@
       "nickname": "Raking in Wins",
       "role": "member",
       "squad": "Side Hustler 100",
-      "tier": "A",
+      "tier": "B",
       "avgWPM": 90,
       "topWPM": 115,
       "lifetimeRaces": 2672,
@@ -296,5 +296,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1797363811879
+  "_syncedAt": 1797411629507
 }
