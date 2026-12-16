@@ -7,12 +7,12 @@
         "tag": "IMT",
         "username": "KirbyDelta",
         "displayName": "KirbyDelta",
-        "nickname": "Mammoth Lead",
+        "nickname": "Night Patrol",
         "squad": "Dominator 2.5k",
-        "races": 950,
-        "wpm": 79.2,
-        "accuracy": 93.06,
-        "points": 123413,
+        "races": 1025,
+        "wpm": 79.4,
+        "accuracy": 92.85,
+        "points": 132930,
         "tier": "C"
       },
       {
@@ -22,10 +22,10 @@
         "displayName": "RationalGoldApe",
         "nickname": "Box Collector",
         "squad": "Entrepreneur 500",
-        "races": 401,
+        "races": 459,
         "wpm": 88.6,
-        "accuracy": 97.35,
-        "points": 56339,
+        "accuracy": 97.36,
+        "points": 64487,
         "tier": "A"
       },
       {
@@ -35,23 +35,23 @@
         "displayName": "PootsyWafflebiscuits",
         "nickname": "Nitro Libre",
         "squad": "Dominator 2.5k",
-        "races": 294,
-        "wpm": 90.8,
-        "accuracy": 97.57,
-        "points": 41701,
-        "tier": "A"
+        "races": 303,
+        "wpm": 90.7,
+        "accuracy": 97.55,
+        "points": 42965,
+        "tier": "B"
       },
       {
         "rank": 4,
         "tag": "IMT",
         "username": "me_likey_typey",
         "displayName": "me_likey_typey",
-        "nickname": "Stormbreaker",
+        "nickname": "Street Spectre",
         "squad": "Investor 1k",
-        "races": 263,
-        "wpm": 54.2,
-        "accuracy": 83.52,
-        "points": 27917,
+        "races": 292,
+        "wpm": 53.9,
+        "accuracy": 83.63,
+        "points": 31003,
         "tier": "C"
       },
       {
@@ -91,7 +91,7 @@
         "wpm": 92.3,
         "accuracy": 94.28,
         "points": 4409,
-        "tier": "B"
+        "tier": "A"
       },
       {
         "rank": 8,
@@ -111,7 +111,7 @@
         "tag": "IMT",
         "username": "Void Racer",
         "displayName": "Void Racer",
-        "nickname": "Nitro Rich",
+        "nickname": "League Champion",
         "squad": "Dominator 2.5k",
         "races": 24,
         "wpm": 96.4,
@@ -172,6 +172,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1797411648376
+    "_syncedAt": 1797448749060
   }
 }

@@ -1,37 +1,47 @@
 {
   "racers": [
     {
-      "rank": 240,
+      "rank": 208,
       "username": "kirbydelta",
       "displayName": "KirbyDelta",
-      "races": 200,
-      "accuracy": 93.07,
-      "wpm": 78,
-      "points": 25872,
+      "races": 275,
+      "accuracy": 92.26,
+      "wpm": 79,
+      "points": 35389,
       "ppr": 129
     },
     {
-      "rank": 396,
+      "rank": 308,
       "username": "10712a0152fd25105448b6ef1298504b",
       "displayName": "RationalGoldApe",
-      "races": 117,
+      "races": 175,
       "accuracy": 97.41,
-      "wpm": 90.1,
-      "points": 16533,
+      "wpm": 89.6,
+      "points": 24681,
       "ppr": 141
     },
     {
-      "rank": 914,
+      "rank": 901,
       "username": "sidoh",
       "displayName": "PootsyWafflebiscuits",
-      "races": 40,
-      "accuracy": 97.26,
-      "wpm": 93.1,
-      "points": 5701,
-      "ppr": 143
+      "races": 49,
+      "accuracy": 97.24,
+      "wpm": 92.3,
+      "points": 6964,
+      "ppr": 142
     },
     {
-      "rank": 1223,
+      "rank": 1330,
+      "username": "me_likey_typey",
+      "displayName": "me_likey_typey",
+      "races": 29,
+      "accuracy": 84.77,
+      "wpm": 51.2,
+      "points": 3088,
+      "ppr": 106
+    },
+    {
+      "rank": 1337,
       "username": "ace1inee",
       "displayName": "asteroids",
       "races": 22,
@@ -41,7 +51,7 @@
       "ppr": 138
     },
     {
-      "rank": 1389,
+      "rank": 1531,
       "username": "sterling757",
       "displayName": "sterling757",
       "races": 15,
@@ -51,7 +61,7 @@
       "ppr": 136
     },
     {
-      "rank": 1622,
+      "rank": 1773,
       "username": "7f0032fd385260dbd67780a4c053a0f3",
       "displayName": "Sile314",
       "races": 7,
@@ -61,7 +71,7 @@
       "ppr": 148
     },
     {
-      "rank": 1650,
+      "rank": 1801,
       "username": "a0604971cedb19bc8237c0b2bd3de21e",
       "displayName": "VOID_REIGN",
       "races": 8,
@@ -71,7 +81,7 @@
       "ppr": 117
     },
     {
-      "rank": 1695,
+      "rank": 1846,
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
       "displayName": "Victoria Ram",
       "races": 6,
@@ -81,5 +91,5 @@
       "ppr": 137
     }
   ],
-  "_syncedAt": 1797411617691
+  "_syncedAt": 1797448717093
 }
