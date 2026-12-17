@@ -1,37 +1,47 @@
 {
   "racers": [
     {
-      "rank": 160,
+      "rank": 130,
+      "username": "kirbydelta",
+      "displayName": "KirbyDelta",
+      "races": 125,
+      "accuracy": 92.98,
+      "wpm": 78.1,
+      "points": 16163,
+      "ppr": 129
+    },
+    {
+      "rank": 384,
       "username": "10712a0152fd25105448b6ef1298504b",
       "displayName": "RationalGoldApe",
-      "races": 95,
-      "accuracy": 97.59,
-      "wpm": 88.5,
-      "points": 13374,
+      "races": 42,
+      "accuracy": 97.76,
+      "wpm": 88.9,
+      "points": 5932,
       "ppr": 141
     },
     {
-      "rank": 168,
-      "username": "kirbydelta",
-      "displayName": "KirbyDelta",
-      "races": 100,
-      "accuracy": 91.02,
-      "wpm": 80,
-      "points": 12744,
-      "ppr": 127
+      "rank": 623,
+      "username": "sidoh",
+      "displayName": "PootsyWafflebiscuits",
+      "races": 24,
+      "accuracy": 97.22,
+      "wpm": 88.6,
+      "points": 3367,
+      "ppr": 140
     },
     {
-      "rank": 510,
+      "rank": 643,
       "username": "me_likey_typey",
       "displayName": "me_likey_typey",
-      "races": 39,
-      "accuracy": 84.72,
-      "wpm": 52.7,
-      "points": 4174,
-      "ppr": 107
+      "races": 29,
+      "accuracy": 85.26,
+      "wpm": 55.6,
+      "points": 3160,
+      "ppr": 109
     },
     {
-      "rank": 867,
+      "rank": 856,
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
       "displayName": "JaydaYounGan-Y2K-210",
       "races": 17,
@@ -41,7 +51,7 @@
       "ppr": 121
     },
     {
-      "rank": 967,
+      "rank": 960,
       "username": "sterling757",
       "displayName": "sterling757",
       "races": 12,
@@ -51,15 +61,35 @@
       "ppr": 136
     },
     {
-      "rank": 1085,
-      "username": "sidoh",
-      "displayName": "PootsyWafflebiscuits",
-      "races": 9,
-      "accuracy": 97.15,
-      "wpm": 89,
-      "points": 1263,
-      "ppr": 140
+      "rank": 978,
+      "username": "85ff6f2e24db1d59f1c3ff5f3030f046",
+      "displayName": "One for One",
+      "races": 11,
+      "accuracy": 96.31,
+      "wpm": 93.6,
+      "points": 1555,
+      "ppr": 141
+    },
+    {
+      "rank": 1080,
+      "username": "47f3f60e491637ed70f8ada27ed45f03",
+      "displayName": "- 9te -",
+      "races": 10,
+      "accuracy": 85.65,
+      "wpm": 81.8,
+      "points": 1207,
+      "ppr": 121
+    },
+    {
+      "rank": 1480,
+      "username": "9efd6f2eb56545ebe21b44eef9c2f081",
+      "displayName": "Victoria Ram",
+      "races": 1,
+      "accuracy": 97.16,
+      "wpm": 78.2,
+      "points": 135,
+      "ppr": 135
     }
   ],
-  "_syncedAt": 1797515611373
+  "_syncedAt": 1797533115205
 }

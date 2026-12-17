@@ -3,7 +3,7 @@
     "minRaces": 50,
     "minWPM": 10,
     "tierA": 89,
-    "tierB": 80,
+    "tierB": 81,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -27,11 +27,11 @@
       "nickname": "Nitro Libre",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "A",
-      "avgWPM": 89,
+      "tier": "B",
+      "avgWPM": 87,
       "topWPM": 110,
-      "lifetimeRaces": 21421,
-      "teamRaces": 3782,
+      "lifetimeRaces": 21436,
+      "teamRaces": 3797,
       "joined": "06/24/26"
     },
     {
@@ -63,14 +63,14 @@
     {
       "username": "me_likey_typey",
       "displayName": "me_likey_typey",
-      "nickname": "Frosty Fingers",
+      "nickname": "Solid Gold",
       "role": "officer",
       "squad": "Investor 1k",
       "tier": "C",
-      "avgWPM": 57,
+      "avgWPM": 55,
       "topWPM": 82,
-      "lifetimeRaces": 9900,
-      "teamRaces": 1853,
+      "lifetimeRaces": 9919,
+      "teamRaces": 1872,
       "joined": "09/09/26"
     },
     {
@@ -80,10 +80,10 @@
       "role": "member",
       "squad": "Entrepreneur 500",
       "tier": "B",
-      "avgWPM": 87,
+      "avgWPM": 82,
       "topWPM": 109,
-      "lifetimeRaces": 2036,
-      "teamRaces": 581,
+      "lifetimeRaces": 2046,
+      "teamRaces": 591,
       "joined": "09/26/26"
     },
     {
@@ -119,10 +119,10 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "B",
-      "avgWPM": 80,
+      "avgWPM": 81,
       "topWPM": 94,
-      "lifetimeRaces": 1040,
-      "teamRaces": 161,
+      "lifetimeRaces": 1041,
+      "teamRaces": 162,
       "joined": "10/07/26"
     },
     {
@@ -137,19 +137,6 @@
       "lifetimeRaces": 6675,
       "teamRaces": 52,
       "joined": "10/09/26"
-    },
-    {
-      "username": "7f0032fd385260dbd67780a4c053a0f3",
-      "displayName": "Sile314",
-      "nickname": "Filthy Rich",
-      "role": "member",
-      "squad": "Side Hustler 100",
-      "tier": "A",
-      "avgWPM": 108,
-      "topWPM": 129,
-      "lifetimeRaces": 1346,
-      "teamRaces": 210,
-      "joined": "10/13/26"
     },
     {
       "username": "jonathan711111",
@@ -171,10 +158,10 @@
       "role": "officer",
       "squad": "Dominator 2.5k",
       "tier": "C",
-      "avgWPM": 75,
+      "avgWPM": 78,
       "topWPM": 104,
-      "lifetimeRaces": 10300,
-      "teamRaces": 4275,
+      "lifetimeRaces": 10400,
+      "teamRaces": 4375,
       "joined": "10/15/26"
     },
     {
@@ -275,10 +262,10 @@
       "role": "member",
       "squad": "Side Hustler 100",
       "tier": "A",
-      "avgWPM": 90,
+      "avgWPM": 93,
       "topWPM": 115,
-      "lifetimeRaces": 2672,
-      "teamRaces": 161,
+      "lifetimeRaces": 2683,
+      "teamRaces": 172,
       "joined": "11/05/26"
     },
     {
@@ -296,5 +283,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1797515614387
+  "_syncedAt": 1797533118387
 }
