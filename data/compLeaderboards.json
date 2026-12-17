@@ -9,10 +9,10 @@
         "displayName": "KirbyDelta",
         "nickname": "Night Patrol",
         "squad": "Dominator 2.5k",
-        "races": 1025,
-        "wpm": 79.4,
-        "accuracy": 92.85,
-        "points": 132930,
+        "races": 1050,
+        "wpm": 79.3,
+        "accuracy": 92.86,
+        "points": 136152,
         "tier": "C"
       },
       {
@@ -22,11 +22,11 @@
         "displayName": "RationalGoldApe",
         "nickname": "Box Collector",
         "squad": "Entrepreneur 500",
-        "races": 459,
+        "races": 496,
         "wpm": 88.6,
-        "accuracy": 97.36,
-        "points": 64487,
-        "tier": "A"
+        "accuracy": 97.4,
+        "points": 69713,
+        "tier": "B"
       },
       {
         "rank": 3,
@@ -46,12 +46,12 @@
         "tag": "IMT",
         "username": "me_likey_typey",
         "displayName": "me_likey_typey",
-        "nickname": "Street Spectre",
+        "nickname": "Frosty Fingers",
         "squad": "Investor 1k",
-        "races": 292,
-        "wpm": 53.9,
-        "accuracy": 83.63,
-        "points": 31003,
+        "races": 302,
+        "wpm": 54,
+        "accuracy": 83.67,
+        "points": 32090,
         "tier": "C"
       },
       {
@@ -83,6 +83,19 @@
       {
         "rank": 7,
         "tag": "IMT",
+        "username": "sterling757",
+        "displayName": "sterling757",
+        "nickname": "The Caped Crusader",
+        "squad": "Side Hustler 100",
+        "races": 43,
+        "wpm": 81.7,
+        "accuracy": 95.31,
+        "points": 5772,
+        "tier": "B"
+      },
+      {
+        "rank": 8,
+        "tag": "IMT",
         "username": "One for One",
         "displayName": "One for One",
         "nickname": "Raking in Wins",
@@ -92,19 +105,6 @@
         "accuracy": 94.28,
         "points": 4409,
         "tier": "A"
-      },
-      {
-        "rank": 8,
-        "tag": "IMT",
-        "username": "sterling757",
-        "displayName": "sterling757",
-        "nickname": "The Caped Crusader",
-        "squad": "Side Hustler 100",
-        "races": 31,
-        "wpm": 80.6,
-        "accuracy": 95.24,
-        "points": 4142,
-        "tier": "B"
       },
       {
         "rank": 9,
@@ -122,6 +122,19 @@
       {
         "rank": 10,
         "tag": "IMT",
+        "username": "JaydaYounGan-Y2K-210",
+        "displayName": "JaydaYounGan-Y2K-210",
+        "nickname": "RIP",
+        "squad": "Starter Fund",
+        "races": 17,
+        "wpm": 65.8,
+        "accuracy": 90.7,
+        "points": 2049,
+        "tier": "C"
+      },
+      {
+        "rank": 11,
+        "tag": "IMT",
         "username": "VOID_REIGN",
         "displayName": "VOID_REIGN",
         "nickname": "Quicker Than the Fox",
@@ -133,7 +146,7 @@
         "tier": "C"
       },
       {
-        "rank": 11,
+        "rank": 12,
         "tag": "IMT",
         "username": "certified",
         "displayName": "certified",
@@ -146,7 +159,7 @@
         "tier": "B"
       },
       {
-        "rank": 12,
+        "rank": 13,
         "tag": "IMT",
         "username": "Victoria Ram",
         "displayName": "Victoria Ram",
@@ -159,7 +172,7 @@
         "tier": "B"
       },
       {
-        "rank": 13,
+        "rank": 14,
         "tag": "IMT",
         "username": "- 9te -",
         "displayName": "- 9te -",
@@ -172,6 +185,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1797448749060
+    "_syncedAt": 1797469222349
   }
 }

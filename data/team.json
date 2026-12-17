@@ -97,28 +97,28 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 10275,
-      "wpm": 79,
+      "allTimeRaces": 10300,
+      "wpm": 75,
       "highestWPM": 104,
-      "teamRaces": 4250,
-      "acc": 93.08,
+      "teamRaces": 4275,
+      "acc": 93.09,
       "season": null,
       "status": "active",
-      "lastLogin": 1797442988
+      "lastLogin": 1797463690
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
       "displayName": "JaydaYounGan-Y2K-210",
       "role": "member",
       "joinStamp": 1793814636,
-      "allTimeRaces": 10038,
-      "wpm": 71,
+      "allTimeRaces": 10055,
+      "wpm": 66,
       "highestWPM": 99,
-      "teamRaces": 0,
-      "acc": 0,
+      "teamRaces": 17,
+      "acc": 91.49,
       "season": null,
       "status": "active",
-      "lastLogin": 1797432522
+      "lastLogin": 1797451622
     },
     {
       "username": "cash4087",
@@ -167,14 +167,14 @@
       "displayName": "sterling757",
       "role": "member",
       "joinStamp": 1788901014,
-      "allTimeRaces": 2781,
-      "wpm": 80,
+      "allTimeRaces": 2793,
+      "wpm": 84,
       "highestWPM": 102,
-      "teamRaces": 162,
-      "acc": 95.07,
+      "teamRaces": 174,
+      "acc": 95.11,
       "season": null,
       "status": "active",
-      "lastLogin": 1797265120
+      "lastLogin": 1797458523
     },
     {
       "username": "7f0032fd385260dbd67780a4c053a0f3",
@@ -265,14 +265,14 @@
       "displayName": "RationalGoldApe",
       "role": "officer",
       "joinStamp": 1792430511,
-      "allTimeRaces": 2196,
-      "wpm": 90,
+      "allTimeRaces": 2233,
+      "wpm": 89,
       "highestWPM": 101,
-      "teamRaces": 846,
-      "acc": 97.39,
+      "teamRaces": 883,
+      "acc": 97.42,
       "season": null,
       "status": "active",
-      "lastLogin": 1797444852
+      "lastLogin": 1797451494
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -293,14 +293,14 @@
       "displayName": "me_likey_typey",
       "role": "officer",
       "joinStamp": 1788972945,
-      "allTimeRaces": 9890,
-      "wpm": 53,
+      "allTimeRaces": 9900,
+      "wpm": 57,
       "highestWPM": 82,
-      "teamRaces": 1843,
-      "acc": 81.05,
+      "teamRaces": 1853,
+      "acc": 81.08,
       "season": null,
       "status": "active",
-      "lastLogin": 1797442574
+      "lastLogin": 1797455265
     },
     {
       "username": "nataliefinger",
@@ -319,19 +319,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 85561,
+      "races": 85662,
       "avgWPM": 79,
       "avgAcc": 94.95,
       "members": 22
     },
     "daily": {
-      "races": 184,
-      "avgWPM": 80,
-      "avgAcc": 93.64,
+      "races": 271,
+      "avgWPM": 79,
+      "avgAcc": 93.82,
       "members": 22
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797448674646
+  "_syncedAt": 1797469147620
 }
