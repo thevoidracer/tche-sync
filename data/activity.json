@@ -1,21 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-12-17 19:00:00",
-      "racer": "PootsyWafflebiscuits",
-      "races": 13
-    },
-    {
-      "hour": "2026-12-17 19:00:00",
-      "racer": "JaydaYounGan-Y2K-210",
-      "races": 8
-    },
-    {
-      "hour": "2026-12-17 20:00:00",
-      "racer": "sterling757",
-      "races": 1
-    },
-    {
       "hour": "2026-12-18 13:00:00",
       "racer": "KirbyDelta",
       "races": 25
@@ -39,8 +24,23 @@
       "hour": "2026-12-18 16:00:00",
       "racer": "JaydaYounGan-Y2K-210",
       "races": 6
+    },
+    {
+      "hour": "2026-12-18 19:00:00",
+      "racer": "PootsyWafflebiscuits",
+      "races": 22
+    },
+    {
+      "hour": "2026-12-18 21:00:00",
+      "racer": "KirbyDelta",
+      "races": 14
+    },
+    {
+      "hour": "2026-12-18 22:00:00",
+      "racer": "KirbyDelta",
+      "races": 11
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1797618646426
+  "_syncedAt": 1797632302563
 }

@@ -13,14 +13,14 @@
       "displayName": "PootsyWafflebiscuits",
       "role": "officer",
       "joinStamp": 1782328567,
-      "allTimeRaces": 21465,
-      "wpm": 89,
+      "allTimeRaces": 21487,
+      "wpm": 87,
       "highestWPM": 110,
-      "teamRaces": 3826,
+      "teamRaces": 3848,
       "acc": 97.57,
       "season": null,
       "status": "active",
-      "lastLogin": 1797599069
+      "lastLogin": 1797621378
     },
     {
       "username": "jonathan711111",
@@ -97,14 +97,14 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 10475,
-      "wpm": 79,
+      "allTimeRaces": 10500,
+      "wpm": 78,
       "highestWPM": 104,
-      "teamRaces": 4450,
+      "teamRaces": 4475,
       "acc": 93.09,
       "season": null,
       "status": "active",
-      "lastLogin": 1797607629
+      "lastLogin": 1797630395
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
@@ -305,19 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 85939,
+      "races": 85986,
       "avgWPM": 79,
       "avgAcc": 94.94,
       "members": 21
     },
     "daily": {
-      "races": 137,
-      "avgWPM": 82,
-      "avgAcc": 94.18,
+      "races": 143,
+      "avgWPM": 81,
+      "avgAcc": 94.3,
       "members": 21
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797618587894
+  "_syncedAt": 1797632249662
 }

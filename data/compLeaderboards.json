@@ -9,10 +9,10 @@
         "displayName": "KirbyDelta",
         "nickname": "Night Patrol",
         "squad": "Dominator 2.5k",
-        "races": 1225,
+        "races": 1250,
         "wpm": 79.2,
-        "accuracy": 92.83,
-        "points": 158774,
+        "accuracy": 92.84,
+        "points": 161975,
         "tier": "C"
       },
       {
@@ -35,11 +35,11 @@
         "displayName": "PootsyWafflebiscuits",
         "nickname": "Nitro Libre",
         "squad": "Dominator 2.5k",
-        "races": 347,
-        "wpm": 90.5,
-        "accuracy": 97.53,
-        "points": 49148,
-        "tier": "A"
+        "races": 369,
+        "wpm": 90.3,
+        "accuracy": 97.52,
+        "points": 52234,
+        "tier": "B"
       },
       {
         "rank": 4,
@@ -172,6 +172,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1797618665780
+    "_syncedAt": 1797632321103
   }
 }
