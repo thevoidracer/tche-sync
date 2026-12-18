@@ -1,16 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-12-16 22:00:00",
-      "racer": "RationalGoldApe",
-      "races": 2
-    },
-    {
-      "hour": "2026-12-16 23:00:00",
-      "racer": "KirbyDelta",
-      "races": 25
-    },
-    {
       "hour": "2026-12-17 14:00:00",
       "racer": "KirbyDelta",
       "races": 25
@@ -82,5 +72,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1797546707114
+  "_syncedAt": 1797558349112
 }
