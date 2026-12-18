@@ -1,17 +1,17 @@
 {
   "racers": [
     {
-      "rank": 199,
+      "rank": 171,
       "username": "kirbydelta",
       "displayName": "KirbyDelta",
-      "races": 406,
-      "accuracy": 92.49,
-      "wpm": 78.7,
-      "points": 52327,
+      "races": 475,
+      "accuracy": 92.46,
+      "wpm": 78.8,
+      "points": 61231,
       "ppr": 129
     },
     {
-      "rank": 361,
+      "rank": 387,
       "username": "10712a0152fd25105448b6ef1298504b",
       "displayName": "RationalGoldApe",
       "races": 212,
@@ -21,7 +21,7 @@
       "ppr": 141
     },
     {
-      "rank": 783,
+      "rank": 817,
       "username": "sidoh",
       "displayName": "PootsyWafflebiscuits",
       "races": 93,
@@ -31,7 +31,7 @@
       "ppr": 141
     },
     {
-      "rank": 1209,
+      "rank": 1251,
       "username": "me_likey_typey",
       "displayName": "me_likey_typey",
       "races": 58,
@@ -41,7 +41,17 @@
       "ppr": 108
     },
     {
-      "rank": 1472,
+      "rank": 1512,
+      "username": "f09fe0ef3a642c5a3f429fa873139e72",
+      "displayName": "JaydaYounGan-Y2K-210",
+      "races": 31,
+      "accuracy": 91.61,
+      "wpm": 68.2,
+      "points": 3809,
+      "ppr": 123
+    },
+    {
+      "rank": 1513,
       "username": "sterling757",
       "displayName": "sterling757",
       "races": 28,
@@ -51,17 +61,7 @@
       "ppr": 136
     },
     {
-      "rank": 1584,
-      "username": "f09fe0ef3a642c5a3f429fa873139e72",
-      "displayName": "JaydaYounGan-Y2K-210",
-      "races": 25,
-      "accuracy": 91.51,
-      "wpm": 66.7,
-      "points": 3051,
-      "ppr": 122
-    },
-    {
-      "rank": 1585,
+      "rank": 1625,
       "username": "ace1inee",
       "displayName": "asteroids",
       "races": 22,
@@ -71,7 +71,7 @@
       "ppr": 138
     },
     {
-      "rank": 1900,
+      "rank": 1943,
       "username": "85ff6f2e24db1d59f1c3ff5f3030f046",
       "displayName": "One for One",
       "races": 11,
@@ -79,17 +79,7 @@
       "wpm": 93.6,
       "points": 1555,
       "ppr": 141
-    },
-    {
-      "rank": 1994,
-      "username": "47f3f60e491637ed70f8ada27ed45f03",
-      "displayName": "- 9te -",
-      "races": 10,
-      "accuracy": 85.65,
-      "wpm": 81.8,
-      "points": 1207,
-      "ppr": 121
     }
   ],
-  "_syncedAt": 1797601933556
+  "_syncedAt": 1797618633944
 }

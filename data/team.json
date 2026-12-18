@@ -5,7 +5,7 @@
   "activePercent": 57,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2981,
+  "profileViews": 2983,
   "leagueTier": 10,
   "racers": [
     {
@@ -97,28 +97,28 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 10424,
-      "wpm": 78,
+      "allTimeRaces": 10475,
+      "wpm": 79,
       "highestWPM": 104,
-      "teamRaces": 4396,
-      "acc": 93.1,
+      "teamRaces": 4450,
+      "acc": 93.09,
       "season": null,
       "status": "active",
-      "lastLogin": 1797600905
+      "lastLogin": 1797607629
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
       "displayName": "JaydaYounGan-Y2K-210",
       "role": "member",
       "joinStamp": 1793814636,
-      "allTimeRaces": 10063,
-      "wpm": 67,
+      "allTimeRaces": 10069,
+      "wpm": 74,
       "highestWPM": 99,
-      "teamRaces": 25,
-      "acc": 92.18,
+      "teamRaces": 31,
+      "acc": 92.26,
       "season": null,
       "status": "active",
-      "lastLogin": 1797536417
+      "lastLogin": 1797610703
     },
     {
       "username": "cash4087",
@@ -305,19 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 85879,
+      "races": 85939,
       "avgWPM": 79,
-      "avgAcc": 94.95,
+      "avgAcc": 94.94,
       "members": 21
     },
     "daily": {
-      "races": 216,
-      "avgWPM": 79,
-      "avgAcc": 93.81,
+      "races": 137,
+      "avgWPM": 82,
+      "avgAcc": 94.18,
       "members": 21
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797601889051
+  "_syncedAt": 1797618587894
 }

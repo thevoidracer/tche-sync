@@ -1,61 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-12-17 14:00:00",
-      "racer": "KirbyDelta",
-      "races": 25
-    },
-    {
-      "hour": "2026-12-17 14:00:00",
-      "racer": "- 9te -",
-      "races": 3
-    },
-    {
-      "hour": "2026-12-17 15:00:00",
-      "racer": "- 9te -",
-      "races": 7
-    },
-    {
-      "hour": "2026-12-17 16:00:00",
-      "racer": "KirbyDelta",
-      "races": 25
-    },
-    {
-      "hour": "2026-12-17 16:00:00",
-      "racer": "PootsyWafflebiscuits",
-      "races": 15
-    },
-    {
-      "hour": "2026-12-17 16:00:00",
-      "racer": "Victoria Ram",
-      "races": 1
-    },
-    {
-      "hour": "2026-12-17 17:00:00",
-      "racer": "me_likey_typey",
-      "races": 18
-    },
-    {
-      "hour": "2026-12-17 17:00:00",
-      "racer": "KirbyDelta",
-      "races": 12
-    },
-    {
-      "hour": "2026-12-17 18:00:00",
-      "racer": "KirbyDelta",
-      "races": 38
-    },
-    {
-      "hour": "2026-12-17 18:00:00",
-      "racer": "One for One",
-      "races": 11
-    },
-    {
-      "hour": "2026-12-17 18:00:00",
-      "racer": "me_likey_typey",
-      "races": 1
-    },
-    {
       "hour": "2026-12-17 19:00:00",
       "racer": "PootsyWafflebiscuits",
       "races": 13
@@ -72,15 +17,30 @@
     },
     {
       "hour": "2026-12-18 13:00:00",
+      "racer": "KirbyDelta",
+      "races": 25
+    },
+    {
+      "hour": "2026-12-18 13:00:00",
       "racer": "PootsyWafflebiscuits",
       "races": 16
     },
     {
-      "hour": "2026-12-18 13:00:00",
+      "hour": "2026-12-18 14:00:00",
       "racer": "KirbyDelta",
+      "races": 1
+    },
+    {
+      "hour": "2026-12-18 15:00:00",
+      "racer": "KirbyDelta",
+      "races": 49
+    },
+    {
+      "hour": "2026-12-18 16:00:00",
+      "racer": "JaydaYounGan-Y2K-210",
       "races": 6
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1797601945542
+  "_syncedAt": 1797618646426
 }
