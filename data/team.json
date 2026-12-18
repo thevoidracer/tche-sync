@@ -5,7 +5,7 @@
   "activePercent": 57,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2980,
+  "profileViews": 2981,
   "leagueTier": 10,
   "racers": [
     {
@@ -13,14 +13,14 @@
       "displayName": "PootsyWafflebiscuits",
       "role": "officer",
       "joinStamp": 1782328567,
-      "allTimeRaces": 21449,
-      "wpm": 88,
+      "allTimeRaces": 21465,
+      "wpm": 89,
       "highestWPM": 110,
-      "teamRaces": 3810,
+      "teamRaces": 3826,
       "acc": 97.57,
       "season": null,
       "status": "active",
-      "lastLogin": 1797534048
+      "lastLogin": 1797599069
     },
     {
       "username": "jonathan711111",
@@ -97,14 +97,14 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 10400,
+      "allTimeRaces": 10424,
       "wpm": 78,
       "highestWPM": 104,
-      "teamRaces": 4375,
-      "acc": 93.09,
+      "teamRaces": 4396,
+      "acc": 93.1,
       "season": null,
       "status": "active",
-      "lastLogin": 1797531790
+      "lastLogin": 1797600905
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
@@ -305,19 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 85842,
+      "races": 85879,
       "avgWPM": 79,
       "avgAcc": 94.95,
       "members": 21
     },
     "daily": {
-      "races": 179,
+      "races": 216,
       "avgWPM": 79,
-      "avgAcc": 93.49,
+      "avgAcc": 93.81,
       "members": 21
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797578053796
+  "_syncedAt": 1797601889051
 }
