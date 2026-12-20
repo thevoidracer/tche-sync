@@ -5,7 +5,7 @@
   "activePercent": 57,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2983,
+  "profileViews": 2984,
   "leagueTier": 10,
   "racers": [
     {
@@ -153,14 +153,14 @@
       "displayName": "asteroids",
       "role": "officer",
       "joinStamp": 1792891485,
-      "allTimeRaces": 3995,
+      "allTimeRaces": 4014,
       "wpm": 92,
       "highestWPM": 120,
-      "teamRaces": 785,
-      "acc": 95.74,
+      "teamRaces": 804,
+      "acc": 95.75,
       "season": null,
       "status": "active",
-      "lastLogin": 1797674974
+      "lastLogin": 1797730105
     },
     {
       "username": "sterling757",
@@ -305,14 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 85986,
+      "races": 86005,
       "avgWPM": 79,
       "avgAcc": 94.94,
       "members": 21
     },
-    "daily": null,
+    "daily": {
+      "races": 19,
+      "avgWPM": 93,
+      "avgAcc": 96.29,
+      "members": 21
+    },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797722038913
+  "_syncedAt": 1797731717039
 }

@@ -769,7 +769,7 @@
       "label": "Xmaxx 2026 (12/6/2026 – 1/10/2027)",
       "racers": [
         {
-          "rank": 234,
+          "rank": 235,
           "username": "kirbydelta",
           "displayName": "KirbyDelta",
           "races": 900,
@@ -789,7 +789,7 @@
           "ppr": 141
         },
         {
-          "rank": 766,
+          "rank": 768,
           "username": "teraceeben21",
           "displayName": "t_unknown",
           "races": 284,
@@ -799,7 +799,7 @@
           "ppr": 132
         },
         {
-          "rank": 938,
+          "rank": 942,
           "username": "sidoh",
           "displayName": "PootsyWafflebiscuits",
           "races": 201,
@@ -809,7 +809,7 @@
           "ppr": 141
         },
         {
-          "rank": 1020,
+          "rank": 1022,
           "username": "me_likey_typey",
           "displayName": "me_likey_typey",
           "races": 233,
@@ -819,17 +819,17 @@
           "ppr": 107
         },
         {
-          "rank": 1708,
+          "rank": 1526,
           "username": "ace1inee",
           "displayName": "asteroids",
-          "races": 64,
-          "accuracy": 95.63,
-          "wpm": 88.5,
-          "points": 8829,
-          "ppr": 138
+          "races": 83,
+          "accuracy": 95.75,
+          "wpm": 89.4,
+          "points": 11502,
+          "ppr": 139
         },
         {
-          "rank": 1951,
+          "rank": 1957,
           "username": "85ff6f2e24db1d59f1c3ff5f3030f046",
           "displayName": "One for One",
           "races": 43,
@@ -839,7 +839,7 @@
           "ppr": 139
         },
         {
-          "rank": 1968,
+          "rank": 1973,
           "username": "7f0032fd385260dbd67780a4c053a0f3",
           "displayName": "Sile314",
           "races": 39,
@@ -850,7 +850,7 @@
         }
       ],
       "isCurrent": true,
-      "_syncedAt": 1797722100498
+      "_syncedAt": 1797731779416
     }
   },
   "order": [
@@ -860,5 +860,5 @@
     "NitroCity"
   ],
   "currentValue": "Xmaxx2026",
-  "_syncedAt": 1797722100498
+  "_syncedAt": 1797731779416
 }
