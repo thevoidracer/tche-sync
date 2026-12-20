@@ -6,7 +6,7 @@
     "activePercent": 69,
     "createdStamp": 1763078802,
     "otherInfo": "⚞^. .^⚟ ✨ 15r/join/day ✨ 125r/week ✨ Celebrating 1 year of KEYCAT! ✨ Tournaments won: 6 ✨ Allies: AUG3, IMT, IMTR, CATZES CATSRB✨",
-    "profileViews": 3751,
+    "profileViews": 3752,
     "leagueTier": 12,
     "racers": [
       {
@@ -238,14 +238,14 @@
         "displayName": "W1ldCat",
         "role": "officer",
         "joinStamp": 1797689421,
-        "allTimeRaces": 3023,
+        "allTimeRaces": 3052,
         "wpm": 65,
         "highestWPM": 91,
-        "teamRaces": 1547,
-        "acc": 93.74,
+        "teamRaces": 1576,
+        "acc": 93.69,
         "season": null,
         "status": "active",
-        "lastLogin": 1797731998
+        "lastLogin": 1797770222
       },
       {
         "username": "3180cd3b9a2f242bdf7dd2e7f5f2ce45",
@@ -357,7 +357,7 @@
         "acc": 93.02,
         "season": null,
         "status": "active",
-        "lastLogin": 1797725199
+        "lastLogin": 1797770575
       },
       {
         "username": "quickbrownpony",
@@ -600,30 +600,30 @@
     ],
     "aggregates": {
       "alltime": {
-        "races": 99028,
+        "races": 99057,
         "avgWPM": 57,
         "avgAcc": 93.41,
         "members": 42
       },
       "daily": {
-        "races": 416,
-        "avgWPM": 65,
-        "avgAcc": 92.99,
+        "races": 357,
+        "avgWPM": 70,
+        "avgAcc": 93.15,
         "members": 42
       },
       "season": null
     },
     "season": null,
-    "_syncedAt": 1797751154462
+    "_syncedAt": 1797773926062
   },
   "THB0S": {
     "tag": "THB0S",
     "name": "THEB0SS",
-    "members": 38,
+    "members": 39,
     "activePercent": 100,
     "createdStamp": 1763145613,
     "otherInfo": "600R=1M |800M+ 22+ Gold Given |Weekly Cash Comp |Gold Comps | BIG MONEY COMP RN |Need Gold Givers |Top20 | theb0ss.neocities.org discord.gg/YfktwfdXzr",
-    "profileViews": 6452,
+    "profileViews": 6453,
     "leagueTier": 12,
     "racers": [
       {
@@ -977,6 +977,20 @@
         "lastLogin": 1797629899
       },
       {
+        "username": "0536095bff1812b0f191593c75ddaa26",
+        "displayName": "LuckyEmeraldDuck",
+        "role": "member",
+        "joinStamp": 1797757109,
+        "allTimeRaces": 2105,
+        "wpm": 58,
+        "highestWPM": 77,
+        "teamRaces": 0,
+        "acc": 0,
+        "season": null,
+        "status": "active",
+        "lastLogin": 1797742638
+      },
+      {
         "username": "joey2011allgyer",
         "displayName": "JoeyAtyper",
         "role": "member",
@@ -1065,14 +1079,14 @@
         "displayName": "Gt650,",
         "role": "officer",
         "joinStamp": 1791712871,
-        "allTimeRaces": 13420,
-        "wpm": 43,
+        "allTimeRaces": 13426,
+        "wpm": 47,
         "highestWPM": 75,
-        "teamRaces": 5990,
+        "teamRaces": 5996,
         "acc": 86,
         "season": null,
         "status": "active",
-        "lastLogin": 1797692479
+        "lastLogin": 1797761347
       },
       {
         "username": "legendsince2026",
@@ -1093,14 +1107,14 @@
         "displayName": "dark type",
         "role": "member",
         "joinStamp": 1785487372,
-        "allTimeRaces": 3868,
-        "wpm": 35,
+        "allTimeRaces": 3900,
+        "wpm": 37,
         "highestWPM": 59,
-        "teamRaces": 3344,
-        "acc": 82.44,
+        "teamRaces": 3365,
+        "acc": 82.39,
         "season": null,
         "status": "active",
-        "lastLogin": 1797714104
+        "lastLogin": 1797757449
       },
       {
         "username": "kyami3124",
@@ -1161,20 +1175,20 @@
     ],
     "aggregates": {
       "alltime": {
-        "races": 169582,
+        "races": 169609,
         "avgWPM": 70,
-        "avgAcc": 94,
-        "members": 38
+        "avgAcc": 93.99,
+        "members": 39
       },
       "daily": {
-        "races": 452,
-        "avgWPM": 72,
-        "avgAcc": 94.16,
-        "members": 38
+        "races": 479,
+        "avgWPM": 70,
+        "avgAcc": 93.68,
+        "members": 39
       },
       "season": null
     },
     "season": null,
-    "_syncedAt": 1797751173036
+    "_syncedAt": 1797773946226
   }
 }

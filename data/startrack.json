@@ -1,7 +1,7 @@
 {
   "timeframes": {
     "24h": {
-      "rank": 89,
+      "rank": 91,
       "races": 19,
       "accuracy": 96.14,
       "wpm": 92.6,
@@ -17,7 +17,7 @@
       "ppr": 132
     },
     "week": {
-      "rank": 72,
+      "rank": 73,
       "races": 1028,
       "accuracy": 94.22,
       "wpm": 81.4,
@@ -27,10 +27,10 @@
     "weekly": null,
     "alltime": {
       "rank": 74,
-      "races": 50998,
+      "races": 51017,
       "accuracy": 94.12,
       "wpm": 82,
-      "points": 6767432,
+      "points": 6770115,
       "ppr": 133
     }
   },
@@ -41,5 +41,5 @@
   "points": 326921,
   "ppr": 132,
   "source": "ntstartrack.org",
-  "_syncedAt": 1797751082553
+  "_syncedAt": 1797773852227
 }
