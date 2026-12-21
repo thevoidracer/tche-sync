@@ -9,10 +9,10 @@
         "displayName": "KirbyDelta",
         "nickname": "Night Patrol",
         "squad": "Dominator 2.5k",
-        "races": 1250,
+        "races": 1265,
         "wpm": 79.2,
-        "accuracy": 92.84,
-        "points": 161975,
+        "accuracy": 92.85,
+        "points": 163950,
         "tier": "C"
       },
       {
@@ -22,10 +22,10 @@
         "displayName": "RationalGoldApe",
         "nickname": "Box Collector",
         "squad": "Entrepreneur 500",
-        "races": 496,
+        "races": 533,
         "wpm": 88.6,
-        "accuracy": 97.4,
-        "points": 69713,
+        "accuracy": 97.41,
+        "points": 74926,
         "tier": "A"
       },
       {
@@ -35,11 +35,11 @@
         "displayName": "PootsyWafflebiscuits",
         "nickname": "Nitro Libre",
         "squad": "Dominator 2.5k",
-        "races": 369,
-        "wpm": 90.3,
+        "races": 389,
+        "wpm": 90.2,
         "accuracy": 97.52,
-        "points": 52234,
-        "tier": "B"
+        "points": 55051,
+        "tier": "A"
       },
       {
         "rank": 4,
@@ -172,6 +172,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1797854946265
+    "_syncedAt": 1797886964567
   }
 }

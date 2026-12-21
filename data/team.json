@@ -5,7 +5,7 @@
   "activePercent": 57,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2986,
+  "profileViews": 2987,
   "leagueTier": 10,
   "racers": [
     {
@@ -13,14 +13,14 @@
       "displayName": "PootsyWafflebiscuits",
       "role": "officer",
       "joinStamp": 1782328567,
-      "allTimeRaces": 21487,
-      "wpm": 87,
+      "allTimeRaces": 21507,
+      "wpm": 89,
       "highestWPM": 110,
-      "teamRaces": 3848,
+      "teamRaces": 3868,
       "acc": 97.57,
       "season": null,
       "status": "active",
-      "lastLogin": 1797621378
+      "lastLogin": 1797878869
     },
     {
       "username": "jonathan711111",
@@ -97,14 +97,14 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 10500,
+      "allTimeRaces": 10528,
       "wpm": 78,
       "highestWPM": 104,
-      "teamRaces": 4475,
-      "acc": 93.09,
+      "teamRaces": 4501,
+      "acc": 93.1,
       "season": null,
       "status": "active",
-      "lastLogin": 1797630395
+      "lastLogin": 1797883449
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
@@ -251,14 +251,14 @@
       "displayName": "RationalGoldApe",
       "role": "officer",
       "joinStamp": 1792430511,
-      "allTimeRaces": 2233,
-      "wpm": 89,
+      "allTimeRaces": 2270,
+      "wpm": 88,
       "highestWPM": 101,
-      "teamRaces": 883,
+      "teamRaces": 920,
       "acc": 97.42,
       "season": null,
       "status": "active",
-      "lastLogin": 1797451494
+      "lastLogin": 1797878670
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -305,14 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 86005,
+      "races": 86088,
       "avgWPM": 79,
-      "avgAcc": 94.94,
+      "avgAcc": 94.95,
       "members": 21
     },
-    "daily": null,
+    "daily": {
+      "races": 83,
+      "avgWPM": 86,
+      "avgAcc": 96.48,
+      "members": 21
+    },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797854773778
+  "_syncedAt": 1797886886154
 }

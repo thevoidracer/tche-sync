@@ -769,27 +769,27 @@
       "label": "Xmaxx 2026 (12/6/2026 – 1/10/2027)",
       "racers": [
         {
-          "rank": 248,
+          "rank": 247,
           "username": "kirbydelta",
           "displayName": "KirbyDelta",
-          "races": 900,
-          "accuracy": 92.37,
-          "wpm": 78.8,
-          "points": 115900,
+          "races": 915,
+          "accuracy": 92.39,
+          "wpm": 78.9,
+          "points": 117875,
           "ppr": 129
         },
         {
-          "rank": 513,
+          "rank": 483,
           "username": "10712a0152fd25105448b6ef1298504b",
           "displayName": "RationalGoldApe",
-          "races": 445,
-          "accuracy": 97.38,
+          "races": 482,
+          "accuracy": 97.39,
           "wpm": 88.6,
-          "points": 62537,
+          "points": 67750,
           "ppr": 141
         },
         {
-          "rank": 789,
+          "rank": 798,
           "username": "teraceeben21",
           "displayName": "t_unknown",
           "races": 284,
@@ -799,17 +799,17 @@
           "ppr": 132
         },
         {
-          "rank": 969,
+          "rank": 909,
           "username": "sidoh",
           "displayName": "PootsyWafflebiscuits",
-          "races": 201,
-          "accuracy": 97.29,
-          "wpm": 90.1,
-          "points": 28362,
+          "races": 221,
+          "accuracy": 97.3,
+          "wpm": 90,
+          "points": 31178,
           "ppr": 141
         },
         {
-          "rank": 1050,
+          "rank": 1063,
           "username": "me_likey_typey",
           "displayName": "me_likey_typey",
           "races": 233,
@@ -819,7 +819,7 @@
           "ppr": 107
         },
         {
-          "rank": 1552,
+          "rank": 1561,
           "username": "ace1inee",
           "displayName": "asteroids",
           "races": 83,
@@ -827,20 +827,10 @@
           "wpm": 89.4,
           "points": 11502,
           "ppr": 139
-        },
-        {
-          "rank": 1992,
-          "username": "85ff6f2e24db1d59f1c3ff5f3030f046",
-          "displayName": "One for One",
-          "races": 43,
-          "accuracy": 94.82,
-          "wpm": 92.6,
-          "points": 5965,
-          "ppr": 139
         }
       ],
       "isCurrent": true,
-      "_syncedAt": 1797854865947
+      "_syncedAt": 1797886922794
     }
   },
   "order": [
@@ -850,5 +840,5 @@
     "NitroCity"
   ],
   "currentValue": "Xmaxx2026",
-  "_syncedAt": 1797854865947
+  "_syncedAt": 1797886922794
 }

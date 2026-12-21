@@ -2,7 +2,7 @@
   "thresholds": {
     "minRaces": 50,
     "minWPM": 10,
-    "tierA": 89,
+    "tierA": 88,
     "tierB": 81,
     "weeklyReq": 100
   },
@@ -27,11 +27,11 @@
       "nickname": "Nitro Libre",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "B",
-      "avgWPM": 87,
+      "tier": "A",
+      "avgWPM": 89,
       "topWPM": 110,
-      "lifetimeRaces": 21487,
-      "teamRaces": 3848,
+      "lifetimeRaces": 21507,
+      "teamRaces": 3868,
       "joined": "06/24/26"
     },
     {
@@ -92,7 +92,7 @@
       "nickname": "B.U.S. Driver",
       "role": "member",
       "squad": "Investor 1k",
-      "tier": "B",
+      "tier": "A",
       "avgWPM": 88,
       "topWPM": 115,
       "lifetimeRaces": 5482,
@@ -158,10 +158,10 @@
       "role": "officer",
       "squad": "Dominator 2.5k",
       "tier": "C",
-      "avgWPM": 78,
+      "avgWPM": 80,
       "topWPM": 104,
-      "lifetimeRaces": 10500,
-      "teamRaces": 4475,
+      "lifetimeRaces": 10522,
+      "teamRaces": 4490,
       "joined": "10/15/26"
     },
     {
@@ -184,10 +184,10 @@
       "role": "officer",
       "squad": "Entrepreneur 500",
       "tier": "A",
-      "avgWPM": 89,
+      "avgWPM": 88,
       "topWPM": 101,
-      "lifetimeRaces": 2233,
-      "teamRaces": 883,
+      "lifetimeRaces": 2270,
+      "teamRaces": 920,
       "joined": "10/19/26"
     },
     {
@@ -283,5 +283,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1797854926995
+  "_syncedAt": 1797886944740
 }
