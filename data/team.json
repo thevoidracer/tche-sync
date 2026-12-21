@@ -216,7 +216,7 @@
       "acc": 92.01,
       "season": null,
       "status": "active",
-      "lastLogin": 1796919508
+      "lastLogin": 1797821360
     },
     {
       "username": "2a4c23d957bacad1e38074dc8f3ddc39",
@@ -310,14 +310,9 @@
       "avgAcc": 94.94,
       "members": 21
     },
-    "daily": {
-      "races": 19,
-      "avgWPM": 93,
-      "avgAcc": 96.29,
-      "members": 21
-    },
+    "daily": null,
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797811198821
+  "_syncedAt": 1797826649088
 }
