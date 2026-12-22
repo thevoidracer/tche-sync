@@ -153,14 +153,14 @@
       "displayName": "asteroids",
       "role": "officer",
       "joinStamp": 1792891485,
-      "allTimeRaces": 4014,
-      "wpm": 92,
+      "allTimeRaces": 4027,
+      "wpm": 89,
       "highestWPM": 120,
-      "teamRaces": 804,
-      "acc": 95.75,
+      "teamRaces": 817,
+      "acc": 95.76,
       "season": null,
       "status": "active",
-      "lastLogin": 1797730105
+      "lastLogin": 1797914198
     },
     {
       "username": "sterling757",
@@ -305,19 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 86162,
+      "races": 86175,
       "avgWPM": 79,
       "avgAcc": 94.94,
       "members": 21
     },
     "daily": {
-      "races": 157,
+      "races": 170,
       "avgWPM": 84,
-      "avgAcc": 94.72,
+      "avgAcc": 94.83,
       "members": 21
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797907157133
+  "_syncedAt": 1797931946648
 }

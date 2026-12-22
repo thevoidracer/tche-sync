@@ -26,7 +26,7 @@
         "wpm": 88.6,
         "accuracy": 97.41,
         "points": 74926,
-        "tier": "A"
+        "tier": "B"
       },
       {
         "rank": 3,
@@ -61,10 +61,10 @@
         "displayName": "asteroids",
         "nickname": "A E S T H E T I C",
         "squad": "Entrepreneur 500",
-        "races": 84,
-        "wpm": 89.5,
-        "accuracy": 95.76,
-        "points": 11645,
+        "races": 97,
+        "wpm": 89.3,
+        "accuracy": 95.79,
+        "points": 13439,
         "tier": "A"
       },
       {
@@ -172,6 +172,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1797907227305
+    "_syncedAt": 1797932027277
   }
 }

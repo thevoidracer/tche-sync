@@ -2,7 +2,7 @@
   "thresholds": {
     "minRaces": 50,
     "minWPM": 10,
-    "tierA": 88,
+    "tierA": 89,
     "tierB": 81,
     "weeklyReq": 100
   },
@@ -92,7 +92,7 @@
       "nickname": "B.U.S. Driver",
       "role": "member",
       "squad": "Investor 1k",
-      "tier": "A",
+      "tier": "B",
       "avgWPM": 88,
       "topWPM": 115,
       "lifetimeRaces": 5482,
@@ -183,7 +183,7 @@
       "nickname": "Box Collector",
       "role": "officer",
       "squad": "Entrepreneur 500",
-      "tier": "A",
+      "tier": "B",
       "avgWPM": 88,
       "topWPM": 101,
       "lifetimeRaces": 2270,
@@ -210,10 +210,10 @@
       "role": "officer",
       "squad": "Entrepreneur 500",
       "tier": "A",
-      "avgWPM": 92,
+      "avgWPM": 89,
       "topWPM": 120,
-      "lifetimeRaces": 4014,
-      "teamRaces": 804,
+      "lifetimeRaces": 4027,
+      "teamRaces": 817,
       "joined": "10/25/26"
     },
     {
@@ -283,5 +283,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1797907208590
+  "_syncedAt": 1797932007775
 }

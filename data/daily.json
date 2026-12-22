@@ -1,7 +1,7 @@
 {
   "racers": [
     {
-      "rank": 154,
+      "rank": 153,
       "username": "kirbydelta",
       "displayName": "KirbyDelta",
       "races": 100,
@@ -11,7 +11,7 @@
       "ppr": 130
     },
     {
-      "rank": 311,
+      "rank": 305,
       "username": "10712a0152fd25105448b6ef1298504b",
       "displayName": "RationalGoldApe",
       "races": 37,
@@ -21,7 +21,7 @@
       "ppr": 141
     },
     {
-      "rank": 462,
+      "rank": 448,
       "username": "sidoh",
       "displayName": "PootsyWafflebiscuits",
       "races": 20,
@@ -29,7 +29,17 @@
       "wpm": 88.9,
       "points": 2816,
       "ppr": 141
+    },
+    {
+      "rank": 572,
+      "username": "ace1inee",
+      "displayName": "asteroids",
+      "races": 13,
+      "accuracy": 95.96,
+      "wpm": 87.6,
+      "points": 1794,
+      "ppr": 138
     }
   ],
-  "_syncedAt": 1797907205767
+  "_syncedAt": 1797932004647
 }
