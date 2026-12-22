@@ -2,11 +2,11 @@
   "KEYCAT": {
     "tag": "KEYCAT",
     "name": "The Keyboard Cats",
-    "members": 43,
+    "members": 42,
     "activePercent": 67,
     "createdStamp": 1763078802,
     "otherInfo": "⚞^. .^⚟ ✨ 15r/join/day ✨ 125r/week ✨ Celebrating 1 year of KEYCAT! ✨ Tournaments won: 6 ✨ Allies: AUG3, IMT, IMTR, CATZES CATSRB✨",
-    "profileViews": 3773,
+    "profileViews": 3778,
     "leagueTier": 12,
     "racers": [
       {
@@ -28,14 +28,14 @@
         "displayName": "JaysonG",
         "role": "member",
         "joinStamp": 1791230620,
-        "allTimeRaces": 3254,
+        "allTimeRaces": 3260,
         "wpm": 70,
         "highestWPM": 94,
-        "teamRaces": 877,
-        "acc": 91.38,
+        "teamRaces": 883,
+        "acc": 91.39,
         "season": null,
         "status": "active",
-        "lastLogin": 1797429170
+        "lastLogin": 1797970771
       },
       {
         "username": "slushy_da_goat",
@@ -64,20 +64,6 @@
         "season": null,
         "status": "active",
         "lastLogin": 1797620727
-      },
-      {
-        "username": "9fd135faf133a0da922b02de74d7d7a6",
-        "displayName": "Zebradog56",
-        "role": "member",
-        "joinStamp": 1797602606,
-        "allTimeRaces": 722,
-        "wpm": 114,
-        "highestWPM": 206,
-        "teamRaces": 63,
-        "acc": 96.31,
-        "season": null,
-        "status": "warned",
-        "lastLogin": 1797818771
       },
       {
         "username": "adde0f9a93c81f15800f19720c04f793",
@@ -110,16 +96,16 @@
       {
         "username": "c8819cadbfe243837c5545b372cb3cd1",
         "displayName": "FluffCat",
-        "role": "member",
+        "role": "officer",
         "joinStamp": 1787591904,
-        "allTimeRaces": 3528,
-        "wpm": 85,
+        "allTimeRaces": 3535,
+        "wpm": 92,
         "highestWPM": 109,
-        "teamRaces": 1340,
+        "teamRaces": 1347,
         "acc": 95.37,
         "season": null,
         "status": "active",
-        "lastLogin": 1797958256
+        "lastLogin": 1797967151
       },
       {
         "username": "40afc44b976786bdc764ab2456aeb386",
@@ -232,20 +218,6 @@
         "season": null,
         "status": "active",
         "lastLogin": 1797827167
-      },
-      {
-        "username": "c52fd2ca61cebcfa9c50be45911b7138",
-        "displayName": "W1ldCat",
-        "role": "officer",
-        "joinStamp": 1797689421,
-        "allTimeRaces": 3167,
-        "wpm": 70,
-        "highestWPM": 91,
-        "teamRaces": 1691,
-        "acc": 93.59,
-        "season": null,
-        "status": "active",
-        "lastLogin": 1797958669
       },
       {
         "username": "3180cd3b9a2f242bdf7dd2e7f5f2ce45",
@@ -371,21 +343,21 @@
         "acc": 93.02,
         "season": null,
         "status": "active",
-        "lastLogin": 1797888789
+        "lastLogin": 1797964781
       },
       {
         "username": "quickbrownpony",
         "displayName": "CATS R GR8 ALT",
         "role": "officer",
         "joinStamp": 1775584352,
-        "allTimeRaces": 1627,
-        "wpm": 78,
+        "allTimeRaces": 1653,
+        "wpm": 75,
         "highestWPM": 108,
-        "teamRaces": 1372,
-        "acc": 94.38,
+        "teamRaces": 1392,
+        "acc": 94.39,
         "season": null,
         "status": "active",
-        "lastLogin": 1797891688
+        "lastLogin": 1797975108
       },
       {
         "username": "soap2x",
@@ -532,14 +504,14 @@
         "displayName": "Mazen_16",
         "role": "officer",
         "joinStamp": 1790698002,
-        "allTimeRaces": 1950,
-        "wpm": 45,
+        "allTimeRaces": 1956,
+        "wpm": 47,
         "highestWPM": 61,
-        "teamRaces": 1308,
+        "teamRaces": 1314,
         "acc": 89.6,
         "season": null,
         "status": "active",
-        "lastLogin": 1797957179
+        "lastLogin": 1797962923
       },
       {
         "username": "dirk_nowitzki41",
@@ -610,34 +582,48 @@
         "season": null,
         "status": "active",
         "lastLogin": 1797593136
+      },
+      {
+        "username": "raflenn",
+        "displayName": "Raflenn",
+        "role": "member",
+        "joinStamp": 1797975263,
+        "allTimeRaces": 45,
+        "wpm": 66,
+        "highestWPM": 81,
+        "teamRaces": 16,
+        "acc": 94.67,
+        "season": null,
+        "status": "active",
+        "lastLogin": 1797972734
       }
     ],
     "aggregates": {
       "alltime": {
-        "races": 99683,
+        "races": 99748,
         "avgWPM": 57,
         "avgAcc": 93.42,
-        "members": 43
+        "members": 42
       },
       "daily": {
-        "races": 313,
-        "avgWPM": 70,
-        "avgAcc": 93.65,
-        "members": 43
+        "races": 252,
+        "avgWPM": 66,
+        "avgAcc": 93.6,
+        "members": 42
       },
       "season": null
     },
     "season": null,
-    "_syncedAt": 1797959869633
+    "_syncedAt": 1797976686219
   },
   "THB0S": {
     "tag": "THB0S",
     "name": "THEB0SS",
-    "members": 42,
+    "members": 41,
     "activePercent": 92,
     "createdStamp": 1763145613,
     "otherInfo": "600R=1M |800M+ 22+ Gold Given |Weekly Cash Comp |Gold Comps | BIG MONEY COMP RN |Need Gold Givers |Top20 | theb0ss.neocities.org discord.gg/YfktwfdXzr",
-    "profileViews": 6507,
+    "profileViews": 6511,
     "leagueTier": 12,
     "racers": [
       {
@@ -666,7 +652,7 @@
         "acc": 97.84,
         "season": null,
         "status": "active",
-        "lastLogin": 1797890675
+        "lastLogin": 1797975388
       },
       {
         "username": "minitargetgonot",
@@ -708,7 +694,7 @@
         "acc": 92.48,
         "season": null,
         "status": "active",
-        "lastLogin": 1797831348
+        "lastLogin": 1797966645
       },
       {
         "username": "frareynolds",
@@ -851,20 +837,6 @@
         "lastLogin": 1797017722
       },
       {
-        "username": "emilydidyk",
-        "displayName": "Car Legend",
-        "role": "member",
-        "joinStamp": 1797897285,
-        "allTimeRaces": 8707,
-        "wpm": 80,
-        "highestWPM": 110,
-        "teamRaces": 1,
-        "acc": 90.8,
-        "season": null,
-        "status": "active",
-        "lastLogin": 1797896384
-      },
-      {
         "username": "tacthecat",
         "displayName": "TacTheCat",
         "role": "member",
@@ -897,14 +869,14 @@
         "displayName": "1 mil cash to join",
         "role": "member",
         "joinStamp": 1797294645,
-        "allTimeRaces": 8382,
-        "wpm": 68,
+        "allTimeRaces": 8383,
+        "wpm": 66,
         "highestWPM": 93,
-        "teamRaces": 671,
-        "acc": 93.08,
+        "teamRaces": 672,
+        "acc": 93.07,
         "season": null,
         "status": "active",
-        "lastLogin": 1797913903
+        "lastLogin": 1797961562
       },
       {
         "username": "joshywashyisglossy",
@@ -1051,14 +1023,14 @@
         "displayName": "JoeyAtyper",
         "role": "member",
         "joinStamp": 1792011838,
-        "allTimeRaces": 7174,
-        "wpm": 68,
+        "allTimeRaces": 7188,
+        "wpm": 74,
         "highestWPM": 99,
-        "teamRaces": 1028,
-        "acc": 84.33,
+        "teamRaces": 1042,
+        "acc": 84.34,
         "season": null,
         "status": "active",
-        "lastLogin": 1797867733
+        "lastLogin": 1797973776
       },
       {
         "username": "8674aff33a910121ce7597836624a6ee",
@@ -1079,14 +1051,14 @@
         "displayName": "GetGooder",
         "role": "member",
         "joinStamp": 1791207216,
-        "allTimeRaces": 15798,
+        "allTimeRaces": 15820,
         "wpm": 74,
         "highestWPM": 101,
-        "teamRaces": 2508,
+        "teamRaces": 2530,
         "acc": 95.81,
         "season": null,
         "status": "active",
-        "lastLogin": 1797954418
+        "lastLogin": 1797966107
       },
       {
         "username": "fdc5e9fd49da3bb9de3d1222baab8c8f",
@@ -1114,7 +1086,7 @@
         "acc": 94.12,
         "season": null,
         "status": "active",
-        "lastLogin": 1797953614
+        "lastLogin": 1797974935
       },
       {
         "username": "48dc4f9e6cb59c640ebf491df47a17fd",
@@ -1231,20 +1203,20 @@
     ],
     "aggregates": {
       "alltime": {
-        "races": 170390,
+        "races": 170428,
         "avgWPM": 70,
         "avgAcc": 93.99,
-        "members": 42
+        "members": 41
       },
       "daily": {
-        "races": 474,
-        "avgWPM": 68,
-        "avgAcc": 93.72,
-        "members": 42
+        "races": 355,
+        "avgWPM": 71,
+        "avgAcc": 93.48,
+        "members": 41
       },
       "season": null
     },
     "season": null,
-    "_syncedAt": 1797959889883
+    "_syncedAt": 1797976705270
   }
 }

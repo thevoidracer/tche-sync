@@ -97,14 +97,14 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 10600,
-      "wpm": 79,
+      "allTimeRaces": 10650,
+      "wpm": 80,
       "highestWPM": 104,
-      "teamRaces": 4575,
+      "teamRaces": 4625,
       "acc": 93.09,
       "season": null,
       "status": "active",
-      "lastLogin": 1797883449
+      "lastLogin": 1797968342
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
@@ -251,14 +251,14 @@
       "displayName": "RationalGoldApe",
       "role": "officer",
       "joinStamp": 1792430511,
-      "allTimeRaces": 2270,
-      "wpm": 88,
+      "allTimeRaces": 2307,
+      "wpm": 85,
       "highestWPM": 101,
-      "teamRaces": 920,
-      "acc": 97.42,
+      "teamRaces": 957,
+      "acc": 97.44,
       "season": null,
       "status": "active",
-      "lastLogin": 1797878670
+      "lastLogin": 1797973123
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -305,19 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 86199,
+      "races": 86286,
       "avgWPM": 79,
       "avgAcc": 94.95,
       "members": 21
     },
     "daily": {
-      "races": 181,
+      "races": 165,
       "avgWPM": 85,
-      "avgAcc": 95.01,
+      "avgAcc": 95.02,
       "members": 21
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1797959791819
+  "_syncedAt": 1797976608143
 }

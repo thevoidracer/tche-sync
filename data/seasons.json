@@ -769,27 +769,27 @@
       "label": "Xmaxx 2026 (12/6/2026 – 1/10/2027)",
       "racers": [
         {
-          "rank": 224,
+          "rank": 218,
           "username": "kirbydelta",
           "displayName": "KirbyDelta",
-          "races": 1000,
-          "accuracy": 92.38,
-          "wpm": 79,
-          "points": 128871,
+          "races": 1050,
+          "accuracy": 92.4,
+          "wpm": 79.2,
+          "points": 135414,
           "ppr": 129
         },
         {
-          "rank": 485,
+          "rank": 465,
           "username": "10712a0152fd25105448b6ef1298504b",
           "displayName": "RationalGoldApe",
-          "races": 482,
-          "accuracy": 97.39,
-          "wpm": 88.6,
-          "points": 67750,
+          "races": 516,
+          "accuracy": 97.42,
+          "wpm": 88.5,
+          "points": 72502,
           "ppr": 141
         },
         {
-          "rank": 781,
+          "rank": 787,
           "username": "teraceeben21",
           "displayName": "t_unknown",
           "races": 284,
@@ -799,7 +799,7 @@
           "ppr": 132
         },
         {
-          "rank": 832,
+          "rank": 834,
           "username": "sidoh",
           "displayName": "PootsyWafflebiscuits",
           "races": 245,
@@ -809,7 +809,7 @@
           "ppr": 141
         },
         {
-          "rank": 1041,
+          "rank": 1047,
           "username": "me_likey_typey",
           "displayName": "me_likey_typey",
           "races": 233,
@@ -819,7 +819,7 @@
           "ppr": 107
         },
         {
-          "rank": 1431,
+          "rank": 1443,
           "username": "ace1inee",
           "displayName": "asteroids",
           "races": 96,
@@ -829,7 +829,7 @@
           "ppr": 138
         },
         {
-          "rank": 1949,
+          "rank": 1957,
           "username": "85ff6f2e24db1d59f1c3ff5f3030f046",
           "displayName": "One for One",
           "races": 43,
@@ -839,7 +839,7 @@
           "ppr": 139
         },
         {
-          "rank": 1966,
+          "rank": 1974,
           "username": "7f0032fd385260dbd67780a4c053a0f3",
           "displayName": "Sile314",
           "races": 39,
@@ -850,7 +850,7 @@
         }
       ],
       "isCurrent": true,
-      "_syncedAt": 1797959829463
+      "_syncedAt": 1797976644554
     }
   },
   "order": [
@@ -860,5 +860,5 @@
     "NitroCity"
   ],
   "currentValue": "Xmaxx2026",
-  "_syncedAt": 1797959829463
+  "_syncedAt": 1797976644554
 }
