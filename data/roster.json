@@ -157,11 +157,11 @@
       "nickname": "Night Patrol",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "C",
-      "avgWPM": 80,
+      "tier": "B",
+      "avgWPM": 83,
       "topWPM": 104,
-      "lifetimeRaces": 10650,
-      "teamRaces": 4625,
+      "lifetimeRaces": 10700,
+      "teamRaces": 4675,
       "joined": "10/15/26"
     },
     {
@@ -183,11 +183,11 @@
       "nickname": "Box Collector",
       "role": "officer",
       "squad": "Entrepreneur 500",
-      "tier": "B",
-      "avgWPM": 85,
+      "tier": "A",
+      "avgWPM": 89,
       "topWPM": 101,
-      "lifetimeRaces": 2307,
-      "teamRaces": 957,
+      "lifetimeRaces": 2373,
+      "teamRaces": 1023,
       "joined": "10/19/26"
     },
     {
@@ -283,5 +283,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798039770841
+  "_syncedAt": 1798059083142
 }
