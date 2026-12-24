@@ -5,7 +5,7 @@
   "activePercent": 57,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2993,
+  "profileViews": 2996,
   "leagueTier": 11,
   "racers": [
     {
@@ -97,14 +97,14 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 10700,
-      "wpm": 83,
+      "allTimeRaces": 10750,
+      "wpm": 79,
       "highestWPM": 104,
-      "teamRaces": 4675,
-      "acc": 93.11,
+      "teamRaces": 4723,
+      "acc": 93.13,
       "season": null,
       "status": "active",
-      "lastLogin": 1798052678
+      "lastLogin": 1798141049
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
@@ -305,19 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 86487,
+      "races": 86535,
       "avgWPM": 79,
       "avgAcc": 94.95,
       "members": 21
     },
     "daily": {
-      "races": 187,
-      "avgWPM": 86,
-      "avgAcc": 96.25,
+      "races": 124,
+      "avgWPM": 85,
+      "avgAcc": 95.4,
       "members": 21
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1798123695112
+  "_syncedAt": 1798143698218
 }
