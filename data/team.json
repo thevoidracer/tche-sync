@@ -5,7 +5,7 @@
   "activePercent": 57,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 2991,
+  "profileViews": 2993,
   "leagueTier": 10,
   "racers": [
     {
@@ -13,14 +13,14 @@
       "displayName": "PootsyWafflebiscuits",
       "role": "officer",
       "joinStamp": 1782328567,
-      "allTimeRaces": 21531,
-      "wpm": 90,
+      "allTimeRaces": 21551,
+      "wpm": 94,
       "highestWPM": 110,
-      "teamRaces": 3892,
+      "teamRaces": 3912,
       "acc": 97.57,
       "season": null,
       "status": "active",
-      "lastLogin": 1797947710
+      "lastLogin": 1798061605
     },
     {
       "username": "jonathan711111",
@@ -251,14 +251,14 @@
       "displayName": "RationalGoldApe",
       "role": "officer",
       "joinStamp": 1792430511,
-      "allTimeRaces": 2373,
-      "wpm": 89,
+      "allTimeRaces": 2393,
+      "wpm": 91,
       "highestWPM": 101,
-      "teamRaces": 1023,
-      "acc": 97.44,
+      "teamRaces": 1043,
+      "acc": 97.45,
       "season": null,
       "status": "active",
-      "lastLogin": 1798057451
+      "lastLogin": 1798063152
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -279,14 +279,14 @@
       "displayName": "me_likey_typey",
       "role": "officer",
       "joinStamp": 1788972945,
-      "allTimeRaces": 9919,
-      "wpm": 55,
+      "allTimeRaces": 9932,
+      "wpm": 53,
       "highestWPM": 82,
-      "teamRaces": 1872,
-      "acc": 81.14,
+      "teamRaces": 1885,
+      "acc": 81.17,
       "season": null,
       "status": "active",
-      "lastLogin": 1797527296
+      "lastLogin": 1798068276
     },
     {
       "username": "nataliefinger",
@@ -305,19 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 86416,
+      "races": 86469,
       "avgWPM": 79,
       "avgAcc": 94.95,
       "members": 21
     },
     "daily": {
-      "races": 147,
-      "avgWPM": 86,
-      "avgAcc": 96.56,
+      "races": 183,
+      "avgWPM": 85,
+      "avgAcc": 96.24,
       "members": 21
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1798059022917
+  "_syncedAt": 1798073946764
 }
