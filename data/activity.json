@@ -1,11 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-12-23 04:00:00",
-      "racer": "asteroids",
-      "races": 14
-    },
-    {
       "hour": "2026-12-23 15:00:00",
       "racer": "RationalGoldApe",
       "races": 13
@@ -64,8 +59,13 @@
       "hour": "2026-12-23 23:00:00",
       "racer": "me_likey_typey",
       "races": 13
+    },
+    {
+      "hour": "2026-12-24 03:00:00",
+      "racer": "asteroids",
+      "races": 18
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798074001359
+  "_syncedAt": 1798095757825
 }
