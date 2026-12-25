@@ -1,17 +1,17 @@
 {
   "racers": [
     {
-      "rank": 58,
+      "rank": 62,
       "username": "kirbydelta",
       "displayName": "KirbyDelta",
-      "races": 200,
-      "accuracy": 93.08,
-      "wpm": 78.7,
-      "points": 25939,
-      "ppr": 130
+      "races": 186,
+      "accuracy": 92.91,
+      "wpm": 78.2,
+      "points": 24041,
+      "ppr": 129
     },
     {
-      "rank": 363,
+      "rank": 323,
       "username": "ace1inee",
       "displayName": "asteroids",
       "races": 22,
@@ -21,5 +21,5 @@
       "ppr": 138
     }
   ],
-  "_syncedAt": 1798208296701
+  "_syncedAt": 1798228724853
 }
