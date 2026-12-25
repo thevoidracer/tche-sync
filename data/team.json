@@ -97,14 +97,14 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 10901,
-      "wpm": 75,
+      "allTimeRaces": 11000,
+      "wpm": 74,
       "highestWPM": 104,
-      "teamRaces": 4875,
-      "acc": 93.13,
+      "teamRaces": 4975,
+      "acc": 93.16,
       "season": null,
       "status": "active",
-      "lastLogin": 1798228372
+      "lastLogin": 1798229140
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
@@ -305,19 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 86709,
+      "races": 86809,
       "avgWPM": 79,
       "avgAcc": 94.95,
       "members": 21
     },
     "daily": {
-      "races": 208,
+      "races": 122,
       "avgWPM": 79,
-      "avgAcc": 93.65,
+      "avgAcc": 94.74,
       "members": 21
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1798228669898
+  "_syncedAt": 1798241984067
 }

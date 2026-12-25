@@ -769,17 +769,17 @@
       "label": "Xmaxx 2026 (12/6/2026 – 1/10/2027)",
       "racers": [
         {
-          "rank": 196,
+          "rank": 179,
           "username": "kirbydelta",
           "displayName": "KirbyDelta",
-          "races": 1300,
-          "accuracy": 92.6,
-          "wpm": 79.2,
-          "points": 168045,
+          "races": 1400,
+          "accuracy": 92.71,
+          "wpm": 79,
+          "points": 181065,
           "ppr": 129
         },
         {
-          "rank": 449,
+          "rank": 452,
           "username": "10712a0152fd25105448b6ef1298504b",
           "displayName": "RationalGoldApe",
           "races": 605,
@@ -789,7 +789,7 @@
           "ppr": 141
         },
         {
-          "rank": 847,
+          "rank": 849,
           "username": "teraceeben21",
           "displayName": "t_unknown",
           "races": 284,
@@ -799,7 +799,7 @@
           "ppr": 132
         },
         {
-          "rank": 850,
+          "rank": 852,
           "username": "sidoh",
           "displayName": "PootsyWafflebiscuits",
           "races": 265,
@@ -809,7 +809,7 @@
           "ppr": 141
         },
         {
-          "rank": 1071,
+          "rank": 1075,
           "username": "me_likey_typey",
           "displayName": "me_likey_typey",
           "races": 246,
@@ -819,7 +819,7 @@
           "ppr": 107
         },
         {
-          "rank": 1222,
+          "rank": 1225,
           "username": "ace1inee",
           "displayName": "asteroids",
           "races": 150,
@@ -830,7 +830,7 @@
         }
       ],
       "isCurrent": true,
-      "_syncedAt": 1798228706969
+      "_syncedAt": 1798242019422
     }
   },
   "order": [
@@ -840,5 +840,5 @@
     "NitroCity"
   ],
   "currentValue": "Xmaxx2026",
-  "_syncedAt": 1798228706969
+  "_syncedAt": 1798242019422
 }
