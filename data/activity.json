@@ -1,14 +1,9 @@
 {
   "hours": [
     {
-      "hour": "2026-12-25 19:00:00",
-      "racer": "KirbyDelta",
-      "races": 1
-    },
-    {
       "hour": "2026-12-25 20:00:00",
       "racer": "KirbyDelta",
-      "races": 49
+      "races": 39
     },
     {
       "hour": "2026-12-25 21:00:00",
@@ -32,5 +27,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798302767490
+  "_syncedAt": 1798316871301
 }

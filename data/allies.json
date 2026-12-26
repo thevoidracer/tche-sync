@@ -259,7 +259,7 @@
         "acc": 90.83,
         "season": null,
         "status": "active",
-        "lastLogin": 1798168936
+        "lastLogin": 1798314550
       },
       {
         "username": "2e7e7fe5c472d727de0077012271a8ae",
@@ -518,14 +518,14 @@
         "displayName": "Mazen_16",
         "role": "officer",
         "joinStamp": 1790698002,
-        "allTimeRaces": 2402,
+        "allTimeRaces": 2403,
         "wpm": 48,
         "highestWPM": 61,
-        "teamRaces": 1760,
+        "teamRaces": 1761,
         "acc": 89.69,
         "season": null,
         "status": "active",
-        "lastLogin": 1798300696
+        "lastLogin": 1798311210
       },
       {
         "username": "dirk_nowitzki41",
@@ -595,7 +595,7 @@
         "acc": 95.41,
         "season": null,
         "status": "active",
-        "lastLogin": 1798131599
+        "lastLogin": 1798305719
       },
       {
         "username": "d7ca5bb06999baff897d17fadddf13e1",
@@ -628,30 +628,30 @@
     ],
     "aggregates": {
       "alltime": {
-        "races": 101159,
+        "races": 101160,
         "avgWPM": 57,
         "avgAcc": 93.38,
         "members": 44
       },
       "daily": {
-        "races": 192,
-        "avgWPM": 48,
-        "avgAcc": 91.25,
+        "races": 131,
+        "avgWPM": 53,
+        "avgAcc": 91.94,
         "members": 44
       },
       "season": null
     },
     "season": null,
-    "_syncedAt": 1798302787500
+    "_syncedAt": 1798316891112
   },
   "THB0S": {
     "tag": "THB0S",
     "name": "THEB0SS",
-    "members": 39,
+    "members": 40,
     "activePercent": 87,
     "createdStamp": 1763145613,
     "otherInfo": "600R=1M |800M+ 22+ Gold Given |Weekly Cash Comp |Gold Comps | BIG MONEY COMP RN |Need Gold Givers |Top20 | theb0ss.neocities.org discord.gg/YfktwfdXzr",
-    "profileViews": 6574,
+    "profileViews": 6584,
     "leagueTier": 13,
     "racers": [
       {
@@ -708,7 +708,7 @@
         "acc": 96.76,
         "season": null,
         "status": "active",
-        "lastLogin": 1798298829
+        "lastLogin": 1798308948
       },
       {
         "username": "joereynolds",
@@ -897,14 +897,14 @@
         "displayName": "1 mil cash to join",
         "role": "officer",
         "joinStamp": 1797294645,
-        "allTimeRaces": 8768,
-        "wpm": 63,
+        "allTimeRaces": 8777,
+        "wpm": 67,
         "highestWPM": 93,
-        "teamRaces": 1057,
-        "acc": 92.63,
+        "teamRaces": 1066,
+        "acc": 92.65,
         "season": null,
         "status": "active",
-        "lastLogin": 1798267364
+        "lastLogin": 1798314110
       },
       {
         "username": "joshywashyisglossy",
@@ -991,6 +991,20 @@
         "lastLogin": 1796941727
       },
       {
+        "username": "notazulfr",
+        "displayName": "devmise",
+        "role": "member",
+        "joinStamp": 1798308957,
+        "allTimeRaces": 1119,
+        "wpm": 70,
+        "highestWPM": 84,
+        "teamRaces": 0,
+        "acc": 0,
+        "season": null,
+        "status": "active",
+        "lastLogin": 1798302656
+      },
+      {
         "username": "lwsteh",
         "displayName": "CAT_LOVER",
         "role": "member",
@@ -1065,14 +1079,14 @@
         "displayName": "GetGooder",
         "role": "member",
         "joinStamp": 1791207216,
-        "allTimeRaces": 15917,
-        "wpm": 75,
+        "allTimeRaces": 15957,
+        "wpm": 81,
         "highestWPM": 101,
-        "teamRaces": 2627,
-        "acc": 95.82,
+        "teamRaces": 2658,
+        "acc": 95.8,
         "season": null,
         "status": "active",
-        "lastLogin": 1798300596
+        "lastLogin": 1798316263
       },
       {
         "username": "fdc5e9fd49da3bb9de3d1222baab8c8f",
@@ -1203,20 +1217,20 @@
     ],
     "aggregates": {
       "alltime": {
-        "races": 171846,
+        "races": 171886,
         "avgWPM": 70,
         "avgAcc": 94,
-        "members": 39
+        "members": 40
       },
       "daily": {
-        "races": 312,
+        "races": 341,
         "avgWPM": 69,
-        "avgAcc": 93.03,
-        "members": 39
+        "avgAcc": 93.17,
+        "members": 40
       },
       "season": null
     },
     "season": null,
-    "_syncedAt": 1798302806306
+    "_syncedAt": 1798316911331
   }
 }
