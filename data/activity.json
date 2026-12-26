@@ -1,16 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-12-25 03:00:00",
-      "racer": "asteroids",
-      "races": 21
-    },
-    {
-      "hour": "2026-12-25 04:00:00",
-      "racer": "asteroids",
-      "races": 1
-    },
-    {
       "hour": "2026-12-25 19:00:00",
       "racer": "KirbyDelta",
       "races": 1
@@ -42,5 +32,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798255334052
+  "_syncedAt": 1798280728672
 }
