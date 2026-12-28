@@ -1,5 +1,16 @@
 {
-  "hours": [],
+  "hours": [
+    {
+      "hour": "2026-12-28 02:00:00",
+      "racer": "me_likey_typey",
+      "races": 15
+    },
+    {
+      "hour": "2026-12-28 03:00:00",
+      "racer": "me_likey_typey",
+      "races": 5
+    }
+  ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798419871604
+  "_syncedAt": 1798444904119
 }

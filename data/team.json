@@ -5,7 +5,7 @@
   "activePercent": 52,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 3011,
+  "profileViews": 3013,
   "leagueTier": 11,
   "racers": [
     {
@@ -279,14 +279,14 @@
       "displayName": "me_likey_typey",
       "role": "officer",
       "joinStamp": 1788972945,
-      "allTimeRaces": 9932,
-      "wpm": 53,
+      "allTimeRaces": 9952,
+      "wpm": 49,
       "highestWPM": 82,
-      "teamRaces": 1885,
-      "acc": 81.17,
+      "teamRaces": 1905,
+      "acc": 81.22,
       "season": null,
       "status": "active",
-      "lastLogin": 1798068276
+      "lastLogin": 1798426831
     },
     {
       "username": "nataliefinger",
@@ -305,14 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 86809,
+      "races": 86829,
       "avgWPM": 79,
-      "avgAcc": 94.95,
+      "avgAcc": 94.94,
       "members": 21
     },
-    "daily": null,
+    "daily": {
+      "races": 20,
+      "avgWPM": 48,
+      "avgAcc": 87.34,
+      "members": 21
+    },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1798419717571
+  "_syncedAt": 1798444829443
 }
