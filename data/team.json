@@ -5,7 +5,7 @@
   "activePercent": 52,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 3013,
+  "profileViews": 3014,
   "leagueTier": 11,
   "racers": [
     {
@@ -13,14 +13,14 @@
       "displayName": "PootsyWafflebiscuits",
       "role": "officer",
       "joinStamp": 1782328567,
-      "allTimeRaces": 21551,
-      "wpm": 94,
+      "allTimeRaces": 21580,
+      "wpm": 95,
       "highestWPM": 110,
-      "teamRaces": 3912,
+      "teamRaces": 3941,
       "acc": 97.57,
       "season": null,
       "status": "active",
-      "lastLogin": 1798061605
+      "lastLogin": 1798468939
     },
     {
       "username": "jonathan711111",
@@ -251,14 +251,14 @@
       "displayName": "RationalGoldApe",
       "role": "officer",
       "joinStamp": 1792430511,
-      "allTimeRaces": 2393,
+      "allTimeRaces": 2423,
       "wpm": 91,
       "highestWPM": 101,
-      "teamRaces": 1043,
+      "teamRaces": 1073,
       "acc": 97.45,
       "season": null,
       "status": "active",
-      "lastLogin": 1798063152
+      "lastLogin": 1798476325
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -305,19 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 86829,
+      "races": 86888,
       "avgWPM": 79,
-      "avgAcc": 94.94,
+      "avgAcc": 94.95,
       "members": 21
     },
     "daily": {
-      "races": 20,
-      "avgWPM": 48,
-      "avgAcc": 87.34,
+      "races": 79,
+      "avgWPM": 80,
+      "avgAcc": 96.05,
       "members": 21
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1798444829443
+  "_syncedAt": 1798483249627
 }

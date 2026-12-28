@@ -769,7 +769,7 @@
       "label": "Xmaxx 2026 (12/6/2026 – 1/10/2027)",
       "racers": [
         {
-          "rank": 197,
+          "rank": 199,
           "username": "kirbydelta",
           "displayName": "KirbyDelta",
           "races": 1400,
@@ -779,17 +779,27 @@
           "ppr": 129
         },
         {
-          "rank": 477,
+          "rank": 456,
           "username": "10712a0152fd25105448b6ef1298504b",
           "displayName": "RationalGoldApe",
-          "races": 605,
-          "accuracy": 97.42,
+          "races": 635,
+          "accuracy": 97.43,
           "wpm": 88.5,
-          "points": 85035,
+          "points": 89258,
           "ppr": 141
         },
         {
-          "rank": 892,
+          "rank": 837,
+          "username": "sidoh",
+          "displayName": "PootsyWafflebiscuits",
+          "races": 294,
+          "accuracy": 97.4,
+          "wpm": 90.6,
+          "points": 41606,
+          "ppr": 142
+        },
+        {
+          "rank": 898,
           "username": "teraceeben21",
           "displayName": "t_unknown",
           "races": 284,
@@ -799,17 +809,7 @@
           "ppr": 132
         },
         {
-          "rank": 894,
-          "username": "sidoh",
-          "displayName": "PootsyWafflebiscuits",
-          "races": 265,
-          "accuracy": 97.33,
-          "wpm": 90.3,
-          "points": 37444,
-          "ppr": 141
-        },
-        {
-          "rank": 1067,
+          "rank": 1069,
           "username": "me_likey_typey",
           "displayName": "me_likey_typey",
           "races": 266,
@@ -819,7 +819,7 @@
           "ppr": 107
         },
         {
-          "rank": 1261,
+          "rank": 1269,
           "username": "ace1inee",
           "displayName": "asteroids",
           "races": 150,
@@ -830,7 +830,7 @@
         }
       ],
       "isCurrent": true,
-      "_syncedAt": 1798444882517
+      "_syncedAt": 1798483289966
     }
   },
   "order": [
@@ -840,5 +840,5 @@
     "NitroCity"
   ],
   "currentValue": "Xmaxx2026",
-  "_syncedAt": 1798444882517
+  "_syncedAt": 1798483289966
 }
