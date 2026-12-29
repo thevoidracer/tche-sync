@@ -5,7 +5,7 @@
   "activePercent": 50,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 3018,
+  "profileViews": 3021,
   "leagueTier": 11,
   "racers": [
     {
@@ -13,14 +13,14 @@
       "displayName": "PootsyWafflebiscuits",
       "role": "officer",
       "joinStamp": 1782328567,
-      "allTimeRaces": 21607,
-      "wpm": 89,
+      "allTimeRaces": 21622,
+      "wpm": 93,
       "highestWPM": 110,
-      "teamRaces": 3966,
+      "teamRaces": 3983,
       "acc": 97.58,
       "season": null,
       "status": "active",
-      "lastLogin": 1798561310
+      "lastLogin": 1798569950
     },
     {
       "username": "jonathan711111",
@@ -167,14 +167,14 @@
       "displayName": "sterling757",
       "role": "member",
       "joinStamp": 1788901014,
-      "allTimeRaces": 2794,
-      "wpm": 84,
+      "allTimeRaces": 2804,
+      "wpm": 72,
       "highestWPM": 102,
-      "teamRaces": 175,
-      "acc": 95.13,
+      "teamRaces": 185,
+      "acc": 95.08,
       "season": null,
       "status": "active",
-      "lastLogin": 1797538445
+      "lastLogin": 1798578339
     },
     {
       "username": "85ff6f2e24db1d59f1c3ff5f3030f046",
@@ -265,14 +265,14 @@
       "displayName": "RationalGoldApe",
       "role": "officer",
       "joinStamp": 1792430511,
-      "allTimeRaces": 2423,
-      "wpm": 91,
+      "allTimeRaces": 2456,
+      "wpm": 86,
       "highestWPM": 101,
-      "teamRaces": 1073,
+      "teamRaces": 1106,
       "acc": 97.45,
       "season": null,
       "status": "active",
-      "lastLogin": 1798476325
+      "lastLogin": 1798574905
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -293,14 +293,14 @@
       "displayName": "me_likey_typey",
       "role": "officer",
       "joinStamp": 1788972945,
-      "allTimeRaces": 9972,
+      "allTimeRaces": 9973,
       "wpm": 54,
       "highestWPM": 82,
-      "teamRaces": 1925,
-      "acc": 81.28,
+      "teamRaces": 1926,
+      "acc": 81.29,
       "season": null,
       "status": "active",
-      "lastLogin": 1798506002
+      "lastLogin": 1798572061
     },
     {
       "username": "nataliefinger",
@@ -319,19 +319,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 86988,
+      "races": 87049,
       "avgWPM": 79,
       "avgAcc": 94.95,
       "members": 22
     },
     "daily": {
-      "races": 100,
-      "avgWPM": 79,
-      "avgAcc": 94.21,
+      "races": 140,
+      "avgWPM": 82,
+      "avgAcc": 95.33,
       "members": 22
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1798565386686
+  "_syncedAt": 1798584427363
 }
