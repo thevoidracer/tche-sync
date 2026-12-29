@@ -2,8 +2,8 @@
   "thresholds": {
     "minRaces": 50,
     "minWPM": 10,
-    "tierA": 91,
-    "tierB": 81,
+    "tierA": 90,
+    "tierB": 80,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -157,7 +157,7 @@
       "nickname": "Night Patrol",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "C",
+      "tier": "B",
       "avgWPM": 80,
       "topWPM": 104,
       "lifetimeRaces": 11050,
@@ -209,7 +209,7 @@
       "nickname": "A E S T H E T I C",
       "role": "officer",
       "squad": "Entrepreneur 500",
-      "tier": "B",
+      "tier": "A",
       "avgWPM": 90,
       "topWPM": 120,
       "lifetimeRaces": 4081,
@@ -280,8 +280,21 @@
       "lifetimeRaces": 333,
       "teamRaces": 61,
       "joined": "11/06/26"
+    },
+    {
+      "username": "405325",
+      "displayName": "405325",
+      "nickname": "Ace Accelerator",
+      "role": "member",
+      "squad": null,
+      "tier": "C",
+      "avgWPM": 40,
+      "topWPM": 46,
+      "lifetimeRaces": 1703,
+      "teamRaces": 0,
+      "joined": "12/29/26"
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798509948557
+  "_syncedAt": 1798536455467
 }

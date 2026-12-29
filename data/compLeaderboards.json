@@ -13,7 +13,7 @@
         "wpm": 79.2,
         "accuracy": 92.98,
         "points": 233659,
-        "tier": "C"
+        "tier": "B"
       },
       {
         "rank": 2,
@@ -65,7 +65,7 @@
         "wpm": 90.3,
         "accuracy": 95.89,
         "points": 21020,
-        "tier": "B"
+        "tier": "A"
       },
       {
         "rank": 6,
@@ -170,8 +170,21 @@
         "accuracy": 92.53,
         "points": 918,
         "tier": "B"
+      },
+      {
+        "rank": 14,
+        "tag": "IMT",
+        "username": "405325",
+        "displayName": "405325",
+        "nickname": "Ace Accelerator",
+        "squad": null,
+        "races": 0,
+        "wpm": 0,
+        "accuracy": 0,
+        "points": 0,
+        "tier": "C"
       }
     ],
-    "_syncedAt": 1798509967478
+    "_syncedAt": 1798536474586
   }
 }

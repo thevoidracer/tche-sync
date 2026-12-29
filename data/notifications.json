@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "key": "new-member:405325",
+      "type": "new-member",
+      "text": "405325 joined the team.",
+      "meta": {
+        "username": "405325"
+      },
+      "createdAt": 1798536470727
+    },
+    {
       "key": "milestone:kirbydelta:10000",
       "type": "milestone",
       "text": "KirbyDelta crossed 10,000 lifetime races!",
@@ -1025,5 +1034,5 @@
       "createdAt": 1792534171406
     }
   ],
-  "_syncedAt": 1798509963643
+  "_syncedAt": 1798536470727
 }

@@ -1,16 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-12-28 02:00:00",
-      "racer": "me_likey_typey",
-      "races": 15
-    },
-    {
-      "hour": "2026-12-28 03:00:00",
-      "racer": "me_likey_typey",
-      "races": 5
-    },
-    {
       "hour": "2026-12-28 14:00:00",
       "racer": "PootsyWafflebiscuits",
       "races": 29
@@ -49,8 +39,13 @@
       "hour": "2026-12-29 01:00:00",
       "racer": "me_likey_typey",
       "races": 20
+    },
+    {
+      "hour": "2026-12-29 02:00:00",
+      "racer": "405325",
+      "races": 0
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798509948558
+  "_syncedAt": 1798536455468
 }
