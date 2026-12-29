@@ -769,17 +769,17 @@
       "label": "Xmaxx 2026 (12/6/2026 – 1/10/2027)",
       "racers": [
         {
-          "rank": 199,
+          "rank": 195,
           "username": "kirbydelta",
           "displayName": "KirbyDelta",
-          "races": 1400,
-          "accuracy": 92.71,
+          "races": 1450,
+          "accuracy": 92.73,
           "wpm": 79,
-          "points": 181065,
+          "points": 187587,
           "ppr": 129
         },
         {
-          "rank": 456,
+          "rank": 463,
           "username": "10712a0152fd25105448b6ef1298504b",
           "displayName": "RationalGoldApe",
           "races": 635,
@@ -789,17 +789,17 @@
           "ppr": 141
         },
         {
-          "rank": 837,
+          "rank": 842,
           "username": "sidoh",
           "displayName": "PootsyWafflebiscuits",
-          "races": 294,
-          "accuracy": 97.4,
+          "races": 296,
+          "accuracy": 97.41,
           "wpm": 90.6,
-          "points": 41606,
+          "points": 41901,
           "ppr": 142
         },
         {
-          "rank": 898,
+          "rank": 900,
           "username": "teraceeben21",
           "displayName": "t_unknown",
           "races": 284,
@@ -809,17 +809,17 @@
           "ppr": 132
         },
         {
-          "rank": 1069,
+          "rank": 1021,
           "username": "me_likey_typey",
           "displayName": "me_likey_typey",
-          "races": 266,
-          "accuracy": 84.39,
-          "wpm": 53.6,
-          "points": 28468,
+          "races": 286,
+          "accuracy": 84.49,
+          "wpm": 53.8,
+          "points": 30663,
           "ppr": 107
         },
         {
-          "rank": 1269,
+          "rank": 1272,
           "username": "ace1inee",
           "displayName": "asteroids",
           "races": 150,
@@ -830,7 +830,7 @@
         }
       ],
       "isCurrent": true,
-      "_syncedAt": 1798483289966
+      "_syncedAt": 1798509927316
     }
   },
   "order": [
@@ -840,5 +840,5 @@
     "NitroCity"
   ],
   "currentValue": "Xmaxx2026",
-  "_syncedAt": 1798483289966
+  "_syncedAt": 1798509927316
 }
