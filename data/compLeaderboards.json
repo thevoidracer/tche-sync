@@ -1,4 +1,36 @@
 {
+  "1405": {
+    "eventId": "1405",
+    "racers": [
+      {
+        "rank": 1,
+        "tag": "IMT",
+        "username": "KirbyDelta",
+        "displayName": "KirbyDelta",
+        "nickname": "Night Patrol",
+        "squad": "Dominator 2.5k",
+        "races": 50,
+        "wpm": 81.1,
+        "accuracy": 94.16,
+        "points": 6617,
+        "tier": "C"
+      },
+      {
+        "rank": 2,
+        "tag": "IMT",
+        "username": "RationalGoldApe",
+        "displayName": "RationalGoldApe",
+        "nickname": "Box Collector",
+        "squad": "Entrepreneur 500",
+        "races": 9,
+        "wpm": 84.4,
+        "accuracy": 96.68,
+        "points": 1237,
+        "tier": "B"
+      }
+    ],
+    "_syncedAt": 1798672918352
+  },
   "1551": {
     "eventId": "1551",
     "racers": [
@@ -9,11 +41,11 @@
         "displayName": "KirbyDelta",
         "nickname": "Night Patrol",
         "squad": "Dominator 2.5k",
-        "races": 1800,
-        "wpm": 79.2,
-        "accuracy": 92.98,
-        "points": 233659,
-        "tier": "B"
+        "races": 1850,
+        "wpm": 79.3,
+        "accuracy": 93.02,
+        "points": 240279,
+        "tier": "C"
       },
       {
         "rank": 2,
@@ -22,10 +54,10 @@
         "displayName": "RationalGoldApe",
         "nickname": "Box Collector",
         "squad": "Entrepreneur 500",
-        "races": 729,
-        "wpm": 88.5,
-        "accuracy": 97.44,
-        "points": 102451,
+        "races": 741,
+        "wpm": 88.4,
+        "accuracy": 97.43,
+        "points": 104112,
         "tier": "B"
       },
       {
@@ -172,6 +204,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1798653706283
+    "_syncedAt": 1798672922339
   }
 }

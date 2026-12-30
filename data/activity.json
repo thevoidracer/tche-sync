@@ -1,36 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-12-29 18:00:00",
-      "racer": "RationalGoldApe",
-      "races": 20
-    },
-    {
-      "hour": "2026-12-29 18:00:00",
-      "racer": "PootsyWafflebiscuits",
-      "races": 2
-    },
-    {
-      "hour": "2026-12-29 19:00:00",
-      "racer": "PootsyWafflebiscuits",
-      "races": 13
-    },
-    {
-      "hour": "2026-12-29 19:00:00",
-      "racer": "me_likey_typey",
-      "races": 1
-    },
-    {
-      "hour": "2026-12-29 20:00:00",
-      "racer": "RationalGoldApe",
-      "races": 13
-    },
-    {
-      "hour": "2026-12-29 21:00:00",
-      "racer": "sterling757",
-      "races": 10
-    },
-    {
       "hour": "2026-12-30 01:00:00",
       "racer": "me_likey_typey",
       "races": 37
@@ -64,8 +34,38 @@
       "hour": "2026-12-30 16:00:00",
       "racer": "PootsyWafflebiscuits",
       "races": 1
+    },
+    {
+      "hour": "2026-12-30 18:00:00",
+      "racer": "RationalGoldApe",
+      "races": 3
+    },
+    {
+      "hour": "2026-12-30 20:00:00",
+      "racer": "KirbyDelta",
+      "races": 8
+    },
+    {
+      "hour": "2026-12-30 20:00:00",
+      "racer": "RationalGoldApe",
+      "races": 1
+    },
+    {
+      "hour": "2026-12-30 21:00:00",
+      "racer": "KirbyDelta",
+      "races": 21
+    },
+    {
+      "hour": "2026-12-30 22:00:00",
+      "racer": "KirbyDelta",
+      "races": 21
+    },
+    {
+      "hour": "2026-12-30 22:00:00",
+      "racer": "RationalGoldApe",
+      "races": 8
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798653686962
+  "_syncedAt": 1798672899141
 }

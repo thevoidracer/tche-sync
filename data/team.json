@@ -5,7 +5,7 @@
   "activePercent": 47,
   "createdStamp": 1781128952,
   "otherInfo": "꧁IMT꧂✨3x Tournament Champs✨79.4M NTC Given✨Allies: KEYCAT & THB0S✨https://tinyurl.com/IMT-Tracker",
-  "profileViews": 3021,
+  "profileViews": 3023,
   "leagueTier": 11,
   "racers": [
     {
@@ -97,14 +97,14 @@
       "displayName": "KirbyDelta",
       "role": "officer",
       "joinStamp": 1792077388,
-      "allTimeRaces": 11050,
-      "wpm": 80,
+      "allTimeRaces": 11100,
+      "wpm": 79,
       "highestWPM": 104,
-      "teamRaces": 5025,
-      "acc": 93.16,
+      "teamRaces": 5075,
+      "acc": 93.18,
       "season": null,
       "status": "active",
-      "lastLogin": 1798497376
+      "lastLogin": 1798668404
     },
     {
       "username": "f09fe0ef3a642c5a3f429fa873139e72",
@@ -251,14 +251,14 @@
       "displayName": "RationalGoldApe",
       "role": "officer",
       "joinStamp": 1792430511,
-      "allTimeRaces": 2466,
-      "wpm": 89,
+      "allTimeRaces": 2478,
+      "wpm": 85,
       "highestWPM": 101,
-      "teamRaces": 1116,
+      "teamRaces": 1128,
       "acc": 97.45,
       "season": null,
       "status": "active",
-      "lastLogin": 1798648478
+      "lastLogin": 1798670170
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -305,19 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 87155,
+      "races": 87217,
       "avgWPM": 79,
       "avgAcc": 94.94,
       "members": 21
     },
     "daily": {
-      "races": 165,
-      "avgWPM": 75,
-      "avgAcc": 93.43,
+      "races": 168,
+      "avgWPM": 74,
+      "avgAcc": 92.63,
       "members": 21
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1798653631393
+  "_syncedAt": 1798672842530
 }
