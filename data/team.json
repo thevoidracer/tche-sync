@@ -13,14 +13,14 @@
       "displayName": "PootsyWafflebiscuits",
       "role": "officer",
       "joinStamp": 1782328567,
-      "allTimeRaces": 21622,
-      "wpm": 93,
+      "allTimeRaces": 21648,
+      "wpm": 91,
       "highestWPM": 110,
-      "teamRaces": 3983,
+      "teamRaces": 4009,
       "acc": 97.58,
       "season": null,
       "status": "active",
-      "lastLogin": 1798569950
+      "lastLogin": 1798646910
     },
     {
       "username": "jonathan711111",
@@ -251,14 +251,14 @@
       "displayName": "RationalGoldApe",
       "role": "officer",
       "joinStamp": 1792430511,
-      "allTimeRaces": 2456,
-      "wpm": 86,
+      "allTimeRaces": 2466,
+      "wpm": 89,
       "highestWPM": 101,
-      "teamRaces": 1106,
+      "teamRaces": 1116,
       "acc": 97.45,
       "season": null,
       "status": "active",
-      "lastLogin": 1798574905
+      "lastLogin": 1798648478
     },
     {
       "username": "9efd6f2eb56545ebe21b44eef9c2f081",
@@ -279,14 +279,14 @@
       "displayName": "me_likey_typey",
       "role": "officer",
       "joinStamp": 1788972945,
-      "allTimeRaces": 10013,
-      "wpm": 57,
+      "allTimeRaces": 10036,
+      "wpm": 53,
       "highestWPM": 82,
-      "teamRaces": 1966,
-      "acc": 81.35,
+      "teamRaces": 1989,
+      "acc": 81.38,
       "season": null,
       "status": "active",
-      "lastLogin": 1798594439
+      "lastLogin": 1798644822
     },
     {
       "username": "nataliefinger",
@@ -305,19 +305,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 87096,
+      "races": 87155,
       "avgWPM": 79,
       "avgAcc": 94.94,
       "members": 21
     },
     "daily": {
-      "races": 136,
-      "avgWPM": 78,
-      "avgAcc": 94.31,
+      "races": 165,
+      "avgWPM": 75,
+      "avgAcc": 93.43,
       "members": 21
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1798627070392
+  "_syncedAt": 1798653631393
 }
