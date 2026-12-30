@@ -153,14 +153,14 @@
       "displayName": "asteroids",
       "role": "officer",
       "joinStamp": 1792891485,
-      "allTimeRaces": 4086,
-      "wpm": 89,
+      "allTimeRaces": 4093,
+      "wpm": 92,
       "highestWPM": 120,
-      "teamRaces": 876,
-      "acc": 95.78,
+      "teamRaces": 883,
+      "acc": 95.79,
       "season": null,
       "status": "active",
-      "lastLogin": 1798540656
+      "lastLogin": 1798593582
     },
     {
       "username": "sterling757",
@@ -244,7 +244,7 @@
       "acc": 0,
       "season": null,
       "status": "active",
-      "lastLogin": 1798511756
+      "lastLogin": 1798599797
     },
     {
       "username": "a0604971cedb19bc8237c0b2bd3de21e",
@@ -293,14 +293,14 @@
       "displayName": "me_likey_typey",
       "role": "officer",
       "joinStamp": 1788972945,
-      "allTimeRaces": 9973,
-      "wpm": 54,
+      "allTimeRaces": 10013,
+      "wpm": 57,
       "highestWPM": 82,
-      "teamRaces": 1926,
-      "acc": 81.29,
+      "teamRaces": 1966,
+      "acc": 81.35,
       "season": null,
       "status": "active",
-      "lastLogin": 1798572061
+      "lastLogin": 1798594439
     },
     {
       "username": "nataliefinger",
@@ -319,19 +319,19 @@
   ],
   "aggregates": {
     "alltime": {
-      "races": 87049,
+      "races": 87096,
       "avgWPM": 79,
-      "avgAcc": 94.95,
+      "avgAcc": 94.94,
       "members": 22
     },
     "daily": {
-      "races": 140,
-      "avgWPM": 82,
-      "avgAcc": 95.33,
+      "races": 136,
+      "avgWPM": 78,
+      "avgAcc": 94.31,
       "members": 22
     },
     "season": null
   },
   "season": null,
-  "_syncedAt": 1798584427363
+  "_syncedAt": 1798600037401
 }

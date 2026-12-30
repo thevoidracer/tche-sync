@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "key": "milestone:me_likey_typey:10000",
+      "type": "milestone",
+      "text": "me_likey_typey crossed 10,000 lifetime races!",
+      "meta": {
+        "username": "me_likey_typey",
+        "milestone": 10000
+      },
+      "createdAt": 1798600105328
+    },
+    {
       "key": "new-member:405325",
       "type": "new-member",
       "text": "405325 joined the team.",
@@ -1034,5 +1044,5 @@
       "createdAt": 1792534171406
     }
   ],
-  "_syncedAt": 1798584505233
+  "_syncedAt": 1798600105328
 }
