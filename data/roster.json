@@ -2,8 +2,8 @@
   "thresholds": {
     "minRaces": 50,
     "minWPM": 10,
-    "tierA": 91,
-    "tierB": 80,
+    "tierA": 88,
+    "tierB": 79,
     "weeklyReq": 100
   },
   "captainUsername": "taylorja32",
@@ -92,7 +92,7 @@
       "nickname": "B.U.S. Driver",
       "role": "member",
       "squad": "Investor 1k",
-      "tier": "B",
+      "tier": "A",
       "avgWPM": 88,
       "topWPM": 115,
       "lifetimeRaces": 5482,
@@ -157,7 +157,7 @@
       "nickname": "Night Patrol",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "C",
+      "tier": "B",
       "avgWPM": 79,
       "topWPM": 104,
       "lifetimeRaces": 11100,
@@ -283,5 +283,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798688850792
+  "_syncedAt": 1798717444341
 }
