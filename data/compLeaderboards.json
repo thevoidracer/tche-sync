@@ -5,6 +5,19 @@
       {
         "rank": 1,
         "tag": "IMT",
+        "username": "RationalGoldApe",
+        "displayName": "RationalGoldApe",
+        "nickname": "Box Collector",
+        "squad": "Entrepreneur 500",
+        "races": 57,
+        "wpm": 87.8,
+        "accuracy": 97.17,
+        "points": 7971,
+        "tier": "A"
+      },
+      {
+        "rank": 2,
+        "tag": "IMT",
         "username": "KirbyDelta",
         "displayName": "KirbyDelta",
         "nickname": "Night Patrol",
@@ -16,7 +29,7 @@
         "tier": "B"
       },
       {
-        "rank": 2,
+        "rank": 3,
         "tag": "IMT",
         "username": "asteroids",
         "displayName": "asteroids",
@@ -29,20 +42,33 @@
         "tier": "B"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "tag": "IMT",
-        "username": "RationalGoldApe",
-        "displayName": "RationalGoldApe",
-        "nickname": "Box Collector",
-        "squad": "Entrepreneur 500",
+        "username": "PootsyWafflebiscuits",
+        "displayName": "PootsyWafflebiscuits",
+        "nickname": "Nitro Libre",
+        "squad": "Dominator 2.5k",
         "races": 9,
-        "wpm": 84.4,
-        "accuracy": 96.68,
-        "points": 1237,
+        "wpm": 87.1,
+        "accuracy": 98.28,
+        "points": 1269,
         "tier": "B"
+      },
+      {
+        "rank": 5,
+        "tag": "IMT",
+        "username": "me_likey_typey",
+        "displayName": "me_likey_typey",
+        "nickname": "Solid Gold",
+        "squad": "Investor 1k",
+        "races": 9,
+        "wpm": 49.4,
+        "accuracy": 83.8,
+        "points": 940,
+        "tier": "C"
       }
     ],
-    "_syncedAt": 1798717463260
+    "_syncedAt": 1798743744574
   },
   "1551": {
     "eventId": "1551",
@@ -67,11 +93,11 @@
         "displayName": "RationalGoldApe",
         "nickname": "Box Collector",
         "squad": "Entrepreneur 500",
-        "races": 741,
+        "races": 789,
         "wpm": 88.4,
-        "accuracy": 97.43,
-        "points": 104112,
-        "tier": "B"
+        "accuracy": 97.42,
+        "points": 110847,
+        "tier": "A"
       },
       {
         "rank": 3,
@@ -80,11 +106,11 @@
         "displayName": "PootsyWafflebiscuits",
         "nickname": "Nitro Libre",
         "squad": "Dominator 2.5k",
-        "races": 530,
-        "wpm": 90.8,
-        "accuracy": 97.55,
-        "points": 75179,
-        "tier": "A"
+        "races": 539,
+        "wpm": 90.7,
+        "accuracy": 97.57,
+        "points": 76449,
+        "tier": "B"
       },
       {
         "rank": 4,
@@ -93,10 +119,10 @@
         "displayName": "me_likey_typey",
         "nickname": "Solid Gold",
         "squad": "Investor 1k",
-        "races": 438,
-        "wpm": 53.7,
+        "races": 447,
+        "wpm": 53.6,
         "accuracy": 83.64,
-        "points": 46475,
+        "points": 47415,
         "tier": "C"
       },
       {
@@ -217,6 +243,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1798717467199
+    "_syncedAt": 1798743748326
   }
 }

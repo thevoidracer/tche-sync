@@ -27,11 +27,11 @@
       "nickname": "Nitro Libre",
       "role": "officer",
       "squad": "Dominator 2.5k",
-      "tier": "A",
-      "avgWPM": 91,
+      "tier": "B",
+      "avgWPM": 87,
       "topWPM": 110,
-      "lifetimeRaces": 21648,
-      "teamRaces": 4009,
+      "lifetimeRaces": 21657,
+      "teamRaces": 4018,
       "joined": "06/24/26"
     },
     {
@@ -67,10 +67,10 @@
       "role": "officer",
       "squad": "Investor 1k",
       "tier": "C",
-      "avgWPM": 53,
+      "avgWPM": 50,
       "topWPM": 82,
-      "lifetimeRaces": 10036,
-      "teamRaces": 1989,
+      "lifetimeRaces": 10045,
+      "teamRaces": 1998,
       "joined": "09/09/26"
     },
     {
@@ -183,11 +183,11 @@
       "nickname": "Box Collector",
       "role": "officer",
       "squad": "Entrepreneur 500",
-      "tier": "B",
-      "avgWPM": 85,
+      "tier": "A",
+      "avgWPM": 89,
       "topWPM": 101,
-      "lifetimeRaces": 2478,
-      "teamRaces": 1128,
+      "lifetimeRaces": 2526,
+      "teamRaces": 1176,
       "joined": "10/19/26"
     },
     {
@@ -283,5 +283,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798717444341
+  "_syncedAt": 1798743725348
 }

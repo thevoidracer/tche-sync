@@ -769,7 +769,7 @@
       "label": "Xmaxx 2026 (12/6/2026 – 1/10/2027)",
       "racers": [
         {
-          "rank": 199,
+          "rank": 203,
           "username": "kirbydelta",
           "displayName": "KirbyDelta",
           "races": 1500,
@@ -779,27 +779,37 @@
           "ppr": 129
         },
         {
-          "rank": 453,
+          "rank": 426,
           "username": "10712a0152fd25105448b6ef1298504b",
           "displayName": "RationalGoldApe",
-          "races": 690,
-          "accuracy": 97.42,
+          "races": 738,
+          "accuracy": 97.41,
           "wpm": 88.4,
-          "points": 96936,
+          "points": 103670,
           "ppr": 140
         },
         {
-          "rank": 770,
+          "rank": 762,
           "username": "sidoh",
           "displayName": "PootsyWafflebiscuits",
-          "races": 362,
-          "accuracy": 97.44,
-          "wpm": 90.9,
-          "points": 51307,
+          "races": 371,
+          "accuracy": 97.46,
+          "wpm": 90.8,
+          "points": 52576,
           "ppr": 142
         },
         {
-          "rank": 932,
+          "rank": 925,
+          "username": "me_likey_typey",
+          "displayName": "me_likey_typey",
+          "races": 359,
+          "accuracy": 83.97,
+          "wpm": 53.6,
+          "points": 38224,
+          "ppr": 106
+        },
+        {
+          "rank": 936,
           "username": "teraceeben21",
           "displayName": "t_unknown",
           "races": 284,
@@ -809,17 +819,7 @@
           "ppr": 132
         },
         {
-          "rank": 935,
-          "username": "me_likey_typey",
-          "displayName": "me_likey_typey",
-          "races": 350,
-          "accuracy": 83.98,
-          "wpm": 53.7,
-          "points": 37284,
-          "ppr": 107
-        },
-        {
-          "rank": 1171,
+          "rank": 1174,
           "username": "ace1inee",
           "displayName": "asteroids",
           "races": 189,
@@ -830,7 +830,7 @@
         }
       ],
       "isCurrent": true,
-      "_syncedAt": 1798717423033
+      "_syncedAt": 1798743704089
     }
   },
   "order": [
@@ -840,5 +840,5 @@
     "NitroCity"
   ],
   "currentValue": "Xmaxx2026",
-  "_syncedAt": 1798717423033
+  "_syncedAt": 1798743704089
 }
