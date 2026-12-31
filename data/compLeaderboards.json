@@ -18,6 +18,19 @@
       {
         "rank": 2,
         "tag": "IMT",
+        "username": "asteroids",
+        "displayName": "asteroids",
+        "nickname": "A E S T H E T I C",
+        "squad": "Entrepreneur 500",
+        "races": 27,
+        "wpm": 87.8,
+        "accuracy": 94.78,
+        "points": 3682,
+        "tier": "B"
+      },
+      {
+        "rank": 3,
+        "tag": "IMT",
         "username": "RationalGoldApe",
         "displayName": "RationalGoldApe",
         "nickname": "Box Collector",
@@ -29,7 +42,7 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1798672918352
+    "_syncedAt": 1798688869364
   },
   "1551": {
     "eventId": "1551",
@@ -93,11 +106,11 @@
         "displayName": "asteroids",
         "nickname": "A E S T H E T I C",
         "squad": "Entrepreneur 500",
-        "races": 163,
-        "wpm": 90.4,
-        "accuracy": 95.88,
-        "points": 22695,
-        "tier": "A"
+        "races": 190,
+        "wpm": 90,
+        "accuracy": 95.73,
+        "points": 26377,
+        "tier": "B"
       },
       {
         "rank": 6,
@@ -204,6 +217,6 @@
         "tier": "B"
       }
     ],
-    "_syncedAt": 1798672922339
+    "_syncedAt": 1798688872981
   }
 }
