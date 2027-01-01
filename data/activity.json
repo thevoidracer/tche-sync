@@ -1,31 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-12-30 20:00:00",
-      "racer": "KirbyDelta",
-      "races": 8
-    },
-    {
-      "hour": "2026-12-30 20:00:00",
-      "racer": "RationalGoldApe",
-      "races": 1
-    },
-    {
-      "hour": "2026-12-30 21:00:00",
-      "racer": "KirbyDelta",
-      "races": 21
-    },
-    {
-      "hour": "2026-12-30 22:00:00",
-      "racer": "KirbyDelta",
-      "races": 21
-    },
-    {
-      "hour": "2026-12-30 22:00:00",
-      "racer": "RationalGoldApe",
-      "races": 8
-    },
-    {
       "hour": "2026-12-31 00:00:00",
       "racer": "asteroids",
       "races": 4
@@ -62,5 +37,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798743725349
+  "_syncedAt": 1798763159391
 }
