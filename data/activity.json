@@ -1,16 +1,6 @@
 {
   "hours": [
     {
-      "hour": "2026-12-31 14:00:00",
-      "racer": "PootsyWafflebiscuits",
-      "races": 9
-    },
-    {
-      "hour": "2026-12-31 15:00:00",
-      "racer": "RationalGoldApe",
-      "races": 18
-    },
-    {
       "hour": "2026-12-31 16:00:00",
       "racer": "RationalGoldApe",
       "races": 24
@@ -32,5 +22,5 @@
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798788208724
+  "_syncedAt": 1798819038520
 }

@@ -1,18 +1,22 @@
 {
-  "_syncedAt": 1798788264248,
-  "team": null,
-  "startrack": 1798788176065,
-  "comps": 1798788179567,
-  "seasons": 1798788264248,
-  "weekly": 1798788264248,
-  "daily": 1798788264248,
+  "_syncedAt": 1798819096338,
+  "team": 1798818984326,
+  "startrack": 1798819003921,
+  "comps": 1798819007675,
+  "seasons": 1798819096338,
+  "weekly": 1798819096338,
+  "daily": 1798819096338,
   "tournament": null,
-  "roster": 1798788208723,
-  "activity": 1798788208724,
-  "notifications": 1798788223681,
-  "allies": [],
-  "took": 107615,
+  "roster": 1798819038518,
+  "activity": 1798819038520,
+  "notifications": 1798819053980,
+  "allies": [
+    "KEYCAT",
+    "THB0S"
+  ],
+  "took": 112789,
   "ok": [
+    "team",
     "startrack",
     "comps",
     "season",
@@ -21,12 +25,10 @@
     "startrack-extras",
     "tournament",
     "comp-lb-1405",
+    "ally-KEYCAT",
     "ally-sr-KEYCAT",
+    "ally-THB0S",
     "ally-sr-THB0S"
   ],
-  "failed": [
-    "team: NT didn't return JSON",
-    "ally-KEYCAT: NT didn't return JSON",
-    "ally-THB0S: NT didn't return JSON"
-  ]
+  "failed": []
 }
