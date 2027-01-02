@@ -9,8 +9,13 @@
       "hour": "2027-01-01 19:00:00",
       "racer": "KirbyDelta",
       "races": 50
+    },
+    {
+      "hour": "2027-01-02 02:00:00",
+      "racer": "asteroids",
+      "races": 22
     }
   ],
   "source": "ntstartrack.org",
-  "_syncedAt": 1798856388743
+  "_syncedAt": 1798881956821
 }

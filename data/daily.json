@@ -1,7 +1,7 @@
 {
   "racers": [
     {
-      "rank": 104,
+      "rank": 114,
       "username": "kirbydelta",
       "displayName": "KirbyDelta",
       "races": 100,
@@ -9,7 +9,17 @@
       "wpm": 77.2,
       "points": 12851,
       "ppr": 129
+    },
+    {
+      "rank": 309,
+      "username": "ace1inee",
+      "displayName": "asteroids",
+      "races": 22,
+      "accuracy": 95.92,
+      "wpm": 92.3,
+      "points": 3084,
+      "ppr": 140
     }
   ],
-  "_syncedAt": 1798856385298
+  "_syncedAt": 1798881953691
 }

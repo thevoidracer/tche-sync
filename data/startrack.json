@@ -1,35 +1,35 @@
 {
   "timeframes": {
     "24h": {
-      "rank": 50,
-      "races": 100,
-      "accuracy": 92.72,
-      "wpm": 77.2,
-      "points": 12851,
-      "ppr": 129
+      "rank": 47,
+      "races": 122,
+      "accuracy": 93.41,
+      "wpm": 80,
+      "points": 15954,
+      "ppr": 131
     },
     "season": {
       "rank": 69,
-      "races": 3923,
-      "accuracy": 94.06,
+      "races": 3945,
+      "accuracy": 94.08,
       "wpm": 81.3,
-      "points": 518924,
+      "points": 522017,
       "ppr": 132
     },
     "week": {
-      "rank": 60,
-      "races": 638,
-      "accuracy": 94.21,
-      "wpm": 79.3,
-      "points": 83956,
+      "rank": 59,
+      "races": 660,
+      "accuracy": 94.28,
+      "wpm": 79.8,
+      "points": 87049,
       "ppr": 132
     },
     "weekly": {
-      "rank": 55,
-      "races": 638,
-      "accuracy": 94.21,
-      "wpm": 79.3,
-      "points": 83956,
+      "rank": 57,
+      "races": 660,
+      "accuracy": 94.28,
+      "wpm": 79.8,
+      "points": 87049,
       "ppr": 132
     },
     "alltime": {
@@ -42,11 +42,11 @@
     }
   },
   "rank": 69,
-  "races": 3923,
-  "accuracy": 94.06,
+  "races": 3945,
+  "accuracy": 94.08,
   "wpm": 81.3,
-  "points": 518924,
+  "points": 522017,
   "ppr": 132,
   "source": "ntstartrack.org",
-  "_syncedAt": 1798856353723
+  "_syncedAt": 1798881922755
 }
